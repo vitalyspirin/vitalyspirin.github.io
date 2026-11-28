@@ -25,6 +25,12 @@
             audioFileFolder
         );
 
+        PageBuilderForWordListWithImages.build(
+            wordList,
+            'dairy',
+            imageFileFolder,
+            audioFileFolder
+        );
         import Exercise from '../../../js/Exercise.mjs';
         Exercise.init();
     </script>
@@ -44,7 +50,16 @@
                         <ol class="pastry"></ol>
                     </section>
                 </li>
+
+                <li>
+                    <section>
+                        <h3>Identifiez ces produits.</h3>
+
+                        <ol class="dairy"></ol>
+                    </section>
+                </li>
             </ol>
+
 
             <template id="template-li-for-one-word">
                 <li>

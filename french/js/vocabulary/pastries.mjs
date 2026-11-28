@@ -92,16 +92,6 @@ export default {
         category: "pastry",
         scale: 0.6
     },
-    "crêpe": {
-        article: "une",
-        category: "pastry",
-        scale: 0.8
-    },
-    "pancakes": {
-        article: "des",
-        category: "pastry",
-        scale: 1
-    },
     "bonbon": {
         article: "un",
         category: "pastry",
@@ -112,34 +102,44 @@ export default {
         category: "pastry",
         scale: 0.8
     },
-    "crème glacée": {
-        article: "une",
-        category: "pastry",
-        scale: 0.8
-    },
     "confiture": {
         article: "une",
         category: "pastry",
         scale: 0.6
     },
+    "crème glacée": {
+        article: "une",
+        category: "dairy",
+        scale: 0.8
+    },
     "fromage": {
         article: "du",
-        category: "pastry",
+        category: "dairy",
         scale: 0.8
     },
     "beurre": {
         article: "du",
-        category: "pastry",
+        category: "dairy",
         scale: 0.9
     },
     "lait": {
         article: "du",
-        category: "pastry",
+        category: "dairy",
         scale: 0.7
     },
     "crème": {
         article: "de la",
-        category: "pastry",
+        category: "dairy",
         scale: 0.6
+    },
+    "crêpe": {
+        article: "une",
+        category: "dairy",
+        scale: 0.8
+    },
+    "pancakes": {
+        article: "des",
+        category: "dairy",
+        scale: 1
     },
 }
