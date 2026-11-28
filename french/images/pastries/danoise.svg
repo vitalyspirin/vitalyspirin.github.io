@@ -1,0 +1,332 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" width="800" height="620">
+  <defs>
+    
+    <linearGradient id="baseShadowGrad" x1="0%" y1="0%" x2="100%" y2="35%">
+      <stop offset="0%" stop-color="#8B96A4" stop-opacity="0.78" />
+      <stop offset="55%" stop-color="#B0B9C5" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#CFD6DF" stop-opacity="0.45" />
+    </linearGradient>
+
+    
+    <radialGradient id="pastryBaseGrad" cx="44%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#F5A842" />
+      <stop offset="42%" stop-color="#E3821E" />
+      <stop offset="78%" stop-color="#C4620B" />
+      <stop offset="100%" stop-color="#9A4504" />
+    </radialGradient>
+
+    
+    <linearGradient id="frontSkirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C6630C" stop-opacity="0.35" />
+      <stop offset="55%" stop-color="#A84C05" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#853802" stop-opacity="0.92" />
+    </linearGradient>
+
+    
+    <linearGradient id="rimHighlightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC66B" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#F09B30" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#D67917" stop-opacity="0.35" />
+    </linearGradient>
+
+    
+    <radialGradient id="custardGrad" cx="46%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFF76B" />
+      <stop offset="62%" stop-color="#F8E11D" />
+      <stop offset="100%" stop-color="#DFBE06" />
+    </radialGradient>
+
+    
+    <radialGradient id="custardWellShade" cx="48%" cy="46%" r="55%">
+      <stop offset="62%" stop-color="#DFBE06" stop-opacity="0" />
+      <stop offset="90%" stop-color="#C79E02" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#9B7200" stop-opacity="0.7" />
+    </radialGradient>
+
+    
+    <linearGradient id="custardGlossGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFC8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FFF45E" stop-opacity="0.1" />
+    </linearGradient>
+
+    
+    <clipPath id="pastryClip">
+      <path d="M 18 286
+               C 16 200, 66 106, 146 62
+               C 188 38, 228 46, 264 30
+               C 314 8, 372 6, 428 12
+               C 482 18, 526 42, 582 46
+               C 652 50, 720 88, 754 166
+               C 784 236, 784 324, 758 398
+               C 718 512, 566 568, 404 570
+               C 236 572, 86 508, 42 392
+               C 28 358, 20 322, 18 286 Z" />
+    </clipPath>
+
+    
+    <clipPath id="custardClip">
+      <path d="M 220 190
+               C 260 144, 334 126, 410 130
+               C 486 134, 566 152, 616 200
+               C 626 210, 622 222, 608 232
+               C 572 256, 512 254, 464 284
+               C 418 312, 362 332, 312 314
+               C 268 298, 250 242, 220 204
+               C 214 198, 216 194, 220 190 Z" />
+    </clipPath>
+  </defs>
+
+  
+  <rect width="800" height="620" fill="#FFFFFF" />
+
+  
+  
+  
+  <path d="M 18 320
+           C 12 450, 164 608, 402 610
+           C 640 612, 780 458, 772 332
+           C 760 446, 616 570, 404 572
+           C 190 574, 32 442, 18 320 Z" fill="url(#baseShadowGrad)" />
+
+  
+  
+  
+  <g id="pastry-body">
+    
+    <path d="M 18 286
+             C 16 200, 66 106, 146 62
+             C 188 38, 228 46, 264 30
+             C 314 8, 372 6, 428 12
+             C 482 18, 526 42, 582 46
+             C 652 50, 720 88, 754 166
+             C 784 236, 784 324, 758 398
+             C 718 512, 566 568, 404 570
+             C 236 572, 86 508, 42 392
+             C 28 358, 20 322, 18 286 Z" fill="url(#pastryBaseGrad)" />
+
+    
+    <g clip-path="url(#pastryClip)">
+      
+      <path d="M 42 178
+               C 80 88, 170 40, 274 28
+               C 362 18, 464 18, 564 40
+               C 662 60, 732 110, 758 194
+               C 718 138, 652 108, 576 110
+               C 486 112, 314 112, 222 108
+               C 138 106, 74 134, 42 178 Z" fill="url(#rimHighlightGrad)" />
+
+      
+      <path d="M 32 198 C 104 194, 176 206, 240 226 C 174 226, 102 228, 28 242 Z" fill="#B85609" opacity="0.72" />
+      <path d="M 22 266 C 104 248, 184 244, 260 250 C 186 268, 110 288, 28 318 Z" fill="#B25107" opacity="0.76" />
+      <path d="M 38 348 C 124 310, 204 284, 282 274 C 216 312, 140 358, 60 404 Z" fill="#AD4C06" opacity="0.78" />
+      <path d="M 92 432 C 174 372, 242 326, 308 298 C 260 352, 196 420, 134 480 Z" fill="#A64605" opacity="0.8" />
+      <path d="M 172 504 C 236 428, 288 366, 338 318 C 308 386, 268 464, 228 536 Z" fill="#9E4104" opacity="0.82" />
+      <path d="M 268 548 C 308 466, 338 394, 368 330 C 356 404, 338 486, 326 562 Z" fill="#983D03" opacity="0.82" />
+
+      
+      <path d="M 376 566 C 390 482, 400 404, 408 334 C 418 406, 426 484, 434 566 Z" fill="#9A3F04" opacity="0.8" />
+      <path d="M 480 560 C 464 478, 450 402, 440 332 C 470 400, 502 474, 534 548 Z" fill="#A14405" opacity="0.8" />
+      <path d="M 580 532 C 538 454, 502 384, 472 322 C 524 380, 578 446, 632 508 Z" fill="#A84906" opacity="0.78" />
+      <path d="M 668 482 C 606 414, 550 356, 502 306 C 570 348, 642 398, 710 444 Z" fill="#B05008" opacity="0.75" />
+      <path d="M 734 414 C 656 362, 586 320, 524 286 C 600 310, 680 340, 758 370 Z" fill="#B6560A" opacity="0.7" />
+      <path d="M 766 326 C 684 296, 608 276, 542 262 C 620 266, 696 276, 768 290 Z" fill="#BC5C0C" opacity="0.64" />
+
+      
+      <path d="M 132 88 C 180 118, 226 150, 264 184 C 210 164, 154 140, 102 118 Z" fill="#C0600C" opacity="0.6" />
+      <path d="M 238 42 C 268 86, 292 130, 314 170 C 280 136, 244 96, 212 58 Z" fill="#C0600C" opacity="0.56" />
+      <path d="M 354 18 C 364 68, 372 118, 378 162 C 362 120, 346 72, 332 24 Z" fill="#C0600C" opacity="0.52" />
+      <path d="M 466 22 C 456 72, 446 118, 438 162 C 456 120, 474 76, 490 30 Z" fill="#C0600C" opacity="0.52" />
+      <path d="M 576 52 C 546 94, 516 132, 492 168 C 526 136, 560 102, 596 68 Z" fill="#C0600C" opacity="0.56" />
+      <path d="M 680 106 C 630 136, 582 164, 540 190 C 588 172, 640 152, 694 132 Z" fill="#C0600C" opacity="0.6" />
+
+      
+      <path d="M 78 286 C 142 266, 204 256, 260 256" fill="none" stroke="#FFB854" stroke-width="12" stroke-linecap="round" opacity="0.52" />
+      <path d="M 132 412 C 192 362, 248 320, 300 290" fill="none" stroke="#FFB854" stroke-width="12" stroke-linecap="round" opacity="0.48" />
+      <path d="M 222 510 C 268 442, 308 382, 348 324" fill="none" stroke="#FFB854" stroke-width="11" stroke-linecap="round" opacity="0.44" />
+      <path d="M 426 542 C 422 468, 418 398, 416 332" fill="none" stroke="#FFB854" stroke-width="11" stroke-linecap="round" opacity="0.44" />
+      <path d="M 566 508 C 528 440, 494 378, 464 320" fill="none" stroke="#FFB854" stroke-width="11" stroke-linecap="round" opacity="0.46" />
+      <path d="M 692 420 C 630 370, 572 328, 514 292" fill="none" stroke="#FFB854" stroke-width="12" stroke-linecap="round" opacity="0.5" />
+
+      
+      <path d="M 10 385
+               C 90 545, 245 585, 404 585
+               C 565 585, 715 535, 790 385
+               L 790 585
+               L 10 585 Z" fill="url(#frontSkirtGrad)" />
+
+      
+      <path d="M 26 268
+               C 24 188, 72 100, 150 58
+               C 192 35, 232 43, 266 27
+               C 316 5, 372 4, 428 10
+               C 482 16, 526 40, 582 44" fill="none" stroke="#FFD27D" stroke-width="7" stroke-linecap="round" opacity="0.65" />
+    </g>
+  </g>
+
+  
+  
+  
+  <g id="custard-center">
+    
+    <path d="M 212 190
+             C 254 140, 330 122, 410 126
+             C 490 130, 574 148, 624 200
+             C 634 212, 630 226, 616 238
+             C 578 266, 516 262, 466 294
+             C 418 324, 360 346, 306 326
+             C 258 308, 240 248, 212 208
+             C 206 200, 208 194, 212 190 Z" fill="#8E3D03" opacity="0.65" />
+
+    
+    <path d="M 220 190
+             C 260 144, 334 126, 410 130
+             C 486 134, 566 152, 616 200
+             C 626 210, 622 222, 608 232
+             C 572 256, 512 254, 464 284
+             C 418 312, 362 332, 312 314
+             C 268 298, 250 242, 220 204
+             C 214 198, 216 194, 220 190 Z" fill="url(#custardGrad)" />
+
+    
+    <g clip-path="url(#custardClip)">
+      <path d="M 210 120 H 640 V 350 H 210 Z" fill="url(#custardWellShade)" />
+
+      
+      <path d="M 254 186
+               C 290 158, 352 146, 414 149
+               C 476 152, 538 166, 576 198
+               C 552 216, 496 214, 450 228
+               C 402 242, 350 248, 306 232
+               C 276 220, 264 200, 254 186 Z" fill="url(#custardGlossGrad)" />
+    </g>
+  </g>
+
+  
+  
+  
+  <g id="powdered-sugar" fill="#FFFDF8" opacity="0.92">
+    
+    <circle cx="164" cy="90" r="2.2" />
+    <circle cx="176" cy="82" r="3" />
+    <circle cx="186" cy="96" r="2" />
+    <circle cx="200" cy="78" r="2.6" />
+    <circle cx="212" cy="92" r="1.8" />
+    <circle cx="226" cy="70" r="2.8" />
+    <circle cx="236" cy="86" r="2.2" />
+    <circle cx="252" cy="62" r="3.2" />
+    <circle cx="264" cy="78" r="2" />
+    <circle cx="276" cy="56" r="2.5" />
+    <circle cx="290" cy="72" r="2.8" />
+    <circle cx="304" cy="48" r="2" />
+    <circle cx="316" cy="66" r="2.4" />
+    <circle cx="332" cy="42" r="3" />
+    <circle cx="344" cy="60" r="1.9" />
+    <circle cx="360" cy="36" r="2.6" />
+    <circle cx="374" cy="54" r="2.8" />
+    <circle cx="390" cy="32" r="2.2" />
+    <circle cx="406" cy="50" r="3.1" />
+    <circle cx="422" cy="38" r="2" />
+    <circle cx="440" cy="56" r="2.5" />
+    <circle cx="456" cy="42" r="2.8" />
+    <circle cx="474" cy="60" r="2.1" />
+    <circle cx="492" cy="50" r="3" />
+    <circle cx="510" cy="68" r="2.3" />
+    <circle cx="528" cy="58" r="2.7" />
+    <circle cx="546" cy="76" r="2" />
+    <circle cx="564" cy="68" r="2.9" />
+    <circle cx="582" cy="86" r="2.2" />
+    <circle cx="600" cy="80" r="2.6" />
+    <circle cx="618" cy="100" r="3" />
+    <circle cx="634" cy="94" r="2.1" />
+    <circle cx="650" cy="114" r="2.8" />
+    <circle cx="666" cy="130" r="2.4" />
+    <circle cx="680" cy="146" r="3.1" />
+    <circle cx="694" cy="162" r="2" />
+
+    
+    <circle cx="80" cy="236" r="2.4" />
+    <circle cx="96" cy="230" r="3.1" />
+    <circle cx="110" cy="246" r="2" />
+    <circle cx="126" cy="238" r="2.8" />
+    <circle cx="142" cy="254" r="2.3" />
+    <circle cx="158" cy="244" r="3.2" />
+    <circle cx="172" cy="262" r="2.1" />
+    <circle cx="188" cy="252" r="2.7" />
+    <circle cx="72" cy="278" r="2.2" />
+    <circle cx="90" cy="272" r="2.9" />
+    <circle cx="106" cy="288" r="2.4" />
+    <circle cx="122" cy="280" r="3.3" />
+    <circle cx="138" cy="298" r="2.1" />
+    <circle cx="154" cy="290" r="2.8" />
+    <circle cx="170" cy="308" r="2.5" />
+    <circle cx="186" cy="300" r="3" />
+    <circle cx="98" cy="326" r="2.3" />
+    <circle cx="116" cy="320" r="2.9" />
+    <circle cx="132" cy="338" r="2.2" />
+    <circle cx="150" cy="330" r="3.1" />
+    <circle cx="166" cy="348" r="2.4" />
+    <circle cx="182" cy="340" r="2.7" />
+    <circle cx="120" cy="372" r="2.1" />
+    <circle cx="138" cy="366" r="2.8" />
+    <circle cx="156" cy="384" r="2.3" />
+
+    
+    <circle cx="622" cy="244" r="2.5" />
+    <circle cx="640" cy="238" r="3.2" />
+    <circle cx="656" cy="254" r="2.2" />
+    <circle cx="674" cy="248" r="2.9" />
+    <circle cx="692" cy="264" r="2.4" />
+    <circle cx="710" cy="258" r="3.1" />
+    <circle cx="594" cy="274" r="2.3" />
+    <circle cx="612" cy="268" r="3" />
+    <circle cx="630" cy="284" r="2.5" />
+    <circle cx="648" cy="278" r="3.4" />
+    <circle cx="666" cy="294" r="2.2" />
+    <circle cx="684" cy="288" r="2.8" />
+    <circle cx="702" cy="304" r="2.4" />
+    <circle cx="562" cy="300" r="2.4" />
+    <circle cx="580" cy="294" r="3.1" />
+    <circle cx="598" cy="312" r="2.6" />
+    <circle cx="616" cy="306" r="3.5" />
+    <circle cx="634" cy="322" r="2.3" />
+    <circle cx="652" cy="316" r="3" />
+    <circle cx="670" cy="334" r="2.5" />
+    <circle cx="688" cy="328" r="2.9" />
+    <circle cx="532" cy="328" r="2.2" />
+    <circle cx="550" cy="322" r="3" />
+    <circle cx="568" cy="340" r="2.5" />
+    <circle cx="586" cy="334" r="3.3" />
+    <circle cx="604" cy="352" r="2.4" />
+    <circle cx="622" cy="346" r="3.1" />
+    <circle cx="640" cy="364" r="2.2" />
+    <circle cx="658" cy="358" r="2.8" />
+    <circle cx="506" cy="358" r="2.4" />
+    <circle cx="524" cy="352" r="3.2" />
+    <circle cx="542" cy="370" r="2.3" />
+    <circle cx="560" cy="364" r="2.9" />
+    <circle cx="578" cy="382" r="2.5" />
+    <circle cx="596" cy="376" r="3.1" />
+    <circle cx="614" cy="394" r="2.2" />
+    <circle cx="482" cy="388" r="2.3" />
+    <circle cx="500" cy="382" r="3" />
+    <circle cx="518" cy="400" r="2.4" />
+    <circle cx="536" cy="394" r="2.8" />
+    <circle cx="554" cy="412" r="2.2" />
+    <circle cx="572" cy="406" r="2.7" />
+    <circle cx="466" cy="418" r="2.1" />
+    <circle cx="484" cy="414" r="2.6" />
+    <circle cx="502" cy="430" r="2.2" />
+    <circle cx="520" cy="424" r="2.5" />
+
+    
+    <polygon points="148,268 153,266 151,272" />
+    <polygon points="114,306 120,304 117,310" />
+    <polygon points="608,326 614,324 611,331" />
+    <polygon points="644,300 650,298 647,305" />
+    <polygon points="572,354 578,352 575,359" />
+    <polygon points="536,382 542,380 539,387" />
+    <polygon points="270,68 275,66 273,72" />
+    <polygon points="398,42 403,40 401,46" />
+    <polygon points="554,82 559,80 557,86" />
+  </g>
+</svg>

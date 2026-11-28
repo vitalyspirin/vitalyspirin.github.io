@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" width="800" height="720">
+  <defs>
+    
+    <clipPath id="frontFaceClip">
+      <path d="M 38 328
+               L 744 176
+               L 744 494
+               L 616 526
+               A 38 30 0 0 0 542 544
+               L 42 666
+               L 41 592
+               A 34 40 0 0 0 40 500
+               Z" />
+    </clipPath>
+
+    
+    <clipPath id="topFaceClip">
+      <path d="M 38 328
+               L 398 54
+               C 535 54, 672 104, 744 176
+               Z" />
+    </clipPath>
+  </defs>
+
+  
+  <rect width="800" height="720" fill="#FFFFFF" />
+
+  
+  
+  
+  <g id="cheese-top">
+    
+    <path d="M 38 328
+             L 398 54
+             C 535 54, 672 104, 744 176
+             Z" fill="#FBB02D" />
+
+    
+    <g clip-path="url(#topFaceClip)" fill="#E6951D">
+      
+      <ellipse cx="412" cy="116" rx="44" ry="20" />
+      
+      <ellipse cx="268" cy="212" rx="34" ry="15" />
+      
+      <ellipse cx="408" cy="196" rx="28" ry="13" />
+      
+      <ellipse cx="598" cy="156" rx="46" ry="22" />
+    </g>
+
+    
+    <path d="M 38 328
+             L 398 54
+             C 535 54, 672 104, 744 176
+             Z" fill="none" stroke="#E28D17" stroke-width="14" stroke-linejoin="round" />
+  </g>
+
+  
+  
+  
+  <g id="cheese-front">
+    
+    <path d="M 38 328
+             L 744 176
+             L 744 494
+             L 616 526
+             A 38 30 0 0 0 542 544
+             L 42 666
+             L 41 592
+             A 34 40 0 0 0 40 500
+             Z" fill="#F9D938" />
+
+    
+    <g clip-path="url(#frontFaceClip)" fill="#E6951D">
+      
+      <circle cx="186" cy="396" r="40" />
+
+      
+      <circle cx="176" cy="566" r="24" />
+
+      
+      <circle cx="312" cy="512" r="54" />
+
+      
+      <circle cx="412" cy="348" r="26" />
+
+      
+      <circle cx="600" cy="316" r="46" />
+
+      
+      <circle cx="516" cy="442" r="23" />
+
+      
+      <circle cx="654" cy="442" r="32" />
+
+      
+      <circle cx="744" cy="276" r="24" />
+    </g>
+
+    
+    <path d="M 38 328
+             L 744 176
+             L 744 494
+             L 616 526
+             A 38 30 0 0 0 542 544
+             L 42 666
+             L 41 592
+             A 34 40 0 0 0 40 500
+             Z" fill="none" stroke="#E28D17" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

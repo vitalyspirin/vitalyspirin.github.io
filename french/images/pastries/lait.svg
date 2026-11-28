@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="207" viewBox="0 0 140 207">
+  <title>Blue milk carton icon</title>
+  <defs>
+    <linearGradient id="front" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2598ed"/>
+      <stop offset="1" stop-color="#48b8f5"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0875d1"/>
+      <stop offset="1" stop-color="#2499e9"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#65c8fa"/>
+      <stop offset="1" stop-color="#2d9fe9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- carton cap and folded roof -->
+  <path d="M40 12 Q40 11 45 11 H98 Q103 11 104 17 L105 24 H39 Z" fill="url(#top)"/>
+  <path d="M39 24 L105 24 L123 53 L18 61 Z" fill="#299eea"/>
+  <path d="M39 24 L57 51 L18 61 Z" fill="#167fda"/>
+  <path d="M105 24 L123 53 L79 53 Z" fill="#0878d2"/>
+  <path d="M57 51 L79 53 L79 191 L19 191 L19 61 Z" fill="url(#front)"/>
+  <path d="M79 53 L123 53 L123 191 L79 191 Z" fill="#35aaf0"/>
+  <path d="M19 61 L57 51 L57 191 L19 191 Z" fill="url(#side)"/>
+  <path d="M57 51 L79 53 L79 191 L57 191 Z" fill="#269be8"/>
+
+  <!-- front upper panel and milk symbol -->
+  <path d="M80 56 H119 V150 H80 Z" fill="#40b5f3"/>
+  <circle cx="85" cy="40" r="10.3" fill="#f7fdff"/>
+  <circle cx="85" cy="40" r="8.4" fill="#f7fdff"/>
+  <path d="M96 72 H114 Q115 72 115 74 V86 Q115 88 113 88 H96 Z" fill="#1688dd" opacity=".78"/>
+  <path d="M93 100 C89 108 80 119 80 126 C80 134 86 139 93 139 C101 139 107 134 107 126 C107 119 98 107 93 100 Z" fill="#ffffff"/>
+
+  <!-- left side decorative marks -->
+  <circle cx="40" cy="85" r="12.5" fill="#36aef1" opacity=".95"/>
+  <path d="M30 111 H49 V130 H30 Z" fill="#1689dc" opacity=".7"/>
+  <path d="M32 115 L37 115 L37 120 L42 120 L42 125 L37 125 L37 121 L32 121 Z" fill="#b8eaff" opacity=".75"/>
+  <path d="M46 115 H49 V119 H46 Z" fill="#b8eaff" opacity=".75"/>
+
+  <!-- lower white milk panel with soft wave -->
+  <path d="M80 151 C90 147 97 152 104 152 C111 152 116 149 123 151 V188 H80 Z" fill="#ffffff"/>
+  <path d="M80 162 C88 157 94 152 100 153 C107 154 111 163 123 166 V188 H80 Z" fill="#f7fcff"/>
+  <path d="M80 151 C90 147 97 152 104 152 C111 152 116 149 123 151" fill="none" stroke="#d7f0ff" stroke-width="1.2"/>
+
+  <!-- carton outline and highlights -->
+  <path d="M18.5 61 L39 24 H105 L123.5 53 V191 H18.5 Z" fill="none" stroke="#168ee0" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M23 63 V187" stroke="#63c9f7" stroke-width="2" opacity=".65"/>
+  <path d="M126 55 V188" stroke="#0879cf" stroke-width="1.8" opacity=".55"/>
+  <path d="M39 24 L57 51" fill="none" stroke="#75d2fb" stroke-width="1.4" opacity=".8"/>
+  <path d="M57 51 V191" fill="none" stroke="#087bd2" stroke-width="1.2" opacity=".5"/>
+</svg>

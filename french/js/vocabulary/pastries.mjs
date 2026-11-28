@@ -87,6 +87,11 @@ export default {
         category: "pastry",
         scale: 0.9
     },
+    "danoise": {
+        article: "une",
+        category: "pastry",
+        scale: 0.6
+    },
     "crêpe": {
         article: "une",
         category: "pastry",
@@ -117,5 +122,24 @@ export default {
         category: "pastry",
         scale: 0.6
     },
-
+    "fromage": {
+        article: "du",
+        category: "pastry",
+        scale: 0.8
+    },
+    "beurre": {
+        article: "du",
+        category: "pastry",
+        scale: 0.9
+    },
+    "lait": {
+        article: "du",
+        category: "pastry",
+        scale: 0.7
+    },
+    "crème": {
+        article: "de la",
+        category: "pastry",
+        scale: 0.6
+    },
 }
