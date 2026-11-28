@@ -827,7 +827,10 @@ export default {
                 "info": "https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Foraprdnt.uqtr.uquebec.ca%2Fportail%2Fdocs%2FGSC2213%2FF1501609038_les_produits_laitiers.pptx&wdOrigin=BROWSELINK",
                 "exercise": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F960601225_Les_produits_laitiers_Exercices_et_corrig_.pdf"
             },
-            "implementation": {}
+            "implementation": {
+                "info": "../pdf/pastries.pdf",
+                "exercise": ["exercises/vocabulary/pastries.html"]
+            }
         },
         "Les produits de base et les condiments": {
             "original": {
