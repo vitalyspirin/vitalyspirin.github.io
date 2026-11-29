@@ -102,6 +102,21 @@ export default {
         category: "pastry",
         scale: 0.8
     },
+    "crêpe": {
+        article: "une",
+        category: "pastry",
+        scale: 0.8
+    },
+    "pancakes": {
+        article: "des",
+        category: "pastry",
+        scale: 1
+    },
+    "sirop d'érable": {
+        article: "du",
+        category: "pastry",
+        scale: 0.7
+    },
     "confiture": {
         article: "une",
         category: "pastry",
@@ -132,14 +147,5 @@ export default {
         category: "dairy",
         scale: 0.6
     },
-    "crêpe": {
-        article: "une",
-        category: "dairy",
-        scale: 0.8
-    },
-    "pancakes": {
-        article: "des",
-        category: "dairy",
-        scale: 1
-    },
+
 }
