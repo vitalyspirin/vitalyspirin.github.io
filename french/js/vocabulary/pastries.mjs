@@ -85,7 +85,7 @@ export default {
     "chausson aux pommes": {
         article: "un",
         category: "pastry",
-        scale: 1
+        scale: 0.8
     },
     "éclair": {
         article: "un",

@@ -828,7 +828,7 @@ export default {
                 "exercise": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F960601225_Les_produits_laitiers_Exercices_et_corrig_.pdf"
             },
             "implementation": {
-                "info": "../pdf/pastries.pdf",
+                "info": "../pdf/pastries-dairies.pdf",
                 "exercise": ["exercises/vocabulary/pastries.html"]
             }
         },
@@ -855,7 +855,7 @@ export default {
                 "exercise": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F812612897_Le_pain__la_p_tisserie__les_sucreries_Exercices_et_corrig__.pdf"
             },
             "implementation": {
-                "info": "../pdf/pastries.pdf",
+                "info": "../pdf/pastries-dairies.pdf",
                 "exercise": ["exercises/vocabulary/pastries.html"]
             }
         },
