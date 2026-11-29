@@ -22,6 +22,11 @@ export default {
         category: "pastry",
         scale: 0.9
     },
+    "rôtie": {
+        article: "une",
+        category: "pastry",
+        scale: 0.7
+    },
     "croissant": {
         article: "un",
         category: "pastry",
@@ -116,6 +121,11 @@ export default {
         article: "du",
         category: "pastry",
         scale: 0.7
+    },
+    "miel": {
+        article: "du",
+        category: "pastry",
+        scale: 0.8
     },
     "confiture": {
         article: "une",
