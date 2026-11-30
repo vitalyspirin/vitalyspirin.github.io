@@ -157,5 +157,9 @@ export default {
         category: "dairy",
         scale: 0.6
     },
-
+    "yogourt": {
+        article: "du",
+        category: "dairy",
+        scale: 0.8
+    },
 }
