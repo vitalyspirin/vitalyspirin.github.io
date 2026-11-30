@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440">
+  <defs>
+    
+    <linearGradient id="waffleTopGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#F7B356" />
+      <stop offset="50%" stop-color="#F4AC4B" />
+      <stop offset="100%" stop-color="#ECA03E" />
+    </linearGradient>
+
+    
+    <linearGradient id="leftWallGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DD822B" />
+      <stop offset="100%" stop-color="#D47620" />
+    </linearGradient>
+
+    
+    <linearGradient id="rightWallGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E38932" />
+      <stop offset="100%" stop-color="#DC7E26" />
+    </linearGradient>
+
+    
+    <g id="wafflePocket">
+      
+      <path d="M 0 -24
+               L 34 -4
+               C 38 -1.5, 38 1.5, 34 4
+               L 0 24
+               C -3 25.8, -7 25.8, -10 24
+               L -44 4
+               C -48 1.5, -48 -1.5, -44 -4
+               L -10 -24
+               C -7 -25.8, -3 -25.8, 0 -24 Z" fill="#E38A33" />
+
+      
+      <path d="M -10 -24
+               C -7 -25.8, -3 -25.8, 0 -24
+               L 0 -8
+               L -38 14
+               L -44 4
+               C -48 1.5, -48 -1.5, -44 -4 Z" fill="#BE6318" />
+
+      
+      <path d="M -4 -25
+               L 34 -4
+               C 38 -1.5, 38 1.5, 34 4
+               L 28 14
+               L -4 -5 Z" fill="#D37622" />
+
+      
+      <path d="M -4 -6
+               L 29 13
+               L 0 24
+               C -3 25.8, -7 25.8, -10 24
+               L -39 13 Z" fill="#DF852E" />
+    </g>
+  </defs>
+
+  
+  <rect width="600" height="440" fill="#FFFFFF" />
+
+  
+  
+  
+  <g id="waffle-base">
+    
+    <path d="M 18 214
+             L 24 244
+             C 28 260, 42 272, 60 282
+             L 282 414
+             C 296 422, 312 422, 326 414
+             L 548 282
+             C 566 272, 580 260, 584 244
+             L 590 214
+             Z" fill="url(#leftWallGrad)" />
+
+    
+    <path d="M 304 374
+             L 584 214
+             L 584 244
+             C 580 260, 566 272, 548 282
+             L 326 414
+             C 318 418, 310 420, 304 420
+             Z" fill="url(#rightWallGrad)" />
+
+    
+    <path d="M 10 206
+             C 8 220, 22 228, 36 226
+             C 48 224, 58 238, 74 246
+             C 90 254, 102 252, 114 262
+             C 126 272, 138 282, 156 286
+             C 172 290, 184 294, 196 306
+             C 208 318, 224 324, 240 330
+             C 256 336, 266 346, 282 356
+             C 294 364, 302 366, 304 366
+             L 304 344
+             L 18 194 Z" fill="#E8933B" />
+
+    
+    <path d="M 598 206
+             C 600 220, 586 228, 572 226
+             C 560 224, 550 238, 534 246
+             C 518 254, 506 252, 494 262
+             C 482 272, 470 282, 452 286
+             C 436 290, 424 294, 412 306
+             C 400 318, 384 324, 368 330
+             C 352 336, 342 346, 326 356
+             C 314 364, 306 366, 304 366
+             L 304 344
+             L 590 194 Z" fill="#EC9942" />
+  </g>
+
+  
+  
+  
+  <g id="waffle-top">
+    
+    <path d="M 284 22
+             C 296 14, 312 14, 324 22
+             L 578 172
+             C 596 182, 598 204, 580 216
+             L 326 366
+             C 312 374, 296 374, 282 366
+             L 28 216
+             C 10 204, 12 182, 30 172
+             Z" fill="#EE9D42" />
+
+    
+    <path d="M 286 20
+             C 298 13, 310 13, 322 20
+             L 568 166
+             C 582 174, 582 188, 568 196
+             L 322 342
+             C 310 349, 298 349, 286 342
+             L 40 196
+             C 26 188, 26 174, 40 166
+             Z" fill="url(#waffleTopGrad)" />
+
+    
+    
+    
+    <g id="waffle-grid-pockets">
+      
+      <use href="#wafflePocket" transform="translate(309, 54)" />
+      <use href="#wafflePocket" transform="translate(373, 92)" />
+      <use href="#wafflePocket" transform="translate(437, 130)" />
+      <use href="#wafflePocket" transform="translate(501, 168)" />
+
+      
+      <use href="#wafflePocket" transform="translate(245, 92)" />
+      <use href="#wafflePocket" transform="translate(309, 130)" />
+      <use href="#wafflePocket" transform="translate(373, 168)" />
+      <use href="#wafflePocket" transform="translate(437, 206)" />
+
+      
+      <use href="#wafflePocket" transform="translate(181, 130)" />
+      <use href="#wafflePocket" transform="translate(245, 168)" />
+      <use href="#wafflePocket" transform="translate(309, 206)" />
+      <use href="#wafflePocket" transform="translate(373, 244)" />
+
+      
+      <use href="#wafflePocket" transform="translate(117, 168)" />
+      <use href="#wafflePocket" transform="translate(181, 206)" />
+      <use href="#wafflePocket" transform="translate(245, 244)" />
+      <use href="#wafflePocket" transform="translate(309, 282)" />
+    </g>
+
+    
+    <path d="M 40 166 L 286 20 C 298 13, 310 13, 322 20 L 568 166" fill="none" stroke="#FBC574" stroke-width="3" stroke-linecap="round" opacity="0.7" />
+  </g>
+</svg>

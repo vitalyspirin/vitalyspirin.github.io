@@ -37,7 +37,7 @@ export default {
         category: "pastry",
         scale: 0.8
     },
-    "beignet": {
+    "beigne": {
         article: "un",
         category: "pastry",
         scale: 0.6
@@ -62,15 +62,15 @@ export default {
         category: "pastry",
         scale: 0.8
     },
-    "gâteau au fromage": {
-        article: "un",
-        category: "pastry",
-        scale: 0.8
-    },
     "morceau de gâteau": {
         article: "un",
         category: "pastry",
         scale: 1
+    },
+    "gâteau au fromage": {
+        article: "un",
+        category: "pastry",
+        scale: 0.8
     },
     "brioche à la cannelle": {
         article: "une",
@@ -116,6 +116,11 @@ export default {
         article: "des",
         category: "pastry",
         scale: 1
+    },
+    "gaufre": {
+        article: "une",
+        category: "pastry",
+        scale: 0.8
     },
     "sirop d'érable": {
         article: "du",
