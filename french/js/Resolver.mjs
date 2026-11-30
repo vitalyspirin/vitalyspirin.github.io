@@ -40,7 +40,7 @@ export class Resolver {
         "adjective-position.html": "pdf/adjective-position.pdf",
         "adjective-gender.html": "pdf/adjective-gender-number.pdf",
         "adjective-number.html": "pdf/adjective-gender-number.pdf",
-        "pastries.html": "pdf/pastries-dairies.pdf",
+        "pastries-dairies.html": "pdf/pastries-dairies.pdf",
         "il-est.html": "pdf/il-est.pdf",
         "h-muet.html?A1&A2&title=1": "pdf/h-muet.doc.html",
         "mien-sien.html": "pdf/mon-ton-son.pdf",
