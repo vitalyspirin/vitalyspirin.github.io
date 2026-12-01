@@ -829,7 +829,7 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/pastries-dairies.pdf",
-                "exercise": ["exercises/vocabulary/pastries.html"]
+                "exercise": ["exercises/vocabulary/pastries-dairies.html"]
             }
         },
         "Les produits de base et les condiments": {
@@ -856,7 +856,7 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/pastries-dairies.pdf",
-                "exercise": ["exercises/vocabulary/pastries.html"]
+                "exercise": ["exercises/vocabulary/pastries-dairies.html"]
             }
         },
         "Les magasins": {
@@ -951,7 +951,7 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/amener-emmener.pdf",
-                "exercise": ["exercises/vocabulary/amener-emmene.html"]
+                "exercise": ["exercises/vocabulary/amener-emmener.html"]
             }
         },
         "Savoir ou Connaitre?": {
