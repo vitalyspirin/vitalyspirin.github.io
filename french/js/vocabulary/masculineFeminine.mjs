@@ -577,7 +577,7 @@ export default {
     },
     "croix": {
         article: "une",
-        level: "A1"
+        level: "A2"
     },
     "musique": {
         article: "une",
@@ -694,5 +694,9 @@ export default {
     "espoir": {
         article: "un",
         level: "B1"
+    },
+    "doigt": {
+        article: "un",
+        level: "A1"
     },
 }
