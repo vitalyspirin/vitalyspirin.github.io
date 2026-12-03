@@ -2,12 +2,29 @@
 
 "use strict";
 
+import BaseObject from "./BaseObject.mjs";
+import StatsPageBuilder from "./StatsPageBuilder.mjs";
 
-export default class Storage {
+
+export default class Storage extends BaseObject {
     static CONFIG_KEY = 'CONFIG';
     static STATS_KEY = 'STATS';
 
+    static isEventListenersEnabled = false;
+
+    static enableEventListeners() {
+        if (this.isEventListenersEnabled) return;
+
+        this.isEventListenersEnabled = true;
+
+        window.addEventListener("storage", () => {
+            StatsPageBuilder.buildPage();
+        });
+    }
+
     static getStatsKeyList() {
+        this.enableEventListeners();
+
         const data = JSON.parse(localStorage.getItem(this.STATS_KEY)) ?? [];
 
         const pagesKeys = Object.keys(data);

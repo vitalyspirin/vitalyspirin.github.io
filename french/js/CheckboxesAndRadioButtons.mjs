@@ -40,7 +40,7 @@ export class CheckboxesAndRadioButtons {
 
         numberOfDaysElement.onchange = () => {
             Storage.saveConfigForKey(page, numberOfDaysElement.name, numberOfDaysElement.value);
-            StatsPageBuilder.restoreTHead();
+
             StatsPageBuilder.buildPage();
         }
     }

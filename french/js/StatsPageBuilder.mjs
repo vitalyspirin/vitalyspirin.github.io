@@ -91,6 +91,10 @@ export default class StatsPageBuilder extends BaseObject {
     static tHeadOriginal = null; // value of thead.innerHTML
 
     static buildPage() {
+        // thead is modified in #processRecentDates() method, 
+        // so we need to restore it before building page again
+        this.restoreTHead();
+
         this.showWebPageIsBusy();
 
         // we need async to show "busy" cursor while building page
@@ -387,15 +391,17 @@ export default class StatsPageBuilder extends BaseObject {
     }
 
     static restoreTHead() {
-        document.getElementsByTagName('thead')[0].innerHTML = this.tHeadOriginal;
+        if (this.tHeadOriginal === null) {
+            this.saveTHead();
+        } else {
+            document.getElementsByTagName('thead')[0].innerHTML = this.tHeadOriginal;
+        }
     }
 
     /**
      * @param {number} numberOfRecentDays
      */
     static #processRecentDates(numberOfRecentDays) {
-        this.saveTHead();
-
         let dateCounter = 0;
 
         let trElement = document.querySelector('tbody tr.first-date');
