@@ -87,7 +87,20 @@ export default class StatsPageBuilder extends BaseObject {
     static DAYS_WITHOUT_EXERCISE_FOR_CRITICAL_BREAK = 30 * 6; // number of days without doing particular exercise
     static DAYS_WITHOUT_EXERCISE_FOR_VERY_CRITICAL_BREAK = 30 * 9; // number of days without doing particular exercise
 
+    /** @type {string} */
+    static tHeadOriginal = null; // value of thead.innerHTML
+
     static buildPage() {
+        this.showWebPageIsBusy();
+
+        // we need async to show "busy" cursor while building page
+        setTimeout(() => {
+            this.buildPageAsync();
+            this.showWebPageNotBusy();
+        }, 0);
+    }
+
+    static async buildPageAsync() {
         this.#buildStatsObject();
 
         const templateElement = /** @type {HTMLTemplateElement} */
@@ -97,6 +110,7 @@ export default class StatsPageBuilder extends BaseObject {
             (templateElement.content.firstElementChild);
 
         const tbodyElement = document.getElementsByTagName('tbody')[0];
+        tbodyElement.replaceChildren(/* replace with nothing = remove all */);
 
         this.#fillRowsForFirstAndLastDates(tbodyElement, templateTableRow);
 
@@ -134,6 +148,7 @@ export default class StatsPageBuilder extends BaseObject {
         /** @type {HTMLElement} */ (document.querySelector('a.info-icon'))
             .style.visibility = 'visible';
     }
+
 
     /**
      * @param {HTMLTableSectionElement} tbodyElement
@@ -363,12 +378,27 @@ export default class StatsPageBuilder extends BaseObject {
     }
 
     /**
+     * save original thead to use it when user changes 'number of last days'
+     */
+    static saveTHead() {
+        if (this.tHeadOriginal === null) {
+            this.tHeadOriginal = document.getElementsByTagName('thead')[0].innerHTML;
+        }
+    }
+
+    static restoreTHead() {
+        document.getElementsByTagName('thead')[0].innerHTML = this.tHeadOriginal;
+    }
+
+    /**
      * @param {number} numberOfRecentDays
      */
     static #processRecentDates(numberOfRecentDays) {
+        this.saveTHead();
+
         let dateCounter = 0;
 
-        let trElement = document.querySelector('tbody tr:first-of-type');
+        let trElement = document.querySelector('tbody tr.first-date');
 
         do {
             // "title" attribute was set before to cells with stats values (with percent value)
@@ -443,7 +473,8 @@ export default class StatsPageBuilder extends BaseObject {
     }
 
     /**
-     * This method is used to populate the "mini" table with exercise titles (like "Il est", "Impératif" etc)
+     * This method is used to populate the "mini" table 
+     * with exercise titles (like "Il est", "Impératif" etc)
      * 
      * @param {string} statsPageKey 
      * @returns string?

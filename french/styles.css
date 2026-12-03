@@ -17,6 +17,14 @@ body {
     --section-header-color: #2a5f6e;
 }
 
+body.busy,
+body.busy label,
+body.busy input,
+body.busy input[type="number"]::-webkit-inner-spin-button,
+body.busy input[type="number"]::-webkit-outer-spin-button {
+    cursor: wait;
+}
+
 body main {
     width: 50em;
     margin: auto;
