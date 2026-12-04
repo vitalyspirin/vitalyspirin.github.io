@@ -51,8 +51,10 @@ export class ErrorCounter {
 
         ErrorCounterObj.init(verbTenseList);
 
+        // page masculine-feminine.html has control panel with 
+        // (fieldset input[type="radio"]) so exclude it.
         const allInputElements = /** @type {NodeListOf<HTMLInputElement>} */ (document.
-            querySelectorAll(':is(input[type="text"], input[type="radio"])'));
+            querySelectorAll(':is(input[type="text"], input[type="radio"]:not(fieldset input[type="radio"]))'));
 
         if (allInputElements.length === 0) {
             StatsFooter.hideStats();

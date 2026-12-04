@@ -150,7 +150,7 @@ input[type="text"].failed:not(:invalid) {
 }
 
 /* for radio button */
-article.text label:has(input[type="radio"]:checked:not(:required)) {
+article.text label:has(input[type="radio"]:checked:not(:required)):not(fieldset > label) {
     background-color: #fc8181;
 }
 
@@ -550,6 +550,26 @@ td.best-result {
     display: none;
 }
 
+/* masculine-feminine.html */
+article.un-une label:first-child:after {
+    content: "un ";
+}
+article.mon-ma label:first-child:after {
+    content: "mon ";
+}
+article.son-sa label:first-child:after {
+    content: "son ";
+}
+
+article.un-une label:last-child:after {
+    content: "une ";
+}
+article.mon-ma label:last-child:after {
+    content: "ma ";
+}
+article.son-sa label:last-child:after {
+    content: "sa ";
+}
 /* verbs-and-prepositions.html, h-muet.html */
 article.A1 li.CEFR,
 article.A1 li.section-to-practice-one-verbe,
@@ -645,6 +665,13 @@ article.part-4 ol.nested>li.part-4 {
     display: block;
 }
 
+/* for pages: Index, Stats, Masculine-feminine */
+fieldset {
+    margin: 2em auto;
+    padding: 1em 1em;
+    text-align: left;
+}
+
 /* ------------------------------------------------ */
 /* stats page */
 
@@ -653,13 +680,8 @@ article.part-4 ol.nested>li.part-4 {
     font-style: italic;
 }
 
-/* for Stats and Index pages */
-/*#stats-page*/
-fieldset {
+#stats-page fieldset, #index fieldset{
     width: 64em;
-    margin: 2em auto;
-    padding: 1em 1em;
-    text-align: left;
 }
 
 #stats-page legend {

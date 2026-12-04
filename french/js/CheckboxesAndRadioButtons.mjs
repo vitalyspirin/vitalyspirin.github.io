@@ -9,7 +9,7 @@ import Storage from './Storage.mjs';
 export class CheckboxesAndRadioButtons {
 
     static setValuesBasedOnConfig(self = this) {
-        if (document.getElementsByTagName('iframe').length != 0) {
+        if (document.getElementsByTagName('iframe#cefr-checkboxes').length != 0) {
             // wait till checkbox iframe is loaded
             setTimeout(self.setValuesBasedOnConfig, 20, self);
         } else {
@@ -74,7 +74,7 @@ export class CheckboxesAndRadioButtons {
     static setRadioButtonsBasedOnConfig(page, self = this) {
 
         const radioList = /** @type {NodeListOf<HTMLInputElement>} */
-            (document.querySelectorAll('input[type="radio"]'));
+            (document.querySelectorAll('fieldset input[type="radio"]'));
 
         radioList.forEach((radioElement) => {
             if (Storage.getConfigDataForKey(page, radioElement.name) != null) {

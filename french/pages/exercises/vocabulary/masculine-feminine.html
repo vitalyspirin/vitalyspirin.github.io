@@ -22,6 +22,9 @@
 
         import Exercise from '../../../js/Exercise.mjs';
         Exercise.init().useOneTimerOnly();
+
+        import { CheckboxesAndRadioButtons } from '../../../js/CheckboxesAndRadioButtons.mjs';
+        CheckboxesAndRadioButtons.setValuesBasedOnConfig();
     </script>
 </head>
 
@@ -32,18 +35,30 @@
             <h2>Exercices et corrigé</h2>
 
             <section class="radio-buttons">
-                <h3>Choisissez <i>un</i> ou <i>une</i> devant les mots suivants.</h3>
+                <fieldset class="control-panel">
+                    <legend>Déterminant</legend>
+                    <label class="for-radio">
+                        <input type="radio" name="determiner" value="un-une" checked />un/une
+                    </label>
+                    <label class="for-radio">
+                        <input type="radio" name="determiner" value="mon-ma" />mon/ma
+                    </label>
+                    <label class="for-radio">
+                        <input type="radio" name="determiner" value="son-sa" />son/sa
+                    </label>
+                </fieldset>
+                <h3>Choisissez le <i>déterminant</i> approprié devant les mots suivants.</h3>
 
                 <ol id="word-list">
                     <template id="template-li-for-one-word">
                         <li class="CEFR">
                             <span>
                                 <label>
-                                    <input type="radio" data-type="two-choices" name="" value="un" />un
+                                    <input type="radio" data-type="two-choices" name="" value="un" />
                                 </label>
 
                                 <label>
-                                    <input type="radio" data-type="two-choices" name="" value="une" />une
+                                    <input type="radio" data-type="two-choices" name="" value="une" />
                                 </label>
                             </span>
                             <span title="article">word</span>
