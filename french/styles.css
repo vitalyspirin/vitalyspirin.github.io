@@ -551,25 +551,30 @@ td.best-result {
 }
 
 /* masculine-feminine.html */
-article.un-une label:first-child:after {
+article.un-une ol label:first-child:after {
     content: "un ";
 }
-article.mon-ma label:first-child:after {
+
+article.mon-ma ol label:first-child:after {
     content: "mon ";
 }
-article.son-sa label:first-child:after {
+
+article.son-sa ol label:first-child:after {
     content: "son ";
 }
 
-article.un-une label:last-child:after {
+article.un-une ol label:last-child:after {
     content: "une ";
 }
-article.mon-ma label:last-child:after {
+
+article.mon-ma ol label:last-child:after {
     content: "ma ";
 }
-article.son-sa label:last-child:after {
+
+article.son-sa ol label:last-child:after {
     content: "sa ";
 }
+
 /* verbs-and-prepositions.html, h-muet.html */
 article.A1 li.CEFR,
 article.A1 li.section-to-practice-one-verbe,
@@ -680,7 +685,8 @@ fieldset {
     font-style: italic;
 }
 
-#stats-page fieldset, #index fieldset{
+#stats-page fieldset,
+#index fieldset {
     width: 64em;
 }
 
