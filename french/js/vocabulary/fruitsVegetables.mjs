@@ -224,16 +224,23 @@ export default {
     },
     "petit pois": {
         article: "un",
-        category: "vegetables"
+        category: "vegetables",
+        scale: 1.1
+    },
+    "haricot vert": {
+        article: "un",
+        category: "vegetables",
+        scale: 1.1
+    },
+    "fève": {
+        article: "une",
+        category: "vegetables",
+        scale: 1.4
     },
     "pois chiche": {
         article: "un",
         category: "vegetables",
         scale: 0.5
-    },
-    "haricot vert": {
-        article: "un",
-        category: "vegetables"
     },
     "poireau": {
         article: "un",
