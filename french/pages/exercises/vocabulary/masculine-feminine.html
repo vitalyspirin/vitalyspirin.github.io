@@ -18,13 +18,15 @@
         import wordList, { audioFileFolder } from '../../../js/vocabulary/masculineFeminine.mjs';
         import PageBuilderForWordList from '../../../js/PageBuilderForWordList.mjs';
 
+        import { CheckboxesAndRadioButtons } from '../../../js/CheckboxesAndRadioButtons.mjs';
+        CheckboxesAndRadioButtons.setValuesBasedOnConfig();
+
         PageBuilderForWordList.build(wordList, audioFileFolder);
 
         import Exercise from '../../../js/Exercise.mjs';
-        Exercise.init().useOneTimerOnly();
-
-        import { CheckboxesAndRadioButtons } from '../../../js/CheckboxesAndRadioButtons.mjs';
-        CheckboxesAndRadioButtons.setValuesBasedOnConfig();
+        // because HTML is dynamically generated, we need to wait for the CSS to be 
+        // applied (otherwise checkVisibility() doesn't work properly)
+        setTimeout(() => Exercise.init().useOneTimerOnly(), 0);
     </script>
 </head>
 
@@ -55,29 +57,29 @@
                         <li class="CEFR">
                             <span class="un-une">
                                 <label>
-                                    <input type="radio" data-type="two-choices" name="" value="un" />un
+                                    <input type="radio" class="un-une" data-type="two-choices" name="" value="un" />un
                                 </label>
 
                                 <label>
-                                    <input type="radio" data-type="two-choices" name="" value="une" />une
+                                    <input type="radio" class="un-une" data-type="two-choices" name="" value="une" />une
                                 </label>
                             </span>
                             <span class="mon-ma">
                                 <label>
-                                    <input type="radio" data-type="two-choices" name="" value="un" />mon
+                                    <input type="radio" class="mon-ma" data-type="two-choices" name="" value="un" />mon
                                 </label>
 
                                 <label>
-                                    <input type="radio" data-type="two-choices" name="" value="une" />ma
+                                    <input type="radio" class="mon-ma" data-type="two-choices" name="" value="une" />ma
                                 </label>
                             </span>
                             <span class="son-sa">
                                 <label>
-                                    <input type="radio" data-type="two-choices" name="" value="un" />son
+                                    <input type="radio" class="son-sa" data-type="two-choices" name="" value="un" />son
                                 </label>
 
                                 <label>
-                                    <input type="radio" data-type="two-choices" name="" value="une" />sa
+                                    <input type="radio" class="son-sa" data-type="two-choices" name="" value="une" />sa
                                 </label>
                             </span>
 
