@@ -3,11 +3,12 @@
 "use strict";
 
 import HtmlHelper from './HtmlHelper.mjs';
+import BaseObject from './BaseObject.mjs';
 import { Resolver } from './Resolver.mjs';
 import { SpeakerPhone } from './SpeakerPhone.mjs';
 import Utils from './Utils.mjs';
 
-export default class PageBuilderForWordList {
+export default class PageBuilderForWordList extends BaseObject {
 
     /**
      * @param {Record<string, {article: string, level: string, translation?: string}>} wordListStructure 
@@ -33,7 +34,8 @@ export default class PageBuilderForWordList {
             }
             wordElement.setAttribute('title', titleHint);
 
-            worldLiBlock.querySelectorAll('input')
+            (/** @type {NodeListOf<HTMLInputElement>} */
+                (worldLiBlock.querySelectorAll('.un-une input')))
                 .forEach((inputElement) => {
                     inputElement.setAttribute('name', word);
                     if (inputElement.value === wordListStructure[word].article) {
@@ -41,6 +43,18 @@ export default class PageBuilderForWordList {
                     }
                 });
 
+            (/** @type {NodeListOf<HTMLInputElement>} */
+                (worldLiBlock.querySelectorAll('.mon-ma input, .son-sa input')))
+                .forEach((inputElement) => {
+                    inputElement.setAttribute('name', word);
+                    if (this.utils.startsWithVowel(word)) {
+                        if (inputElement.value === 'un') {
+                            inputElement.setAttribute('required', 'required');
+                        }
+                    } else if (inputElement.value === wordListStructure[word].article) {
+                        inputElement.setAttribute('required', 'required');
+                    }
+                });
             /** @type HTMLElement */
             let speakerPhoneElement = worldLiBlock.querySelector(".speakerphone");
             let audioFullFileName = Resolver.AUDIO_BASE_PATH +

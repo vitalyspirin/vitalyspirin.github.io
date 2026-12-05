@@ -488,7 +488,7 @@ td.best-result {
     float: left;
 }
 
-/* we need not(.span-third-two-thirds) for exercise_devoir_pouvoir_falloir_vouloir.html */
+/* we need :not(.span-third-two-thirds) for exercise_devoir_pouvoir_falloir_vouloir.html */
 .text section:not(.first-span-grows):not(.no-growth):not(.radio-buttons)>*:not(.span-third-two-thirds) li span:nth-of-type(2):not(:has(i)),
 .text section:not(.radio-buttons) li span:nth-of-type(3) {
     display: inline-flex;
@@ -532,7 +532,8 @@ td.best-result {
     margin-right: 2em;
 }
 
-.text section li span:nth-child(2) label:first-of-type {
+/* present-subjunctive.html, present-perfect-subjunctive.html */
+.text section.span-third li span:nth-child(2) label:first-of-type {
     margin-left: -3em;
 }
 
@@ -551,29 +552,18 @@ td.best-result {
 }
 
 /* masculine-feminine.html */
-article.un-une ol label:first-child:after {
-    content: "un ";
+article.un-une ol span:not(.un-une):not(.word) {
+    display: none;
 }
 
-article.mon-ma ol label:first-child:after {
-    content: "mon ";
+article.mon-ma ol span:not(.mon-ma):not(.word) {
+    display: none;
 }
 
-article.son-sa ol label:first-child:after {
-    content: "son ";
+article.son-sa ol span:not(.son-sa):not(.word) {
+    display: none;
 }
 
-article.un-une ol label:last-child:after {
-    content: "une ";
-}
-
-article.mon-ma ol label:last-child:after {
-    content: "ma ";
-}
-
-article.son-sa ol label:last-child:after {
-    content: "sa ";
-}
 
 /* verbs-and-prepositions.html, h-muet.html */
 article.A1 li.CEFR,

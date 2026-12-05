@@ -42,6 +42,13 @@ export default class Utils {
     }
 
     /**
+      * @param {string} str
+      */
+    static startsWithVowel(str) {
+        return /^[aeiouyàâäéèêëîïôöùûüÿ]/i.test(str.trim());
+    }
+
+    /**
      * @param {number} timestamp
      */
     static timestampToDate(timestamp) {
