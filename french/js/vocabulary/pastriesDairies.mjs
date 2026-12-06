@@ -142,6 +142,11 @@ export default {
         category: "dairy",
         scale: 0.8
     },
+    "crème fouettée": {
+        article: "de la",
+        category: "dairy",
+        scale: 0.5
+    },
     "fromage": {
         article: "du",
         category: "dairy",
