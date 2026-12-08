@@ -15,11 +15,12 @@ export default class PageBuilderForWordList extends BaseObject {
      * @param {string} fileFolder 
      */
     static build(wordListStructure, fileFolder) {
-        const wordList = document.getElementById('word-list');
-
         let templateBlock = /** @type {HTMLTemplateElement} */ (
             document.getElementById('template-li-for-one-word')
         ).content.firstElementChild;
+
+        const wordListContainer = document.getElementById('word-list');
+        wordListContainer.innerHTML = '';
 
         for (let word in wordListStructure) {
             let worldLiBlock = /** @type {HTMLElement} */ (templateBlock.cloneNode(true));
@@ -66,10 +67,10 @@ export default class PageBuilderForWordList extends BaseObject {
                 audioFullFileName
             );
 
-            wordList.append(worldLiBlock);
+            wordListContainer.append(worldLiBlock);
         };
 
-        HtmlHelper.randomizeLiList(wordList);
+        HtmlHelper.randomizeLiList(wordListContainer);
     }
 
 }

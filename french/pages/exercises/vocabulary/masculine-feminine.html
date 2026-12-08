@@ -19,7 +19,9 @@
         import PageBuilderForWordList from '../../../js/PageBuilderForWordList.mjs';
 
         import { CheckboxesAndRadioButtons } from '../../../js/CheckboxesAndRadioButtons.mjs';
-        CheckboxesAndRadioButtons.setValuesBasedOnConfig();
+        CheckboxesAndRadioButtons.setValuesBasedOnConfig(() => {
+            PageBuilderForWordList.build(wordList, audioFileFolder);
+        });
 
         PageBuilderForWordList.build(wordList, audioFileFolder);
 
@@ -53,47 +55,48 @@
                 <h3>Choisissez le <i>déterminant</i> approprié devant les mots suivants.</h3>
 
                 <ol id="word-list">
-                    <template id="template-li-for-one-word">
-                        <li class="CEFR">
-                            <span class="un-une">
-                                <label>
-                                    <input type="radio" class="un-une" data-type="two-choices" name="" value="un" />un
-                                </label>
-
-                                <label>
-                                    <input type="radio" class="un-une" data-type="two-choices" name="" value="une" />une
-                                </label>
-                            </span>
-                            <span class="mon-ma">
-                                <label>
-                                    <input type="radio" class="mon-ma" data-type="two-choices" name="" value="un" />mon
-                                </label>
-
-                                <label>
-                                    <input type="radio" class="mon-ma" data-type="two-choices" name="" value="une" />ma
-                                </label>
-                            </span>
-                            <span class="son-sa">
-                                <label>
-                                    <input type="radio" class="son-sa" data-type="two-choices" name="" value="un" />son
-                                </label>
-
-                                <label>
-                                    <input type="radio" class="son-sa" data-type="two-choices" name="" value="une" />sa
-                                </label>
-                            </span>
-
-                            <span class="word" title="article">word</span>
-
-                            <button class="speakerphone" tabindex="-1">
-                                <audio></audio>
-                            </button>
-
-                        </li>
-                    </template>
 
                 </ol>
             </section>
+
+            <template id="template-li-for-one-word">
+                <li class="CEFR">
+                    <span class="un-une">
+                        <label>
+                            <input type="radio" class="un-une" data-type="two-choices" name="" value="un" />un
+                        </label>
+
+                        <label>
+                            <input type="radio" class="un-une" data-type="two-choices" name="" value="une" />une
+                        </label>
+                    </span>
+                    <span class="mon-ma">
+                        <label>
+                            <input type="radio" class="mon-ma" data-type="two-choices" name="" value="un" />mon
+                        </label>
+
+                        <label>
+                            <input type="radio" class="mon-ma" data-type="two-choices" name="" value="une" />ma
+                        </label>
+                    </span>
+                    <span class="son-sa">
+                        <label>
+                            <input type="radio" class="son-sa" data-type="two-choices" name="" value="un" />son
+                        </label>
+
+                        <label>
+                            <input type="radio" class="son-sa" data-type="two-choices" name="" value="une" />sa
+                        </label>
+                    </span>
+
+                    <span class="word" title="article">word</span>
+
+                    <button class="speakerphone" tabindex="-1">
+                        <audio></audio>
+                    </button>
+
+                </li>
+            </template>
 
             <iframe id="error-counter" src="../../partials/error-counter.html"
                 onload="this.before(...(this.contentWindow.document.body||this.contentWindow.document).children);this.remove()"></iframe>

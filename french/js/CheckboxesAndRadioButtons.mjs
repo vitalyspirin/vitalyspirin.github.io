@@ -3,25 +3,26 @@
 
 "use strict";
 
+import BaseObject from './BaseObject.mjs';
 import StatsPageBuilder from './StatsPageBuilder.mjs';
 import Storage from './Storage.mjs';
 
-export class CheckboxesAndRadioButtons {
+export class CheckboxesAndRadioButtons extends BaseObject {
 
-    static setValuesBasedOnConfig(self = this) {
+    static setValuesBasedOnConfig(func = (() => { })) {
         if (document.getElementsByTagName('iframe#cefr-checkboxes').length != 0) {
             // wait till checkbox iframe is loaded
-            setTimeout(self.setValuesBasedOnConfig, 20, self);
+            setTimeout(this.setValuesBasedOnConfig, 20);
         } else {
             let page = window.location.pathname.split('/').pop() + window.location.search;
 
-            self.setCheckboxesBasedOnConfig(page, self);
-            self.setRadioButtonsBasedOnConfig(page, self);
+            this.setCheckboxesBasedOnConfig(page);
+            this.setRadioButtonsBasedOnConfig(page);
 
-            self.setEventHandlers(page, self);
-            self.addCssClassesBasedOnSelection();
+            this.setEventHandlers(page, func);
+            this.addCssClassesBasedOnSelection();
 
-            self.setNumberOfDays(page);
+            this.setNumberOfDays(page);
         }
     }
 
@@ -47,10 +48,9 @@ export class CheckboxesAndRadioButtons {
 
     /**
      * @param {string} page 
-     * @param {*}self 
      * @returns 
      */
-    static setCheckboxesBasedOnConfig(page, self = this) {
+    static setCheckboxesBasedOnConfig(page) {
         const checkboxList = /** @type {NodeListOf<HTMLInputElement>} */
             (document.querySelectorAll('#checkboxes input[type="checkbox"]'));
 
@@ -69,9 +69,8 @@ export class CheckboxesAndRadioButtons {
 
     /**
      * @param {string} page 
-     * @param {*} self 
      */
-    static setRadioButtonsBasedOnConfig(page, self = this) {
+    static setRadioButtonsBasedOnConfig(page) {
 
         const radioList = /** @type {NodeListOf<HTMLInputElement>} */
             (document.querySelectorAll('fieldset input[type="radio"]'));
@@ -87,9 +86,9 @@ export class CheckboxesAndRadioButtons {
 
     /**
      * @param {string} page 
-     * @param {*} self 
+     * @param {function(): void } func
      */
-    static setEventHandlers(page, self = this) {
+    static setEventHandlers(page, func) {
         const checkboxAndRadioList = /** @type {NodeListOf<HTMLInputElement>} */
             (document.querySelectorAll('#checkboxes input[type="checkbox"], input[type="radio"]'));
 
@@ -107,7 +106,13 @@ export class CheckboxesAndRadioButtons {
                     checkboxOrRadioElement.name,
                     value
                 );
-                self.addCssClassesBasedOnSelection();
+                this.addCssClassesBasedOnSelection();
+
+                this.showWebPageIsBusy();
+                setTimeout(() => {
+                    func();
+                    this.showWebPageNotBusy();
+                }, 0);
             }
         });
     }
