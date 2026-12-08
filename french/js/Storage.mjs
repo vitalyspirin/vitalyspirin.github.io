@@ -18,10 +18,11 @@ export default class Storage extends BaseObject {
         this.isEventListenersEnabled = true;
 
         window.addEventListener("storage", () => {
-            StatsPageBuilder.buildPage();
+            StatsPageBuilder.buildPage(); // inside it will call showWebPageIsBusy()
         });
     }
 
+    // called from StatsPageBuilder.buildPage()
     static getStatsKeyList() {
         this.enableEventListeners();
 
