@@ -126,8 +126,8 @@ article.verb-list-mixed-tenses .speakerphone {
     align-items: center;
 }
 
-/* for page h-muet.html */
-section.radio-buttons .speakerphone {
+/* for page h-muet.html, masculine-feminine.html, noun-number.html */
+li>.speakerphone {
     position: relative;
     top: 0.30em;
 }

@@ -69,6 +69,7 @@ saveAudioFilesForWordList(wordListFruitsVegetables, audioFileFolderFruitsVegetab
 saveAudioFilesForWordList(wordListMeatSeafood, audioFileFolderMeatSeafood);
 saveAudioFilesForWordList(wordListPastries, audioFileFolderPastries);
 
+saveAudioFileForOneWord('des yeux', 'desyeux', 'vocabulary/others', true)
 
 /**
  * @param {Record<string, {article: string, level?:string, category?: string, scale?: number}>} wordList

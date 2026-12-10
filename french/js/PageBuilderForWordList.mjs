@@ -14,7 +14,20 @@ export default class PageBuilderForWordList extends BaseObject {
      * @param {Record<string, {article: string, level: string, translation?: string}>} wordListStructure 
      * @param {string} fileFolder 
      */
-    static build(wordListStructure, fileFolder) {
+    static async build(wordListStructure, fileFolder) {
+        this.showWebPageIsBusy();
+
+        await setTimeout(() => {
+            this.buildAsync(wordListStructure, fileFolder);
+            this.showWebPageNotBusy();
+        }, 0);
+    }
+
+    /**
+     * @param {Record<string, {article: string, level: string, translation?: string}>} wordListStructure 
+     * @param {string} fileFolder 
+     */
+    static async buildAsync(wordListStructure, fileFolder) {
         let templateBlock = /** @type {HTMLTemplateElement} */ (
             document.getElementById('template-li-for-one-word')
         ).content.firstElementChild;
@@ -56,16 +69,11 @@ export default class PageBuilderForWordList extends BaseObject {
                         inputElement.setAttribute('required', 'required');
                     }
                 });
-            /** @type HTMLElement */
-            let speakerPhoneElement = worldLiBlock.querySelector(".speakerphone");
-            let audioFullFileName = Resolver.AUDIO_BASE_PATH +
-                Utils.getAudioFileUrl(word, fileFolder, 'mp3');
 
-            SpeakerPhone.init(
-                speakerPhoneElement,
-                '', // for ErrorCounter.getErrorCounterObj('')
-                audioFullFileName
-            );
+            // add file name to audio element and event listener to speakerphone 
+            // button will be added in Exercise class
+            let audioFileName = fileFolder + '/' + word + '.mp3';
+            worldLiBlock.querySelector("audio").src = audioFileName;
 
             wordListContainer.append(worldLiBlock);
         };

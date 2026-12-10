@@ -25,7 +25,7 @@ export class SpeakerPhone {
             let audioElement = /** @type {HTMLElement} */
                 (event.currentTarget).getElementsByTagName("audio")[0];
 
-            if (audioElement.src == '') {
+            if (!audioElement.src.startsWith('blob:')) {
                 const response = await fetch(fullFileName)
                 if (!response.ok) {
                     throw new Error(`Response status: ${response.status}`);

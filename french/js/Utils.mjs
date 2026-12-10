@@ -17,7 +17,11 @@ export default class Utils {
         switch (extention) {
             case 'mp3':
                 result = '../audio/' + fileFolder + '/' +
-                    this.removeSpecialChars(str) + '.' + extention;
+                    this.removeSpecialChars(str);
+
+                if (!str.endsWith('.mp3')) {
+                    result += '.' + extention;
+                }
                 break;
 
             case 'json':

@@ -4,7 +4,10 @@
 
 import { ErrorCounter } from './ErrorCounter.mjs';
 import HtmlHelper from './HtmlHelper.mjs';
+import { Resolver } from './Resolver.mjs';
+import { SpeakerPhone } from './SpeakerPhone.mjs';
 import Timer from './Timer.mjs';
+import Utils from './Utils.mjs';
 
 export default class Exercise {
     static RANDOMIZE_CLASS_NAME = 'randomize';
@@ -21,6 +24,8 @@ export default class Exercise {
 
         this.#randomizeIfNecessary();
 
+        this.#initSpeakerPhones();
+
         ErrorCounter.initialize();
 
         return this;
@@ -30,6 +35,24 @@ export default class Exercise {
         Timer.isOneTimerOnly = true;
     }
 
+    static #initSpeakerPhones() {
+        /** @type {NodeListOf<HTMLElement>} */
+        let speakerPhoneElements = document.querySelectorAll(".speakerphone");
+
+        speakerPhoneElements.forEach((speakerPhoneElement) => {
+            let audioFileName = speakerPhoneElement.querySelector("audio")
+                .getAttribute("src");
+
+            let audioFullFileName = Resolver.AUDIO_BASE_PATH +
+                Utils.getAudioFileUrl(audioFileName, '');
+
+            SpeakerPhone.init(
+                speakerPhoneElement,
+                '', // for ErrorCounter.getErrorCounterObj('')
+                audioFullFileName
+            );
+        });
+    }
 
     /**
      * @param {URLSearchParams} urlParams

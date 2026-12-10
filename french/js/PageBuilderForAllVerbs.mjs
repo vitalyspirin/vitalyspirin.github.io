@@ -4,6 +4,7 @@
 
 import VerbTenseResolver from './VerbTenseResolver.mjs';
 
+// for all-verbes.html
 export default class PageBuilderForAllVerbs {
 
     /**

@@ -14,8 +14,8 @@
 
     <script type="module">
         "use strict";
-        import { ErrorCounter } from '../../../js/ErrorCounter.mjs';
-        ErrorCounter.initialize();
+        import Exercise from '../../../js/Exercise.mjs';
+        Exercise.init();
     </script>
 </head>
 
@@ -226,21 +226,33 @@
                             <li>
                                 <span title="messieurs">monsieur :</span>
                                 <input type="text" pattern="messieurs" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/others/messieurs.mp3"></audio>
+                                </button>
                             </li>
 
                             <li>
                                 <span title="mesdemoiselles">mademoiselle :</span>
                                 <input type="text" class="wide" pattern="mesdemoiselles" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/others/mesdemoiselles.mp3"></audio>
+                                </button>
                             </li>
 
                             <li>
                                 <span title="des yeux">un oeil :</span>
                                 <input type="text" pattern="des yeux" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/others/desyeux.mp3"></audio>
+                                </button>
                             </li>
 
                             <li>
                                 <span title="mesdames">madame :</span>
                                 <input type="text" pattern="mesdames" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/others/mesdames.mp3"></audio>
+                                </button>
                             </li>
                         </ol>
                     </section>
