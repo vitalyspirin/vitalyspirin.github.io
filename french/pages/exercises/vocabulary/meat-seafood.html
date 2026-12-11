@@ -32,8 +32,8 @@
             audioFileFolder
         );
 
-        import { ErrorCounter } from '../../../js/ErrorCounter.mjs';
-        ErrorCounter.initialize();
+        import Exercise from '../../../js/Exercise.mjs';
+        Exercise.init();
     </script>
 </head>
 
@@ -75,7 +75,7 @@
                         <input type="text" class="wide" pattern="" />
 
                         <button class="speakerphone" tabindex="-1">
-                            <audio></audio>
+                            <audio preload="none"></audio>
                         </button>
                     </div>
                 </li>

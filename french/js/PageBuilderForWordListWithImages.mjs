@@ -13,13 +13,13 @@ export default class PageBuilderForWordListWithImages {
      * @param {Record<string, {article: string, category: string, scale?: number}>} wordListObject 
      * @param {string} wordListRootElementClassName 
      * @param {string} imageFileFolder 
-     * @param {string} audiofileFolder 
+     * @param {string} audioFileFolder 
      */
     static build(
         wordListObject,
         wordListRootElementClassName,
         imageFileFolder,
-        audiofileFolder
+        audioFileFolder
     ) {
         const wordListRootElement = document.querySelector(`.${wordListRootElementClassName}`);
 
@@ -52,16 +52,10 @@ export default class PageBuilderForWordListWithImages {
                 imageElement.style.transform = `scale(${wordListObject[word].scale})`;
             }
 
-            /** @type HTMLElement */
-            let speakerPhoneElement = worldLiBlock.querySelector(".speakerphone");
-            let audioFullFileName = Resolver.AUDIO_BASE_PATH +
-                Utils.getAudioFileUrl(word, audiofileFolder, 'mp3');
-
-            SpeakerPhone.init(
-                speakerPhoneElement,
-                '', // for ErrorCounter.getErrorCounterObj('')
-                audioFullFileName
-            );
+            // add file name to audio element (event listener to speakerphone 
+            // button will be added in Exercise class)
+            let audioFileName = audioFileFolder + '/' + word + '.mp3';
+            worldLiBlock.querySelector("audio").src = audioFileName;
 
             wordListRootElement.append(worldLiBlock);
         };
