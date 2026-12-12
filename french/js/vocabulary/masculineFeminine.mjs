@@ -699,4 +699,8 @@ export default {
         article: "un",
         level: "A1"
     },
+    "ventre": {
+        article: "un",
+        level: "A1"
+    },
 }
