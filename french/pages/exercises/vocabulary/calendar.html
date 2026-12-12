@@ -14,8 +14,8 @@
 
     <script type="module">
         "use strict";
-        import { ErrorCounter } from '../../../js/ErrorCounter.mjs';
-        ErrorCounter.initialize();
+        import Exercise from '../../../js/Exercise.mjs';
+        Exercise.init();
     </script>
 </head>
 
@@ -45,16 +45,38 @@
 
                             <li>
                                 Les mois du printemps sont :
-                                <b title="mars">1 -</b> <input type="text" pattern="mars" /> ,
-                                <b title="avril">2 -</b> <input type="text" pattern="avril" /> ,
-                                <b title="mai">3 -</b> <input type="text" pattern="mai" /> .
+                                <b title="mars">1 -</b> <input type="text" pattern="mars" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/calendar/mars.mp3"></audio>
+                                </button>,
+
+                                <b title="avril">2 -</b> <input type="text" pattern="avril" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/calendar/avril.mp3"></audio>
+                                </button>,
+
+                                <b title="mai">3 -</b> <input type="text" pattern="mai" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/calendar/mai.mp3"></audio>
+                                </button>.
                             </li>
 
                             <li>
                                 Les mois de l’été sont :
-                                <b title="juin">1 -</b> <input type="text" pattern="juin" /> ,
-                                <b title="juillet">2 -</b> <input type="text" pattern="juillet" /> ,
-                                <b title="août">3 -</b> <input type="text" pattern="août" /> .
+                                <b title="juin">1 -</b> <input type="text" pattern="juin" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/calendar/juin.mp3"></audio>
+                                </button>,
+
+                                <b title="juillet">2 -</b> <input type="text" pattern="juillet" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/calendar/juillet.mp3"></audio>
+                                </button>,
+
+                                <b title="août">3 -</b> <input type="text" pattern="août" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/calendar/août.mp3"></audio>
+                                </button>.
                             </li>
 
                             <li>
@@ -66,9 +88,18 @@
 
                             <li>
                                 Les mois de l’hiver sont :
-                                <b title="décembre">1 -</b> <input type="text" pattern="décembre" /> ,
-                                <b title="janvier">2 -</b> <input type="text" pattern="janvier" /> ,
-                                <b title="février">3 -</b> <input type="text" pattern="février" /> .
+                                <b title="décembre">1 -</b> <input type="text" pattern="décembre" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/calendar/décembre.mp3"></audio>
+                                </button>,
+                                <b title="janvier">2 -</b> <input type="text" pattern="janvier" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/calendar/janvier.mp3"></audio>
+                                </button>,
+                                <b title="février">3 -</b> <input type="text" pattern="février" />
+                                <button class="speakerphone" tabindex="-1">
+                                    <audio preload="none" src="vocabulary/calendar/février.mp3"></audio>
+                                </button>.
                             </li>
 
                             <li>
