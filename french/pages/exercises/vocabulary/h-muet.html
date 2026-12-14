@@ -19,7 +19,9 @@
         PageBuilderForWordList.build(hMuet, audioFileFolder);
 
         import Exercise from '../../../js/Exercise.mjs';
-        Exercise.init().useOneTimerOnly();
+        // because HTML is dynamically generated, we need to wait for the CSS to be 
+        // applied (otherwise checkVisibility() doesn't work properly)
+        setTimeout(() => Exercise.init().useOneTimerOnly(), 0);
     </script>
 </head>
 
@@ -51,7 +53,7 @@
                             <span title="article">word</span>
 
                             <button class="speakerphone" tabindex="-1">
-                                <audio></audio>
+                                <audio preload="none"></audio>
                             </button>
 
                         </li>

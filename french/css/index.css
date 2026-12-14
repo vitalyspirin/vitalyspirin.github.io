@@ -1,0 +1,188 @@
+/* ------------------------------------------------ */
+/* index page */
+
+body#index {
+    text-align: center;
+    /*
+    --a1-color: #c58585;
+    --a2-color: #e1b70d;
+    --b1-color: #33b632;
+    --b2-color: #e14d4d;
+    --c1-color: #1f76df;
+*/
+
+    --a1-color: #CF81FF;
+    --a2-color: #1BAFF6;
+    --b1-color: #56CD01;
+    --b2-color: #FF4B4B;
+    --c1-color: #FF9602;
+
+}
+
+body {
+    font-family: sans-serif;
+    /* color of regular text in GMail (that variable is also used for testing) */
+    --text-color: #222;
+    color: var(--text-color);
+    --section-header-color: #2a5f6e;
+}
+
+body#index section {
+    color: #007f00;
+}
+
+/* for pages: Index, Stats, Masculine-feminine */
+fieldset {
+    margin: 2em auto;
+    padding: 1em 1em;
+    text-align: left;
+}
+
+body#index label:has(input[name="duration"]),
+body#index label:has(input[name="latest-dates"]) {
+    display: none !important;
+}
+
+a.settings-icon svg {
+    width: 30px;
+    height: 30px;
+}
+
+a.settings-icon {
+    position: absolute;
+    right: 1em;
+    top: 1em;
+    color: black;
+    text-decoration: none;
+}
+
+#index h1,
+.text h1,
+.text h2 {
+    font-size: 1.5em;
+    margin: 0.83em 0;
+    color: #007f00;
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    width: 16rem;
+    height: 16rem;
+    margin: 1rem;
+    border: 1px solid gainsboro;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.card header {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid gainsboro;
+    color: black;
+    position: relative;
+    color: white;
+    font-weight: bold;
+}
+
+.card.A1 header {
+    background-color: var(--a1-color);
+}
+
+.card.A1 header:after {
+    content: "A1";
+}
+
+.card.A2 header {
+    background-color: #e1b70d;
+}
+
+.card.A2 header:after {
+    content: "A2";
+}
+
+.card.B1 header {
+    background-color: #33b632;
+}
+
+.card.B1 header:after {
+    content: "B1";
+}
+
+.card.B2 header {
+    background-color: #e14d4d;
+}
+
+.card.B2 header:after {
+    content: "B2";
+}
+
+.card.C1 header {
+    background-color: #1f76df;
+}
+
+.card.C1 header:after {
+    content: "C1";
+}
+
+.card header:after {
+    position: absolute;
+    right: 0.25em;
+    top: 1em;
+    opacity: 0.5;
+}
+
+.card a,
+a.wide,
+button.wide {
+    display: block;
+    width: 13rem;
+    color: var(--text-color);
+    background-color: rgb(194 231 255);
+    border: 1px solid rgb(194 231 255);
+    border-radius: 0.5rem;
+    margin: 1.5rem auto;
+    padding: 0.5rem 0;
+    text-decoration: none;
+    text-align: center;
+}
+
+button.danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+.card a:hover,
+a.wide:hover {
+    background-color: #B3D7EF;
+}
+
+a.wide,
+button.wide {
+    width: 30rem !important;
+    font-size: 1.17em;
+}
+
+.card {
+    display: none;
+}
+
+article.A1 .card.A1,
+article.A2 .card.A2,
+article.B1 .card.B1,
+article.B2 .card.B2,
+article.C1 .card.C1 {
+    display: inline-block;
+}
+
+body#index section {
+    display: none;
+}
+
+body#index article.conjugations section.conjugations,
+body#index article.tense-sequence section.tense-sequence,
+body#index article.others section.others,
+body#index article.prepositions section.prepositions,
+body#index article.vocabulary section.vocabulary {
+    display: block;
+}

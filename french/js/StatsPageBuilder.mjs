@@ -82,6 +82,7 @@ export default class StatsPageBuilder extends BaseObject {
     static TD_ATTRIBUTE = 'data-key';
     static TD_ATTRIBUTE_DATE_VALUE = 'date';
     static RECENT_DATES_CLASS_NAME = 'recent-dates';
+    static HIGHLIGHT_ROW_CLASS_NAME = 'highlight';
     static LEVEL_LIST = ['A1', 'A2', 'B1', 'B2', 'C1'];
     static BREAK_LENGTH = 10; // number of days without doing exercises
     static DAYS_WITHOUT_EXERCISE_FOR_CRITICAL_BREAK = 30 * 6; // number of days without doing particular exercise
@@ -231,6 +232,8 @@ export default class StatsPageBuilder extends BaseObject {
      * @param {StatsForOneDate} statsForOneDate
      */
     static #fillTableRow(tableRowElement, formattedDate, statsForOneDate) {
+        this.#checkForErrorsInDuration(statsForOneDate, formattedDate);
+
         let duration = 0;
 
         const tdMiniElement = /** @type {HTMLElement} */
@@ -288,7 +291,40 @@ export default class StatsPageBuilder extends BaseObject {
         const durationCell = /** @type {HTMLElement} */
             (tableRowElement.querySelector('[data-key="duration"]'));
         durationCell.innerText = durationStr;
+
+        tableRowElement.ondblclick = (event) => {
+            const tableRowElement = /** @type {HTMLTableRowElement} */ (event.currentTarget);
+            tableRowElement.classList.toggle(this.HIGHLIGHT_ROW_CLASS_NAME);
+        };
     }
+
+    /**
+     * @param {StatsForOneDate} statsForOneDate
+     * @param {string} formattedDate
+     */
+    static #checkForErrorsInDuration(statsForOneDate, formattedDate) {
+        let totalDuration = 0;
+
+        Object.entries(statsForOneDate).forEach(([statsPageKey, statsPageData]) => {
+            if (statsPageData['duration'] > 4 * 60 * 60 * 1000) {
+                console.error('StatsPageBuilder: duration is too long for ' + statsPageKey +
+                    ' on ' + formattedDate + ': ' +
+                    DateTimeUtils.timestampToTime(statsPageData['duration']) +
+                    '. Timestamp value: ' + statsPageData['duration']
+                );
+            }
+            totalDuration += statsPageData['duration'];
+        });
+
+        if (totalDuration > 4 * 60 * 60 * 1000) {
+            console.error('StatsPageBuilder: duration is too long for on ' + formattedDate + ': ' +
+                DateTimeUtils.timestampToTime(totalDuration)
+            );
+        }
+
+
+    }
+
 
     static #buildStatsObject() {
         const pagesKeys = Storage.getStatsKeyList();

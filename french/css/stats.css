@@ -1,0 +1,313 @@
+#xhtml-validator {
+    display: block;
+    width: 100px;
+    margin: auto;
+    margin-top: 3em;
+}
+
+body {
+    font-family: sans-serif;
+    /* color of regular text in GMail (that variable is also used for testing) */
+    --text-color: #222;
+    color: var(--text-color);
+    --section-header-color: #2a5f6e;
+}
+
+body main.wide {
+    width: 77em;
+    text-align: center;
+}
+
+.home-icon {
+    position: absolute;
+    left: 1em;
+    top: 1em;
+}
+
+.home-icon svg {
+    /* original 50 */
+    width: 30px;
+
+    /* original 50 */
+    height: 30px;
+}
+
+a.info-icon {
+    position: absolute;
+    right: 0.5em;
+    top: 0em;
+    font-size: 250%;
+    color: black;
+    opacity: 75%;
+    text-decoration: none;
+    /* to see that JS script is loaded (and make Info icon visible) */
+    visibility: hidden;
+}
+
+*[title] {
+    cursor: help;
+}
+
+#stats-page h1,
+#all-verbs h1,
+#conjugations h1 {
+    color: #663300;
+    font-size: 1.17em;
+    margin: 1em 0;
+    text-align: center;
+}
+
+/* for pages: Index, Stats, Masculine-feminine */
+fieldset {
+    margin: 2em auto;
+    padding: 1em 1em;
+    text-align: left;
+}
+
+/* ------------------------------------------------ */
+/* stats page */
+
+/* show user that there is a hint when mouse over */
+#stats-page *[title] {
+    font-style: italic;
+}
+
+
+#number-of-exercises-stats {
+    margin: 0 auto 2em;
+    width: 67em;
+    text-align-last: justify;
+}
+
+#number-of-exercises-stats>span {
+    display: inline-block;
+}
+
+.stats-summary-ratio {
+    opacity: 0.5;
+}
+
+#stats-page table {
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: auto;
+}
+
+table small {
+    /* for star symbol */
+    /*display: none;*/
+}
+
+#stats-page th,
+#stats-page td {
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+#stats-page thead tr:first-child th:first-of-type,
+#stats-page td:first-of-type {
+    border-left: 1px solid black;
+}
+
+#stats-page thead tr:first-child th {
+    border-top: 1px solid black;
+}
+
+#stats-page thead tr:first-child th:first-of-type {
+    /* date column */
+    min-width: 5.25em;
+    max-width: 5.25em;
+}
+
+#stats-page thead tr:nth-of-type(3) th {
+    width: 3em;
+}
+
+caption {
+    padding: 1em;
+}
+
+tr.even-week td:first-child {
+    background-color: azure;
+}
+
+tr.long-break td {
+    border-bottom-color: red !important;
+    border-bottom-width: 2px !important;
+}
+
+td.done-earlier {
+    background-color: WhiteSmoke;
+}
+
+#stats-page th,
+#stats-page td {
+    padding: 0.25em;
+    text-align: center;
+}
+
+td.date {
+    width: 5.5em;
+}
+
+#stats-page article:not(.first-dates) td.mini {
+    width: 50em;
+}
+
+#stats-page article.first-dates td.mini {
+    width: 25em;
+}
+
+#stats-page article:not(.mini):not(.first-dates) td.mini {
+    /* otherwise other columns will have big height because of this column */
+    white-space: nowrap;
+}
+
+#stats-page article.mini .exercise-title {
+    display: inline-block;
+    border: 1px solid black;
+    border-radius: 0.5em;
+    padding: 0.5em;
+    margin: 0.5em 1em;
+    vertical-align: middle;
+}
+
+#stats-page article.mini .exercise-title.first-time {
+    font-weight: bold;
+}
+
+#stats-page article.first-dates .exercise-title:not(.first-time) {
+    display: none;
+}
+
+#stats-page article.first-dates .exercise-title.first-time {
+    padding: 0 1em;
+}
+
+
+#stats-page thead tr:first-child th {
+    width: 6rem;
+}
+
+/* freeze table header during scrolling */
+#stats-page table {
+    position: relative;
+}
+
+#stats-page th {
+    position: sticky;
+    background-color: white;
+
+    /* attempt to fix rendering issue when some borders in the headers are not shown */
+    /*
+    will-change: transform;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+    backface-visibility: hidden;
+    */
+}
+
+thead tr:nth-child(1) th {
+    top: 0;
+}
+
+thead tr:nth-child(2) th {
+    top: 1.75em;
+}
+
+thead tr:nth-child(3) th {
+    top: 6.97em;
+}
+
+article.tense-sequence:not(.conjugations):not(.others) .tense-sequence .full-name {
+    display: block;
+    width: 9em;
+    white-space: break-spaces;
+}
+
+article.tense-sequence:not(.conjugations):not(.others) .tense-sequence .short-name {
+    display: none;
+}
+
+article.tense-sequence:is(.conjugations, .others) .tense-sequence .full-name,
+/* add below otherwise column height will be big */
+article:not(.tense-sequence) .tense-sequence .full-name {
+    display: none;
+}
+
+article.tense-sequence:is(.conjugations, .others) .tense-sequence .short-name {
+    display: block;
+}
+
+/* hide stats columns based on checkbox selection */
+#stats-page table th:not([data-key="date"]),
+#stats-page table td:not([data-key="date"]) {
+    max-width: 0;
+    visibility: hidden;
+    overflow: hidden;
+    padding: 0;
+    border: 0;
+}
+
+#stats-page article:not(.A1) #stats-table th.A1,
+#stats-page article:not(.A1) #stats-table td.A1,
+#stats-page article:not(.A2) #stats-table th.A2,
+#stats-page article:not(.A2) #stats-table td.A2,
+#stats-page article:not(.B1) #stats-table th.B1,
+#stats-page article:not(.B1) #stats-table td.B1,
+#stats-page article:not(.B2) #stats-table th.B2,
+#stats-page article:not(.B2) #stats-table td.B2,
+#stats-page article:not(.C1) #stats-table th.C1,
+#stats-page article:not(.C1) #stats-table td.C1 {
+    max-width: 0;
+    visibility: hidden;
+    padding: 0;
+    border: 0;
+}
+
+/* for the top row (showing levels A1, A2, B1, B2, C1) */
+#stats-page article.recent-dates table#stats-table thead tr:first-child th.recent-dates {
+    border-top: 1px solid black;
+}
+
+#stats-page article.duration .duration,
+#stats-page article.conjugations:not(.recent-dates):not(.mini):not(.first-dates) .conjugations,
+/*#stats-page article.conjugations-plus:not(.recent-dates) .conjugations-plus,*/
+#stats-page article.tense-sequence:not(.recent-dates):not(.mini):not(.first-dates) .tense-sequence,
+#stats-page article.others:not(.recent-dates):not(.mini):not(.first-dates) .others,
+#stats-page article.prepositions:not(.recent-dates):not(.mini):not(.first-dates) .prepositions,
+#stats-page article.vocabulary:not(.recent-dates):not(.mini):not(.first-dates) .vocabulary,
+#stats-page article.recent-dates table#stats-table .recent-dates,
+#stats-page article.mini table#stats-table .mini,
+#stats-page article.first-dates table#stats-table .mini {
+    max-width: none;
+    visibility: visible;
+    padding: 0.25em;
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+#stats-page article:not(.full) tr.latest-dates,
+#stats-page article:not(.latest-dates) tr.latest-dates {
+    display: none;
+}
+
+#stats-page tr.latest-dates td:not([data-key="date"]) {
+    white-space: nowrap;
+}
+
+#stats-page tr.latest-dates td.critical-break {
+    background-color: AntiqueWhite;
+}
+
+#stats-page tr.latest-dates td.very-critical-break {
+    background-color: Moccasin;
+}
+
+#stats-page article.difficult-exercise .difficult-exercise {
+    background-color: AntiqueWhite;
+}
+
+#stats-page tr.highlight td {
+    background-color: DarkGrey;
+}

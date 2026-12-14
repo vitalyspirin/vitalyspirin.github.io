@@ -70,8 +70,8 @@ export default class PageBuilderForWordList extends BaseObject {
                     }
                 });
 
-            // add file name to audio element and event listener to speakerphone 
-            // button will be added in Exercise class
+            // add file name to audio element.
+            // event listener to speakerphone button will be added in Exercise class
             let audioFileName = fileFolder + '/' + word + '.mp3';
             worldLiBlock.querySelector("audio").src = audioFileName;
 
