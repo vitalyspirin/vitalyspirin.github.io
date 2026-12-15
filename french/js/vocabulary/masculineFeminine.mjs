@@ -715,4 +715,8 @@ export default {
         article: "un",
         level: "A1"
     },
+    "écharpe": {
+        article: "une",
+        level: "A1"
+    },
 }
