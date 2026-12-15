@@ -249,7 +249,7 @@ export default {
     "épinard": {
         article: "un",
         category: "vegetables",
-        scale: 0.7
+        scale: 3
     },
     "avocat": {
         article: "un",
