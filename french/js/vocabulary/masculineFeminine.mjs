@@ -703,4 +703,16 @@ export default {
         article: "un",
         level: "A1"
     },
+    "sourire": {
+        article: "un",
+        level: "A1"
+    },
+    "horloge": {
+        article: "une",
+        level: "A1"
+    },
+    "miroir": {
+        article: "un",
+        level: "A1"
+    },
 }
