@@ -235,7 +235,7 @@ export default {
     "fève": {
         article: "une",
         category: "vegetables",
-        scale: 1.4
+        scale: 0.9
     },
     "pois chiche": {
         article: "un",
