@@ -311,3 +311,9 @@ article.tense-sequence:is(.conjugations, .others) .tense-sequence .short-name {
 #stats-page tr.highlight td {
     background-color: DarkGrey;
 }
+
+td.best-result {
+    font-weight: bold;
+    /* color of title in GMail */
+    color: #1f1f1f;
+}

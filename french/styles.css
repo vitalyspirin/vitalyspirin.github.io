@@ -360,8 +360,7 @@ ol#stats {
     counter-increment: item;
 }
 
-#stats .best-result,
-td.best-result {
+#stats .best-result {
     font-weight: bold;
     /* color of title in GMail */
     color: #1f1f1f;
@@ -457,9 +456,11 @@ td.best-result {
 }
 */
 /* line for given example for exercise */
+/*
 .text .span-third div span:nth-of-type(3) {
-    /* padding-left: 0.4em; */
+    /* padding-left: 0.4em; 
 }
+*/
 
 .text section span.sentence-with-hint,
 .text section span.hint {
