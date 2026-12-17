@@ -719,4 +719,8 @@ export default {
         article: "une",
         level: "A1"
     },
+    "part": {
+        article: "une",
+        level: "A2"
+    },
 }
