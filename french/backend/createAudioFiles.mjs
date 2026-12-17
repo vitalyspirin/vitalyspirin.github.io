@@ -69,7 +69,7 @@ saveAudioFilesForWordList(wordListFruitsVegetables, audioFileFolderFruitsVegetab
 saveAudioFilesForWordList(wordListMeatSeafood, audioFileFolderMeatSeafood);
 saveAudioFilesForWordList(wordListPastries, audioFileFolderPastries);
 
-saveAudioFileForOneWord('vendredi', 'vendredi', 'vocabulary/calendar', true)
+saveAudioFileForOneWord('novembre', 'novembre', 'vocabulary/calendar', true)
 
 /**
  * @param {Record<string, {article: string, level?:string, category?: string, scale?: number}>} wordList
