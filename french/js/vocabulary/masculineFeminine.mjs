@@ -529,7 +529,8 @@ export default {
     },
     "visage": {
         article: "un",
-        level: "A1"
+        level: "A1",
+        translation: "face"
     },
     "gare": {
         article: "une",
@@ -545,7 +546,8 @@ export default {
     },
     "lecture": {
         article: "une",
-        level: "A1"
+        level: "A1",
+        translation: "reading"
     },
     "médaille": {
         article: "une",
@@ -677,7 +679,8 @@ export default {
     },
     "genre": {
         article: "un",
-        level: "A2"
+        level: "A2",
+        translation: "gender, type, kind"
     },
     "économie": {
         article: "une",
@@ -717,7 +720,8 @@ export default {
     },
     "écharpe": {
         article: "une",
-        level: "A1"
+        level: "A1",
+        translation: "scarf"
     },
     "part": {
         article: "une",
