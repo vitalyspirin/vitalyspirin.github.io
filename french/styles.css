@@ -437,6 +437,7 @@ ol#stats {
 
 .text span.info-icon {
     font-size: x-large;
+    font-weight: normal;
     line-height: 100%;
     margin-left: 1em;
 }
