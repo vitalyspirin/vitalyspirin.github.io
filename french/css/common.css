@@ -1,0 +1,68 @@
+body {
+    font-family: sans-serif;
+    /* color of regular text in GMail (that variable is also used for testing) */
+    --text-color: #222;
+    color: var(--text-color);
+    --section-header-color: #2a5f6e;
+}
+
+body main {
+    width: 50em;
+    margin: auto;
+}
+
+body main.wide {
+    width: 77em;
+    text-align: center;
+}
+
+
+body.busy,
+body.busy label,
+body.busy input,
+body.busy input[type="number"]::-webkit-inner-spin-button,
+body.busy input[type="number"]::-webkit-outer-spin-button {
+    cursor: wait;
+}
+
+.home-icon {
+    position: absolute;
+    left: 1em;
+    top: 1em;
+}
+
+.home-icon svg {
+    /* original 50 */
+    width: 30px;
+
+    /* original 50 */
+    height: 30px;
+}
+
+a.info-icon {
+    position: absolute;
+    right: 0.5em;
+    top: 0em;
+    font-size: 250%;
+    color: black;
+    opacity: 75%;
+    text-decoration: none;
+    /* to see that JS script is loaded (and make Info icon visible) */
+    visibility: hidden;
+}
+
+#index h1,
+.text h1,
+.text h2 {
+    font-size: 1.5em;
+    margin: 0.83em 0;
+    color: #007f00;
+    text-align: center;
+}
+
+#xhtml-validator {
+    display: block;
+    width: 100px;
+    margin: auto;
+    margin-top: 3em;
+}

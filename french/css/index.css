@@ -1,5 +1,4 @@
-/* ------------------------------------------------ */
-/* index page */
+@import url("buttons.css");
 
 body#index {
     text-align: center;
@@ -132,36 +131,6 @@ a.settings-icon {
     opacity: 0.5;
 }
 
-.card a,
-a.wide,
-button.wide {
-    display: block;
-    width: 13rem;
-    color: var(--text-color);
-    background-color: rgb(194 231 255);
-    border: 1px solid rgb(194 231 255);
-    border-radius: 0.5rem;
-    margin: 1.5rem auto;
-    padding: 0.5rem 0;
-    text-decoration: none;
-    text-align: center;
-}
-
-button.danger {
-    background-color: #dc3545;
-    color: white;
-}
-
-.card a:hover,
-a.wide:hover {
-    background-color: #B3D7EF;
-}
-
-a.wide,
-button.wide {
-    width: 30rem !important;
-    font-size: 1.17em;
-}
 
 .card {
     display: none;

@@ -1,0 +1,34 @@
+@import url("common.css");
+@import url("headers.css");
+
+#all-verbs table {
+    border-collapse: collapse;
+    margin: 2em 0;
+}
+
+#all-verbs table th,
+#all-verbs table td {
+    border: 1px solid black;
+}
+
+#all-verbs table th {
+    padding: 0.25em 0.25em;
+
+    /* Make the header sticky */
+    position: sticky;
+
+    /* Stick to the top of the container */
+    top: 0;
+
+    /* Background color for visibility */
+    background-color: white;
+}
+
+#all-verbs table td {
+    padding: 0.5em;
+}
+
+#all-verbs table td[data-exist="true"] {
+    background-color: #cdddac;
+
+}

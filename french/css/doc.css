@@ -1,0 +1,51 @@
+@import url("common.css");
+@import url("headers.css");
+
+.doc table {
+    border-collapse: collapse;
+    margin: 4em auto;
+    position: relative;
+}
+
+.doc table th {
+    position: sticky;
+    background-color: #cdddac;
+}
+
+.doc table tbody tr:nth-child(odd) {
+    background-color: #e6edd4;
+}
+
+.doc table tbody tr:nth-child(even) {
+    background-color: #cdddac;
+}
+
+.doc table,
+.doc table th,
+.doc table td {
+    border: 1px solid black;
+    padding: 0.5em;
+}
+
+.doc table td:first-child,
+.doc table td:last-child {
+    text-align: left;
+}
+
+.doc table [colspan] {
+    font-weight: bold;
+    background-color: white;
+}
+
+/* row counter */
+.doc table {
+    counter-reset: rowNumber;
+}
+
+.doc table tbody tr:not(:has([colspan])) {
+    counter-increment: rowNumber;
+}
+
+.doc tr td:not([colspan]):first-child::before {
+    content: counter(rowNumber);
+}

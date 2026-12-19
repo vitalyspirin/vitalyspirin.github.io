@@ -1,87 +1,12 @@
+@import url("css/common.css");
+@import url("css/headers.css");
+
+
 iframe {
     display: none;
 }
 
-#xhtml-validator {
-    display: block;
-    width: 100px;
-    margin: auto;
-    margin-top: 3em;
-}
 
-body {
-    font-family: sans-serif;
-    /* color of regular text in GMail (that variable is also used for testing) */
-    --text-color: #222;
-    color: var(--text-color);
-    --section-header-color: #2a5f6e;
-}
-
-body.busy,
-body.busy label,
-body.busy input,
-body.busy input[type="number"]::-webkit-inner-spin-button,
-body.busy input[type="number"]::-webkit-outer-spin-button {
-    cursor: wait;
-}
-
-body main {
-    width: 50em;
-    margin: auto;
-}
-
-body main.wide {
-    width: 77em;
-    text-align: center;
-}
-
-.home-icon {
-    position: absolute;
-    left: 1em;
-    top: 1em;
-}
-
-.home-icon svg {
-    /* original 50 */
-    width: 30px;
-
-    /* original 50 */
-    height: 30px;
-}
-
-a.info-icon {
-    position: absolute;
-    right: 0.5em;
-    top: 0em;
-    font-size: 250%;
-    color: black;
-    opacity: 75%;
-    text-decoration: none;
-    /* to see that JS script is loaded (and make Info icon visible) */
-    visibility: hidden;
-}
-
-
-#stats-page h1,
-#all-verbs h1,
-#conjugations h1 {
-    color: #663300;
-    font-size: 1.17em;
-    margin: 1em 0;
-    text-align: center;
-}
-
-h3,
-.infinitive {
-    color: #663300;
-    font-size: 1em;
-}
-
-header h2 {
-    color: #ff3300;
-    font-size: 1em;
-    text-align: left;
-}
 
 .verb-list .verb-block,
 .conjugations-for-one-tense-block {
@@ -220,44 +145,6 @@ article.text.list-with-images {
     opacity: 60%;
 }
 
-#index h1,
-.text h1,
-.text h2 {
-    font-size: 1.5em;
-    margin: 0.83em 0;
-    color: #007f00;
-    text-align: center;
-}
-
-.text h1+h2 {
-    color: var(--section-header-color);
-    font-size: 1.25em;
-    text-align: center;
-}
-
-.text h1+h2+ol li section h3,
-.text h1+h2+section h3 {
-    color: var(--section-header-color);
-    font-size: 1.2em;
-    text-align: left;
-    margin: 1.33em 0;
-}
-
-.text h3 {
-    color: var(--section-header-color);
-    font-size: 1.25em;
-    text-align: center;
-}
-
-.text h4 {
-    color: var(--section-header-color);
-    font-size: 1.1em;
-    text-align: left;
-}
-
-.text h3+h4 {
-    margin-top: -0.5em;
-}
 
 .text i {
     color: chocolate;
@@ -682,39 +569,6 @@ fieldset label.for-radio {
 }
 
 
-/* ------------------------------------------------ */
-/* all verbs page */
-#all-verbs table {
-    border-collapse: collapse;
-    margin: 2em 0;
-}
-
-#all-verbs table th,
-#all-verbs table td {
-    border: 1px solid black;
-}
-
-#all-verbs table th {
-    padding: 0.25em 0.25em;
-
-    /* Make the header sticky */
-    position: sticky;
-
-    /* Stick to the top of the container */
-    top: 0;
-
-    /* Background color for visibility */
-    background-color: white;
-}
-
-#all-verbs table td {
-    padding: 0.5em;
-}
-
-#all-verbs table td[data-exist="true"] {
-    background-color: #cdddac;
-
-}
 
 /* ------------------------------------------------ */
 /* system page */
@@ -737,159 +591,7 @@ textarea#stats {
     height: 20em;
 }
 
-/* ------------------------------------------------ */
-/* doc page */
 
-.doc table {
-    border-collapse: collapse;
-    margin: 4em auto;
-    position: relative;
-}
-
-.doc table th {
-    position: sticky;
-    background-color: #cdddac;
-}
-
-.doc table tbody tr:nth-child(odd) {
-    background-color: #e6edd4;
-}
-
-.doc table tbody tr:nth-child(even) {
-    background-color: #cdddac;
-}
-
-.doc table,
-.doc table th,
-.doc table td {
-    border: 1px solid black;
-    padding: 0.5em;
-}
-
-.doc table td:first-child,
-.doc table td:last-child {
-    text-align: left;
-}
-
-.doc table [colspan] {
-    font-weight: bold;
-    background-color: white;
-}
-
-/* row counter */
-.doc table {
-    counter-reset: rowNumber;
-}
-
-.doc table tbody tr:not(:has([colspan])) {
-    counter-increment: rowNumber;
-}
-
-.doc tr td:not([colspan]):first-child::before {
-    content: counter(rowNumber);
-}
-
-
-/* ------------------------------------------------ */
-/* implementation-progress page */
-
-#implementation-progress menu {
-    float: left;
-    margin: 0 0 3em 0;
-    list-style-type: none;
-}
-
-#implementation-progress menu li {
-    text-align: left;
-    padding: 0.5em 0;
-    width: 19em;
-}
-
-#implementation-progress menu li input {
-    margin: 0;
-    width: 0;
-    visibility: hidden;
-}
-
-#implementation-progress menu li:has(input:checked) {
-    background-color: #cdddac;
-}
-
-#implementation-progress menu+section {
-    margin-left: 22em;
-    padding-left: 2em;
-    text-align: left;
-    border-left: 1px solid black;
-}
-
-#implementation-progress table {
-    border-collapse: collapse;
-    margin: 2em 0;
-}
-
-#implementation-progress table td,
-#implementation-progress table th {
-    border: 1px solid black;
-    padding: 0.5em 2em;
-}
-
-#implementation-progress table tr.title {
-    text-align: center;
-    font-weight: bold;
-    color: #ceffbd;
-    background-color: #008339;
-}
-
-#implementation-progress table tbody tr.not-implemented {
-    background-color: LightPink;
-}
-
-#implementation-progress table tbody tr td a {
-    color: #1FBC49;
-}
-
-#implementation-progress table tbody tr td a:not(:first-of-type) {
-    margin-left: 1em;
-}
-
-#implementation-progress table tbody tr a[href=""]:not(.original-info) {
-    display: none;
-}
-
-#implementation-progress table tbody tr a.original-info[href=""] {
-    color: var(--text-color);
-    text-decoration: none;
-    pointer-events: none;
-    cursor: default;
-}
-
-#implementation-progress table tbody tr a.info[href=""]:has(+ a.exercise:not([href=""])) {
-    display: inline-block;
-    color: red;
-    text-decoration: line-through;
-    pointer-events: none;
-    cursor: default;
-}
-
-#implementation-progress table {
-    counter-reset: rowNumber;
-}
-
-#implementation-progress table tbody tr:not(.title) {
-    counter-increment: rowNumber;
-}
-
-#implementation-progress table tbody tr:not(.title) td:first-of-type::before {
-    content: counter(rowNumber) ") ";
-    margin-left: -1.5em;
-    display: inline-block;
-    width: 2em;
-}
-
-#implementation-progress footer {
-    clear: both;
-    margin: 4em 0;
-}
 
 /* ------------------------------------------------ */
 /* test page */

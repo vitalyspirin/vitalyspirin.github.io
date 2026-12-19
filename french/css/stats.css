@@ -1,48 +1,6 @@
-#xhtml-validator {
-    display: block;
-    width: 100px;
-    margin: auto;
-    margin-top: 3em;
-}
+@import url("common.css");
 
-body {
-    font-family: sans-serif;
-    /* color of regular text in GMail (that variable is also used for testing) */
-    --text-color: #222;
-    color: var(--text-color);
-    --section-header-color: #2a5f6e;
-}
 
-body main.wide {
-    width: 77em;
-    text-align: center;
-}
-
-.home-icon {
-    position: absolute;
-    left: 1em;
-    top: 1em;
-}
-
-.home-icon svg {
-    /* original 50 */
-    width: 30px;
-
-    /* original 50 */
-    height: 30px;
-}
-
-a.info-icon {
-    position: absolute;
-    right: 0.5em;
-    top: 0em;
-    font-size: 250%;
-    color: black;
-    opacity: 75%;
-    text-decoration: none;
-    /* to see that JS script is loaded (and make Info icon visible) */
-    visibility: hidden;
-}
 
 *[title] {
     cursor: help;
