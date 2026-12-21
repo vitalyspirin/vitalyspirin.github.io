@@ -727,4 +727,8 @@ export default {
         article: "une",
         level: "A2"
     },
+    "trou": {
+        article: "un",
+        level: "A2"
+    },
 }
