@@ -731,4 +731,8 @@ export default {
         article: "un",
         level: "A2"
     },
+    "prière": {
+        article: "une",
+        level: "A2"
+    },
 }
