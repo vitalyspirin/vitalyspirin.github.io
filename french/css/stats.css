@@ -147,7 +147,7 @@ td.date {
     width: 6rem;
 }
 
-/* freeze table header during scrolling */
+/* freeze table header during vertical scrolling */
 #stats-page table {
     position: relative;
 }
@@ -155,14 +155,6 @@ td.date {
 #stats-page th {
     position: sticky;
     background-color: white;
-
-    /* attempt to fix rendering issue when some borders in the headers are not shown */
-    /*
-    will-change: transform;
-    transform: translateZ(0);
-    -webkit-transform: translateZ(0);
-    backface-visibility: hidden;
-    */
 }
 
 thead tr:nth-child(1) th {
@@ -175,6 +167,19 @@ thead tr:nth-child(2) th {
 
 thead tr:nth-child(3) th {
     top: 6.97em;
+}
+
+/* freeze table first column during horizontal scrolling */
+td:first-child,
+th:first-child {
+    position: sticky;
+    background: white;
+    left: 0;
+}
+
+th:first-child {
+    /* without z-index the first header column will be hidden behind the other header columns when scrolling horizontally */
+    z-index: 2;
 }
 
 article.tense-sequence:not(.conjugations):not(.others) .tense-sequence .full-name {
