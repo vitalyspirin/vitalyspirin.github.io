@@ -148,10 +148,6 @@ td.date {
 }
 
 /* freeze table header during vertical scrolling */
-#stats-page table {
-    position: relative;
-}
-
 #stats-page th {
     position: sticky;
     background-color: white;
@@ -166,20 +162,20 @@ thead tr:nth-child(2) th {
 }
 
 thead tr:nth-child(3) th {
-    top: 6.97em;
+    top: 7.6em;
 }
 
 /* freeze table first column during horizontal scrolling */
-td:first-child,
-th:first-child {
+td[data-key="date"],
+th[data-key="date"] {
     position: sticky;
     background: white;
     left: 0;
 }
 
-th:first-child {
+th[data-key="date"] {
     /* without z-index the first header column will be hidden behind the other header columns when scrolling horizontally */
-    z-index: 2;
+    z-index: 1;
 }
 
 article.tense-sequence:not(.conjugations):not(.others) .tense-sequence .full-name {
