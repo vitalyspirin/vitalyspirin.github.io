@@ -735,4 +735,8 @@ export default {
         article: "une",
         level: "A2"
     },
+    "lettre": {
+        article: "une",
+        level: "A2"
+    },
 }
