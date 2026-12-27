@@ -41,6 +41,7 @@ import wordListNounGender, { audioFileFolder as audioFileFolderNounGender } from
 import wordListFruitsVegetables, { audioFileFolder as audioFileFolderFruitsVegetables } from '../js/vocabulary/fruitsVegetables.mjs';
 import wordListMeatSeafood, { audioFileFolder as audioFileFolderMeatSeafood } from '../js/vocabulary/meatSeafood.mjs';
 import wordListPastries, { audioFileFolder as audioFileFolderPastries } from '../js/vocabulary/pastriesDairies.mjs';
+import wordListKitchen, { audioFileFolder as audioFileFolderKitchen } from '../js/vocabulary/kitchen.mjs';
 
 //saveAudioFilesForVerbList(verbsInPresentTense, audioFileFolderForPresentTense);
 //saveAudioFilesForVerbList(verbsInFuturTense, audioFileFolderForFutureTense);
@@ -68,6 +69,7 @@ saveAudioFilesForWordList(wordListNounGender, audioFileFolderNounGender);
 saveAudioFilesForWordList(wordListFruitsVegetables, audioFileFolderFruitsVegetables);
 saveAudioFilesForWordList(wordListMeatSeafood, audioFileFolderMeatSeafood);
 saveAudioFilesForWordList(wordListPastries, audioFileFolderPastries);
+saveAudioFilesForWordList(wordListKitchen, audioFileFolderKitchen);
 
 saveAudioFileForOneWord('novembre', 'novembre', 'vocabulary/calendar', true)
 
