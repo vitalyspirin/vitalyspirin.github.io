@@ -172,4 +172,9 @@ export default {
         category: "dairy",
         scale: 0.8
     },
+    "beurre d'arachide": {
+        article: "du",
+        category: "dairy",
+        scale: 0.7
+    },
 }
