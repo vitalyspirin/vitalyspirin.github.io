@@ -14,6 +14,7 @@ export class Resolver {
     /** @type Record<string, string> */
     static infoForPages = {
         // A1
+        "kitchen.html": "pdf/kitchen.pdf",
         "noun-number.html": "pdf/noun-gender-number.pdf",
         "conjugations.html?Le%20pr%C3%A9sent": "pdf/present.pdf",
         "present.html": "pdf/present.pdf",

@@ -15,8 +15,8 @@
     <script type="module">
         "use strict";
 
-        import PageBuilderForImplementationProgress from '../js/PageBuilderForImplementationProgress.mjs';
-        import {CheckboxesAndRadioButtons} from '../js/CheckboxesAndRadioButtons.mjs';
+        import PageBuilderForImplementationProgress from '../js/page-builders/PageBuilderForImplementationProgress.mjs';
+        import { CheckboxesAndRadioButtons } from '../js/CheckboxesAndRadioButtons.mjs';
 
         PageBuilderForImplementationProgress.build(
             document.getElementById('menu'),
@@ -30,7 +30,7 @@
         CheckboxesAndRadioButtons.setRadioButtonsBasedOnConfig(page);
 
         const radioButton = document.querySelector("input[type='radio']:checked");
-        if (radioButton !== null) {radioButton.click();}
+        if (radioButton !== null) { radioButton.click(); }
     </script>
 </head>
 

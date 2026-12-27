@@ -2,9 +2,9 @@
 
 "use strict";
 
-import BaseObject from './BaseObject.mjs';
-import Storage from './Storage.mjs';
-import implementationProgress from './implementationProgress.mjs';
+import BaseObject from '../BaseObject.mjs';
+import Storage from '../Storage.mjs';
+import implementationProgress from '../implementationProgress.mjs';
 
 export default class PageBuilderForImplementationProgress extends BaseObject {
 

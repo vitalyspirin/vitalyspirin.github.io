@@ -759,7 +759,10 @@ export default {
                 "info": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F1067515861_Le_repas.pdf",
                 "exercise": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F98678736_Le_repas_Exercices_et_corrig_.pdf"
             },
-            "implementation": {}
+            "implementation": {
+                "info": "../pdf/kitchen.pdf",
+                "exercise": ["exercises/vocabulary/kitchen.html"]
+            }
         },
         "Faire sa toilette": {
             "original": {
