@@ -1,14 +1,128 @@
 [
     {
         "question": "Vous _______ français?",
-        "answers": ["Êtes", "Est", "Etre", "Es"],
+        "answers": [
+            "Êtes",
+            "Est",
+            "Etre",
+            "Es"
+        ],
         "level": "A1",
-        "exercises": ["exercises/conjugations/conjugations.html?Le%20présent"]
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20présent"
+        ]
     },
     {
         "question": "_________ vous parlez français?",
-        "answers": ["Est-ce que", "Qu'est-ce que", "Quel", "Quoi"],
+        "answers": [
+            "Est-ce que",
+            "Qu'est-ce que",
+            "Quel",
+            "Quoi"
+        ],
         "level": "A1",
-        "exercises": ["exercises/others/quand-comment-combien.html"]
+        "exercises": [
+            "exercises/others/quand-comment-combien.html"
+        ]
+    },
+    {
+        "question": "_________ 18 ans.",
+        "answers": [
+            "J'ai",
+            "Je suis",
+            "Je",
+            "Je suis âgé"
+        ],
+        "level": "A1",
+        "exercises": [
+            "exercises/conjugations/extra/devoir-pouvoir-falloir-vouloir.html"
+        ]
+    },
+    {
+        "question": "J’habite ____ Paris ____ France.",
+        "answers": [
+            "A... en",
+            "Au... à la",
+            "En... en",
+            "En... à"
+        ],
+        "level": "A1",
+        "exercises": []
+    },
+    {
+        "question": "Monsieur Martin et ____ femme sont très sympatiques.",
+        "answers": [
+            "Sa",
+            "Son",
+            "Ses",
+            "Leur"
+        ],
+        "level": "A1",
+        "exercises": [
+            "exercises/others/mon-ton-son.html"
+        ]
+    },
+    {
+        "question": "Mes parents ________ la radio tous les matins.",
+        "answers": [
+            "Écoutent",
+            "Ecoute",
+            "Écouter",
+            "Ecoutes"
+        ],
+        "level": "A1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20présent"
+        ]
+    },
+    {
+        "question": "Sylvie ______ souvent à la piscine.",
+        "answers": [
+            "Va",
+            "Vais",
+            "Aller",
+            "Vont"
+        ],
+        "level": "A1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20présent"
+        ]
+    },
+    {
+        "question": "Vous buvez_____ café.",
+        "answers": [
+            "Du",
+            "Un peur",
+            "De la",
+            "Des"
+        ],
+        "level": "A1",
+        "exercises": [
+            "exercises/others/de-du-des.html"
+        ]
+    },
+    {
+        "question": "Pour aller à la poste, vous tournez ________.",
+        "answers": [
+            "A droite",
+            "Tout droit",
+            "A la droite",
+            "Droit"
+        ],
+        "level": "A1",
+        "exercises": []
+    },
+    {
+        "question": "Les enfants _______ leurs devoirs à 6 heures.",
+        "answers": [
+            "Finissent",
+            "Finissez",
+            "Finissons",
+            "Finis"
+        ],
+        "level": "A1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20présent"
+        ]
     }
 ]
