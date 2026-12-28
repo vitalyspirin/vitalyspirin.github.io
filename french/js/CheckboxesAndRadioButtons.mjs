@@ -72,8 +72,10 @@ export class CheckboxesAndRadioButtons extends BaseObject {
      */
     static setRadioButtonsBasedOnConfig(page) {
 
+        // we need 'fieldset' in front of 'input[type="radio"]' for masculine-feminine.html
+        // '#menu input[type="radio"]' for implementation-progress.html
         const radioList = /** @type {NodeListOf<HTMLInputElement>} */
-            (document.querySelectorAll('fieldset input[type="radio"]'));
+            (document.querySelectorAll('fieldset input[type="radio"], #menu input[type="radio"]'));
 
         radioList.forEach((radioElement) => {
             if (Storage.getConfigDataForKey(page, radioElement.name) != null) {
