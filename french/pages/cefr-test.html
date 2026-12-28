@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Test de niveau de français (CECR)</title>
+
+    <link rel="icon" type="image/x-icon" href="../images/eiffel-tower.ico" />
+    <link rel="stylesheet" href="../css/buttons.css" />
+    <link rel="stylesheet" href="../styles.css" />
+
+    <script type="module">
+        "use strict";
+
+        import PageBuilderForCefrTest from '../js/page-builders/PageBuilderForCefrTest.mjs';
+        import cefrTestData from "../data/cefr-test.json" with { type: "json" };
+
+        PageBuilderForCefrTest.build(
+            document.getElementById('question-list'),
+            'test-question-template',
+            cefrTestData
+        );
+
+    </script>
+</head>
+
+<body id="cefr-test">
+    <main>
+        <article>
+            <header>
+                <h1 id="page-title">Test de niveau de français (CECR)</h1>
+            </header>
+
+            <ol id="question-list">
+
+            </ol>
+            <template id="test-question-template">
+                <li>
+                    <span class="question"></span>
+                    <ol>
+                        <li>
+                            <label>
+                                <input type="radio" name="" value="A" />
+                                <span class="answer"></span>
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="" value="B" />
+                                <span class="answer"></span>
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="" value="C" />
+                                <span class="answer"></span>
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="" value="D" />
+                                <span class="answer"></span>
+                            </label>
+                        </li>
+                    </ol>
+                </li>
+        </article>
+    </main>
+
+    <iframe src="partials/home-icon.html"
+        onload="this.before(...(this.contentWindow.document.body||this.contentWindow.document).children);this.remove()"></iframe>
+
+</body>
+
+</html>

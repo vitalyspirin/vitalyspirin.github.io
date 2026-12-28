@@ -591,7 +591,19 @@ textarea#stats {
     height: 20em;
 }
 
+/* ------------------------------------------------ */
+/* cefr-test page */
 
+ol#question-list ol {
+    list-style-type: upper-alpha;
+}
+ol#question-list > li {
+    margin-bottom: 2em;
+}
+
+ol#question-list ol li {
+    margin: 0.5em 0;
+}
 
 /* ------------------------------------------------ */
 /* test page */

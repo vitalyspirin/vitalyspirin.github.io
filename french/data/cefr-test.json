@@ -1,0 +1,14 @@
+[
+    {
+        "question": "Vous _______ français?",
+        "answers": ["Êtes", "Est", "Etre", "Es"],
+        "level": "A1",
+        "exercises": ["fill-in-the-blank"]
+    },
+    {
+        "question": "_________ vous parlez français?",
+        "answers": ["Est-ce que", "Qu'est-ce que", "Quel", "Quoi"],
+        "level": "A1",
+        "exercises": ["fill-in-the-blank"]
+    }
+]
