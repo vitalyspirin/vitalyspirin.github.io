@@ -9,7 +9,7 @@ export default class PageBuilderForCefrTest extends BaseObject {
     /**
      * @param {HTMLElement} questionListElement
      * @param {string} testQuestionTemplateId
-     * @param {Array<{question: string, answers: string[], exercises: string[]}>} cefrTestData
+     * @param {Array<{question: string, answers: string[], level: string, exercises: string[]}>} cefrTestData
      */
     static build(
         questionListElement,
@@ -22,6 +22,7 @@ export default class PageBuilderForCefrTest extends BaseObject {
 
             /** @type {HTMLElement} */
             (newQuestion.querySelector('.question')).innerText = questionData['question'];
+            newQuestion.classList.add(questionData['level']);
 
             newQuestion.querySelectorAll('li li').forEach((liElement, index) => {
 

@@ -389,5 +389,152 @@
             "exercises/conjugations/conjugations.html?Le%20conditionnel%20passé",
             "exercises/tense-sequence/concordance-conditional.html"
         ]
+    },
+    {
+        "question": "Voici la salade que je vous ai ________.",
+        "answers": [
+            "Préparée",
+            "Préparé",
+            "Préparés",
+            "Préparer"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20passé%20composé"
+        ]
+    },
+    {
+        "question": "Le suspect s’est rendu au Commisariat, où ________ pendant plusieures heures.",
+        "answers": [
+            "Il a été interrogé",
+            "Il a interrogé",
+            "Il s’est interrogé",
+            "Il était interrogé"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20passé%20composé",
+            "exercises/conjugations/extra/passive.html"
+        ]
+    },
+    {
+        "question": "Vous sortirez quand vous _______ vos devoirs!",
+        "answers": [
+            "Aurez fini",
+            "Finirez",
+            "Avez fini",
+            "Auriez fini"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20futur%20antérieur",
+            "exercises/tense-sequence/concordance-future.html"
+        ]
+    },
+    {
+        "question": "J'aurais voulu que ________ plus tôt.",
+        "answers": [
+            "Tu me l’aies dit",
+            "Tu me le dises",
+            "Tu me le dis",
+            "Tu me l’aurais dit"
+        ],
+        "level": "B2",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20conditionnel%20passé",
+            "exercises/conjugations/conjugations.html?Le%20subjonctif%20passé"
+        ]
+    },
+    {
+        "question": "________, j’ai réussi més examens.",
+        "answers": [
+            "Grâce à toi",
+            "A cause de toi",
+            "Par ta faute",
+            "Parce que toi"
+        ],
+        "level": "A2",
+        "exercises": []
+    },
+    {
+        "question": "Nous construisons ces hôtels ______ de dévélopper le tourisme dans cette région.",
+        "answers": [
+            "Afin",
+            "Pour",
+            "De façon",
+            "Pour objectif"
+        ],
+        "level": "B1",
+        "exercises": []
+    },
+    {
+        "question": "Je n’ai jamais vu un ______ désordre!",
+        "answers": [
+            "Tel",
+            "Similaire",
+            "Aussi",
+            "Autant"
+        ],
+        "level": "B1",
+        "exercises": []
+    },
+    {
+        "question": "Je ne crois pas que vous ______ raison.",
+        "answers": [
+            "Ayez",
+            "Avez",
+            "Aurez",
+            "Auriez"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20subjonctif%20présent"
+        ]
+    },
+    {
+        "question": "_______ il pleut, prenons l’autobus.",
+        "answers": [
+            "Puisqu'",
+            "Parce qu'",
+            "A cause d'",
+            "A cause"
+        ],
+        "level": "B1",
+        "exercises": []
+    },
+    {
+        "question": "J'admets mes fautes _______ le mensonge.",
+        "answers": [
+            "Hormis",
+            "Dehors",
+            "Hors de",
+            "Hors"
+        ],
+        "level": "B2",
+        "exercises": []
+    },
+    {
+        "question": "Ce musée est _______ attrayant qu’on peut y voir de magnifiques sculptures.",
+        "answers": [
+            "D'autant plus",
+            "Autant",
+            "Plus",
+            "De plus"
+        ],
+        "level": "B2",
+        "exercises": []
+    },
+    {
+        "question": "Napoléon 1er _____ proclamé empereur en 1804.",
+        "answers": [
+            "Fut",
+            "Fit",
+            "Fuit",
+            "Eut"
+        ],
+        "level": "B2",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20passé%20simple"
+        ]
     }
 ]

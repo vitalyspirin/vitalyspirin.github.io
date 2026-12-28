@@ -605,6 +605,24 @@ ol#question-list ol li {
     margin: 0.5em 0;
 }
 
+ol#question-list .A1 {
+    background-color: #edf7f0; /* very light green */
+}
+ol#question-list .A2 {
+    background-color: #daf1df; /* light green */
+}
+ol#question-list .B1 {
+    background-color: #fff3cd; /* light amber */
+}
+ol#question-list .B2 {
+    background-color: #ffe4cc; /* light orange */
+}
+ol#question-list .C1 {
+    background-color: #e7edff; /* light blue */
+}
+ol#question-list .C2 {
+    background-color: #eee7ff; /* light purple */
+}
 /* ------------------------------------------------ */
 /* test page */
 
