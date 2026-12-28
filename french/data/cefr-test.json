@@ -124,5 +124,135 @@
         "exercises": [
             "exercises/conjugations/conjugations.html?Le%20présent"
         ]
+    },
+    {
+        "question": "Hier, nous ________ avec Monsieur le Maire à midi.",
+        "answers": [
+            "Avons déjeuné",
+            "Déjeunions",
+            "Avions déjeuné",
+            "A déjeuné"
+        ],
+        "level": "A1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20passé%20composé"
+        ]
+    },
+    {
+        "question": "Quand j’habitais à Paris, ______ le métro tous les jours.",
+        "answers": [
+            "Je prenais",
+            "J'ai pris",
+            "J'avais pris",
+            "Je prendrais"
+        ],
+        "level": "A2",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?L%27impératif",
+            "exercises/tense-sequence/concordance.html"
+        ]
+    },
+    {
+        "question": "Je regardais la télévision depuis une heure quand il ________.",
+        "answers": [
+            "Est arrivé",
+            "Arrivait",
+            "Vai arriver",
+            "A arrivé"
+        ],
+        "level": "A2",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20passé%20composé",
+            "exercises/tense-sequence/concordance.html"
+        ]
+    },
+    {
+        "question": "Mon numéro de téléphone c’est le soixante-dix-huit, quatre-vingt-un, quarante, quatre-vingt-douze.",
+        "answers": [
+            "78-81-40-92",
+            "68-41-40-82",
+            "78-41-40-92",
+            "68-81-14-92"
+        ],
+        "level": "A1",
+        "exercises": []
+    },
+    {
+        "question": "Je suis arrivé en Angleterre _______ dix ans.",
+        "answers": [
+            "Il y a",
+            "Pour",
+            "Depuis",
+            "Pendant"
+        ],
+        "level": "A2",
+        "exercises": [
+            "exercises/prepositions/time-prepositions.html"
+        ]
+    },
+    {
+        "question": "L'année prochaine j’ ________ au Canada.",
+        "answers": [
+            "Irai",
+            "Irais",
+            "Ira",
+            "Irez"
+        ],
+        "level": "A2",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20futur%20simple"
+        ]
+    },
+    {
+        "question": "Vous connaissez Monsieur Depuis? Oui, je ____ connais bien.",
+        "answers": [
+            "Le",
+            "Leur",
+            "Lui",
+            "La"
+        ],
+        "level": "A2",
+        "exercises": [
+            "exercises/others/lui-leur.html"
+        ]
+    },
+    {
+        "question": "Vous avez téléphoné à Mme Lesieur? Non, je ____ téléphonerai demain.",
+        "answers": [
+            "Lui",
+            "Leur",
+            "La",
+            "Le"
+        ],
+        "level": "A2",
+        "exercises": [
+            "exercises/others/lui-leur.html"
+        ]
+    },
+    {
+        "question": "Vous buvez de la bière? Oui, _____ bois de temps en temps.",
+        "answers": [
+            "J'en",
+            "Je lui",
+            "Je la",
+            "Je le"
+        ],
+        "level": "A2",
+        "exercises": [
+            "exercises/others/y-en.html"
+        ]
+    },
+    {
+        "question": "Vous allez au cinéma? Oui, _____ vais souvent.",
+        "answers": [
+            "J'y",
+            "Je le",
+            "J'en",
+            "Je la"
+        ],
+        "level": "A2",
+        "exercises": [
+            "exercises/others/y-en.html"
+        ]
     }
 ]

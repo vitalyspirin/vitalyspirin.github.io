@@ -36,9 +36,12 @@ export default class PageBuilderForCefrTest extends BaseObject {
             });
 
             let linksToExercises = /** @type {HTMLElement} */
-            (newQuestion.querySelector('.links-to-exercises'));
+                (newQuestion.querySelector('.links-to-exercises'));
 
-            questionData['exercises'].forEach( (link) => {
+            questionData['exercises'].forEach((link, index) => {
+                if (index > 0) {
+                    linksToExercises.insertAdjacentHTML("beforeend", ", &nbsp;&nbsp;");
+                }
                 const text = link.split('/').pop();
                 linksToExercises.appendChild(this.createALink(link, text));
             });
