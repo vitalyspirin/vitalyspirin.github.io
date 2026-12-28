@@ -21,7 +21,7 @@ export default class PageBuilderForCefrTest extends BaseObject {
         cefrTestData.forEach((questionData) => {
 
             if (questionData['level'] !== level) return;
-            
+
             let newQuestion = this.clone(testQuestionTemplateId);
 
             /** @type {HTMLElement} */

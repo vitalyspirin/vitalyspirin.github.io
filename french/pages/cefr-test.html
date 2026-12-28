@@ -42,6 +42,9 @@
             cefrTestData
         );
 
+        document.getElementById('toggle-checkbox').onclick = () => {
+            document.getElementsByTagName('article')[0].classList.toggle('show-hints');
+        }
         import Exercise from '../js/Exercise.mjs';
         Exercise.init();
     </script>
@@ -53,6 +56,10 @@
             <header>
                 <h1 id="page-title">Test de niveau de français (CECR)</h1>
             </header>
+
+            <label>
+                <input type="checkbox" id="toggle-checkbox" />afficher tous les liens d’aide
+            </label>
 
             <ol class="nested">
                 <li>

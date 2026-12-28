@@ -607,6 +607,14 @@ textarea#stats {
     margin: 0.5em 0;
 }
 
+#cefr-test article .links-to-exercises {
+    display: none;
+}
+
+#cefr-test article.show-hints .links-to-exercises {
+    display: block;
+}
+
 #cefr-test .info-icon {
     visibility: hidden !important;
 }
