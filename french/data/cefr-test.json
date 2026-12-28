@@ -254,5 +254,140 @@
         "exercises": [
             "exercises/others/y-en.html"
         ]
+    },
+    {
+        "question": "Il mange en ________ la televisión.",
+        "answers": [
+            "Regardant",
+            "Regardait",
+            "Regarde",
+            "Regardé"
+        ],
+        "level": "A2",
+        "exercises": []
+    },
+    {
+        "question": "La voiture de Paul est noire. _______ est rouge.",
+        "answers": [
+            "La mienne",
+            "Ma",
+            "Mienne",
+            "À moi"
+        ],
+        "level": "A2",
+        "exercises": [
+            "exercises/others/mien-sien.html"
+        ]
+    },
+    {
+        "question": "Je n’ai vu ___ Paul___ Jacques.",
+        "answers": [
+            "Ni...ni",
+            "Pas...pas",
+            "Pas...ni",
+            "Ni...pas"
+        ],
+        "level": "A2",
+        "exercises": [
+            "exercises/others/negation.html"
+        ]
+    },
+    {
+        "question": "Si je pouvais, je ________ en vacances la semaine prochaine.",
+        "answers": [
+            "Partirais",
+            "Partais",
+            "Partirai",
+            "Vais partir"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20conditionnel%20présent",
+            "exercises/tense-sequence/concordance-conditional.html"
+        ]
+    },
+    {
+        "question": "Je suis allée voir un film ___ était très interéssant.",
+        "answers": [
+            "Qui",
+            "Dont",
+            "Que",
+            "Qù"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/others/qui-que.html",
+            "exercises/others/que-dont.html",
+            "exercises/others/qui-que-dont-ou.html"
+        ]
+    },
+    {
+        "question": "J'ai lu le livre _____ tu m’avais parlé.",
+        "answers": [
+            "Dont",
+            "Qui",
+            "Que",
+            "Ou"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/others/qui-que.html",
+            "exercises/others/que-dont.html",
+            "exercises/others/qui-que-dont-ou.html"
+        ]
+    },
+    {
+        "question": "À votre place, je _______ mes études.",
+        "answers": [
+            "Continuerais",
+            "Continuerai",
+            "Vais continuer",
+            "Continue"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20conditionnel%20présent"
+        ]
+    },
+    {
+        "question": "Voilà le restaurant ______ je pensais.",
+        "answers": [
+            "Auquel",
+            "À qui",
+            "Lequel",
+            "Duquel"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/others/lequel-duquel-auquel.html"
+        ]
+    },
+    {
+        "question": "Il faut que tu _______ à l’aéroport.",
+        "answers": [
+            "Vas",
+            "Aller",
+            "Ailles",
+            "Iras"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20subjonctif%20présent"
+        ]
+    },
+    {
+        "question": "Si tu ________, nous serions allés au théâtre hier soir.",
+        "answers": [
+            "Avais voulu",
+            "Voulais",
+            "Voudrais",
+            "Voudras"
+        ],
+        "level": "B1",
+        "exercises": [
+            "exercises/conjugations/conjugations.html?Le%20plus-que-parfait",
+            "exercises/conjugations/conjugations.html?Le%20conditionnel%20passé",
+            "exercises/tense-sequence/concordance-conditional.html"
+        ]
     }
 ]
