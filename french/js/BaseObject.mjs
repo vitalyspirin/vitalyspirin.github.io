@@ -4,11 +4,13 @@
 "use strict";
 
 import DateTimeUtils from "./DateTimeUtils.mjs";
+import HtmlHelper from "./HtmlHelper.mjs";
 import Utils from "./Utils.mjs";
 
 export default class BaseObject {
         static utils = Utils;
         static dateTimeUtils = DateTimeUtils;
+        static htmlHelper = HtmlHelper;
 
         /** @type {Object<string, HTMLElement>} */
         static templateList = {};

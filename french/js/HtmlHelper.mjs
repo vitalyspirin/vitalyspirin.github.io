@@ -7,7 +7,7 @@ export default class HtmlHelper {
     static LAST_INPUT_ELEMENT_ATTRIBUTE = 'data-last-input-element';
 
     /**
-     * @param {HTMLElement} listRootElement 
+     * @param {HTMLOListElement|HTMLUListElement} listRootElement 
      */
     static randomizeLiList(listRootElement) {
         // taken from https://stackoverflow.com/questions/7070054/javascript-shuffle-html-list-element-order/11972692#11972692

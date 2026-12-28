@@ -47,6 +47,8 @@ export default class PageBuilderForCefrTest extends BaseObject {
                 linksToExercises.appendChild(this.createALink(link, text));
             });
 
+            this.htmlHelper.randomizeLiList(newQuestion.querySelector('.answers'));
+
             questionListElement.appendChild(newQuestion);
         });
     }
