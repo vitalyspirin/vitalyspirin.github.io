@@ -7,8 +7,9 @@ import ErrorCounterObj from './ErrorCounterObj.mjs';
 import Utils from './Utils.mjs';
 import Storage from './Storage.mjs';
 import VerbTenseResolver from './VerbTenseResolver.mjs';
+import BaseObject from './BaseObject.mjs';
 
-export default class StatsFooter {
+export default class StatsFooter extends BaseObject {
 
     /**
      * @typedef {Record<string, {timestamp: number, result: number, errors: number, correct: number, total: number, duration: number}>} StatsForOnePage
@@ -90,13 +91,13 @@ export default class StatsFooter {
                 newStatsLineElement.classList.add('best-result');
             }
 
-            let formattedDate = Utils.timestampToDateAndTime(Number(statsLine['timestamp']));
+            let formattedDate = this.dateTimeUtils.timestampToDateAndTime(Number(statsLine['timestamp']));
             const result = Math.round(100 * Number(statsLine['result']));
 
             newStatsLineElement.innerHTML = '&nbsp;' + formattedDate; // += because template can have something
             if (Object.hasOwn(statsLine, 'duration')) {
                 newStatsLineElement.innerHTML += ' (durée: ' +
-                    Utils.timestampToTime(statsLine['duration']) + ')';
+                    this.dateTimeUtils.timestampToTime(statsLine['duration']) + ')';
             }
             newStatsLineElement.innerHTML += ' &nbsp; - &nbsp; ' + result +
                 '% (' + statsLine['errors'] + ' erreurs)';

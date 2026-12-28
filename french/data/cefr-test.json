@@ -3,12 +3,12 @@
         "question": "Vous _______ français?",
         "answers": ["Êtes", "Est", "Etre", "Es"],
         "level": "A1",
-        "exercises": ["fill-in-the-blank"]
+        "exercises": ["exercises/conjugations/conjugations.html?Le%20présent"]
     },
     {
         "question": "_________ vous parlez français?",
         "answers": ["Est-ce que", "Qu'est-ce que", "Quel", "Quoi"],
         "level": "A1",
-        "exercises": ["fill-in-the-blank"]
+        "exercises": ["exercises/others/quand-comment-combien.html"]
     }
 ]

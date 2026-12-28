@@ -3,10 +3,12 @@
 
 "use strict";
 
+import DateTimeUtils from "./DateTimeUtils.mjs";
 import Utils from "./Utils.mjs";
 
 export default class BaseObject {
         static utils = Utils;
+        static dateTimeUtils = DateTimeUtils;
 
         /** @type {Object<string, HTMLElement>} */
         static templateList = {};
@@ -35,5 +37,19 @@ export default class BaseObject {
                 }
 
                 return /** @type {HTMLElement} */ (this.templateList[templateId].cloneNode(true));
+        }
+
+        /**
+         * @param {string} link
+         * @param {string} text
+         * 
+         * @returns {HTMLAnchorElement}
+         */
+        static createALink(link, text) {
+                const aElement = document.createElement("a");
+                aElement.href = link;
+                aElement.textContent = text;
+
+                return aElement;
         }
 }

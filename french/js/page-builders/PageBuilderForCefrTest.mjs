@@ -9,7 +9,7 @@ export default class PageBuilderForCefrTest extends BaseObject {
     /**
      * @param {HTMLElement} questionListElement
      * @param {string} testQuestionTemplateId
-     * @param {Array<{question: string, answers: string[]}>} cefrTestData
+     * @param {Array<{question: string, answers: string[], exercises: string[]}>} cefrTestData
      */
     static build(
         questionListElement,
@@ -33,6 +33,14 @@ export default class PageBuilderForCefrTest extends BaseObject {
 
                 /** @type {HTMLElement} */
                 (liElement.querySelector('.answer')).innerText = questionData['answers'][index];
+            });
+
+            let linksToExercises = /** @type {HTMLElement} */
+            (newQuestion.querySelector('.links-to-exercises'));
+
+            questionData['exercises'].forEach( (link) => {
+                const text = link.split('/').pop();
+                linksToExercises.appendChild(this.createALink(link, text));
             });
 
             questionListElement.appendChild(newQuestion);
