@@ -8,12 +8,11 @@ import HtmlHelper from './HtmlHelper.mjs';
 import InputValidation from './InputValidation.mjs';
 import { Resolver } from './Resolver.mjs';
 import StatsFooter from './StatsFooter.mjs';
-import Types from './Types.mjs';
-import Utils from './Utils.mjs';
+import BaseObject from './BaseObject.mjs';
 import VerbTenseResolver from './VerbTenseResolver.mjs';
 
 
-export class ErrorCounter {
+export class ErrorCounter extends BaseObject {
     /** @type {number} */
     static id;
 
@@ -82,9 +81,12 @@ export class ErrorCounter {
                         errorCounterObj.numberOfAllInputElements += 1 / 2;
                     } else if (inputElement.getAttribute('data-type') === 'three-choices') {
                         errorCounterObj.numberOfAllInputElements += 1 / 3;
-                    } else {
+                    }  else if (inputElement.getAttribute('data-type') === 'four-choices') {
+                        errorCounterObj.numberOfAllInputElements += 1 / 4;
+                    } 
+                    else {
                         console.error('Input element of "radio" type must have attribute ' +
-                            '"data-type" with values "two-choices" or "three-choices"');
+                            '"data-type" with values "two-choices", "three-choices" or "four-choices"');
                     }
                 }
 
@@ -150,12 +152,12 @@ export class ErrorCounter {
 
                 if (verbeTense !== '') {
                     title += VerbTenseResolver.getTenseByFolder(verbeTense) + ': ' +
-                        String(Utils.timestampToTime(errorCounterObj.duration)) + "\n";
+                        String(this.dateTimeUtils.timestampToTime(errorCounterObj.duration)) + "\n";
                 }
             });
 
         const totalTimeElement = document.getElementById('total-time');
-        totalTimeElement.textContent = String(Utils.timestampToTime(timeDuration));
+        totalTimeElement.textContent = String(this.dateTimeUtils.timestampToTime(timeDuration));
         totalTimeElement.title = title;
     }
 

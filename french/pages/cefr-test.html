@@ -18,23 +18,80 @@
         import cefrTestData from "../data/cefr-test.json" with { type: "json" };
 
         PageBuilderForCefrTest.build(
-            document.getElementById('question-list'),
+            document.getElementById('question-list-A1'),
+            'A1',
+            'test-question-template',
+            cefrTestData
+        );
+        PageBuilderForCefrTest.build(
+            document.getElementById('question-list-A2'),
+            'A2',
+            'test-question-template',
+            cefrTestData
+        );
+        PageBuilderForCefrTest.build(
+            document.getElementById('question-list-B1'),
+            'B1',
+            'test-question-template',
+            cefrTestData
+        );
+        PageBuilderForCefrTest.build(
+            document.getElementById('question-list-B2'),
+            'B2',
             'test-question-template',
             cefrTestData
         );
 
+        import Exercise from '../js/Exercise.mjs';
+        Exercise.init();
     </script>
 </head>
 
 <body id="cefr-test">
     <main>
-        <article>
+        <article class="text">
             <header>
                 <h1 id="page-title">Test de niveau de français (CECR)</h1>
             </header>
 
-            <ol id="question-list">
+            <ol class="nested">
+                <li>
+                    <section>
+                        <h4>Les questions de niveau <i>A1</i>.</h4>
+
+                        <ol id="question-list-A1">
+                        </ol>
+                    </section>
+                </li>
+
+                <li>
+                    <section>
+                        <h4>Les questions de niveau <i>A2</i>.</h4>
+
+                        <ol id="question-list-A2">
+                        </ol>
+                    </section>
+                </li>
+
+                <li>
+                    <section>
+                        <h4>Les questions de niveau <i>B1</i>.</h4>
+
+                        <ol id="question-list-B1">
+                        </ol>
+                    </section>
+                </li>
+
+                <li>
+                    <section>
+                        <h4>Les questions de niveau <i>B2</i>.</h4>
+
+                        <ol id="question-list-B2">
+                        </ol>
+                    </section>
+                </li>
             </ol>
+
 
             <template id="test-question-template">
                 <li>
@@ -42,40 +99,41 @@
                     <ol class="answers">
                         <li>
                             <label>
-                                <input type="radio" name="" value="A" />
+                                <input type="radio" data-type="four-choices" name="" value="A" />
                                 <span class="answer"></span>
                             </label>
                         </li>
 
                         <li>
                             <label>
-                                <input type="radio" name="" value="B" />
+                                <input type="radio" data-type="four-choices" name="" value="B" />
                                 <span class="answer"></span>
                             </label>
                         </li>
 
                         <li>
                             <label>
-                                <input type="radio" name="" value="C" />
+                                <input type="radio" data-type="four-choices" name="" value="C" />
                                 <span class="answer"></span>
                             </label>
                         </li>
 
                         <li>
                             <label>
-                                <input type="radio" name="" value="D" />
+                                <input type="radio" data-type="four-choices" name="" value="D" />
                                 <span class="answer"></span>
                             </label>
                         </li>
                     </ol>
-                    <span class="links-to-exercises"></span>
+                    <div class="links-to-exercises"></div>
                 </li>
             </template>
+
+            <iframe id="error-counter" src="partials/error-counter.html"
+                onload="this.before(...(this.contentWindow.document.body||this.contentWindow.document).children);this.remove()"></iframe>
+
         </article>
     </main>
-
-    <iframe src="partials/home-icon.html"
-        onload="this.before(...(this.contentWindow.document.body||this.contentWindow.document).children);this.remove()"></iframe>
 
 </body>
 

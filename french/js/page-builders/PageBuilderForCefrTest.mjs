@@ -8,16 +8,20 @@ export default class PageBuilderForCefrTest extends BaseObject {
 
     /**
      * @param {HTMLElement} questionListElement
+     * @param {string} level
      * @param {string} testQuestionTemplateId
      * @param {Array<{question: string, answers: string[], level: string, exercises: string[]}>} cefrTestData
      */
     static build(
         questionListElement,
+        level,
         testQuestionTemplateId,
         cefrTestData
     ) {
         cefrTestData.forEach((questionData) => {
 
+            if (questionData['level'] !== level) return;
+            
             let newQuestion = this.clone(testQuestionTemplateId);
 
             /** @type {HTMLElement} */

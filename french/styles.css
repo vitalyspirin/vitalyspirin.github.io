@@ -594,35 +594,53 @@ textarea#stats {
 /* ------------------------------------------------ */
 /* cefr-test page */
 
-ol#question-list ol {
+#cefr-test ol.answers {
     list-style-type: upper-alpha;
+    margin-left: 1.5em;
 }
-ol#question-list > li {
+
+#cefr-test ol#question-list>li {
     margin-bottom: 2em;
 }
 
-ol#question-list ol li {
+#cefr-test ol.answers li {
     margin: 0.5em 0;
 }
 
-ol#question-list .A1 {
-    background-color: #edf7f0; /* very light green */
+#cefr-test .info-icon {
+    visibility: hidden !important;
 }
-ol#question-list .A2 {
-    background-color: #daf1df; /* light green */
+
+#cefr-test .A1 {
+    background-color: #edf7f0;
+    /* very light green */
 }
-ol#question-list .B1 {
-    background-color: #fff3cd; /* light amber */
+
+#cefr-test .A2 {
+    background-color: #daf1df;
+    /* light green */
 }
-ol#question-list .B2 {
-    background-color: #ffe4cc; /* light orange */
+
+#cefr-test .B1 {
+    background-color: #fff3cd;
+    /* light amber */
 }
-ol#question-list .C1 {
-    background-color: #e7edff; /* light blue */
+
+#cefr-test .B2 {
+    background-color: #ffe4cc;
+    /* light orange */
 }
-ol#question-list .C2 {
-    background-color: #eee7ff; /* light purple */
+
+#cefr-test .C1 {
+    background-color: #e7edff;
+    /* light blue */
 }
+
+#cefr-test .C2 {
+    background-color: #eee7ff;
+    /* light purple */
+}
+
 /* ------------------------------------------------ */
 /* test page */
 
