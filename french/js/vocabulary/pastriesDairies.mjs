@@ -132,6 +132,11 @@ export default {
         category: "pastry",
         scale: 0.8
     },
+    "beurre d'arachide": {
+        article: "du",
+        category: "pastry",
+        scale: 0.7
+    },
     "confiture": {
         article: "une",
         category: "pastry",
@@ -171,10 +176,5 @@ export default {
         article: "du",
         category: "dairy",
         scale: 0.8
-    },
-    "beurre d'arachide": {
-        article: "du",
-        category: "dairy",
-        scale: 0.7
     },
 }
