@@ -22,6 +22,21 @@
             "article": "un",
             "category": "kitchen",
             "scale": 0.8
+        },
+        "verre": {
+            "article": "un",
+            "category": "kitchen",
+            "scale": 0.7
+        },
+        "tasse": {
+            "article": "une",
+            "category": "kitchen",
+            "scale": 0.7
+        },
+        "gobelet": {
+            "article": "un",
+            "category": "kitchen",
+            "scale": 0.6
         }
     }
 }
