@@ -4,7 +4,7 @@
 
 import BaseObject from '../BaseObject.mjs';
 import Storage from '../Storage.mjs';
-import implementationProgress from '../implementationProgress.mjs';
+import implementationProgress from "../../data/implementationProgress.json" with { type: "json" };
 
 export default class PageBuilderForImplementationProgress extends BaseObject {
 

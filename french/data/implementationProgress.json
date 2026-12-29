@@ -1,8 +1,4 @@
-// Author: Vitaly Spirin
-
-"use strict";
-
-export default {
+{
     "La conjugaison des temps de verbes": {
         "Le présent continu": {
             "original": {
@@ -18,7 +14,8 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/present.pdf",
-                "exercise": ["exercises/conjugations/conjugations.html?Le%20présent",
+                "exercise": [
+                    "exercises/conjugations/conjugations.html?Le%20présent",
                     "exercises/conjugations/present.html"
                 ]
             }
@@ -183,7 +180,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/devoir-pouvoir-falloir-vouloir.pdf",
-                "exercise": ["exercises/conjugations/extra/devoir-pouvoir-falloir-vouloir.html"]
+                "exercise": [
+                    "exercises/conjugations/extra/devoir-pouvoir-falloir-vouloir.html"
+                ]
             }
         },
         "L'auxiliaire Avoir ou Être ?": {
@@ -193,7 +192,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/avoir-etre.pdf",
-                "exercise": ["exercises/conjugations/extra/avoir-etre.html"]
+                "exercise": [
+                    "exercises/conjugations/extra/avoir-etre.html"
+                ]
             }
         },
         "La forme passive": {
@@ -203,13 +204,12 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/passive.pdf",
-                "exercise": ["exercises/conjugations/extra/passive.html"]
+                "exercise": [
+                    "exercises/conjugations/extra/passive.html"
+                ]
             }
         }
     },
-
-
-
     "La concordance des temps de verbes": {
         "L'imparfait": {
             "original": {
@@ -225,7 +225,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/concordance-3.pdf",
-                "exercise": ["exercises/tense-sequence/concordance-3.html"]
+                "exercise": [
+                    "exercises/tense-sequence/concordance-3.html"
+                ]
             }
         },
         "La concordance du passé composé et de l'imparfait": {
@@ -235,7 +237,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/concordance-2.pdf",
-                "exercise": ["exercises/tense-sequence/concordance.html"]
+                "exercise": [
+                    "exercises/tense-sequence/concordance.html"
+                ]
             }
         },
         "Le passé surcomposé": {
@@ -252,7 +256,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/concordance-future.pdf",
-                "exercise": ["exercises/tense-sequence/concordance-future.html"]
+                "exercise": [
+                    "exercises/tense-sequence/concordance-future.html"
+                ]
             }
         },
         "Les phrases de condition": {
@@ -262,7 +268,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/concordance-conditional.pdf",
-                "exercise": ["exercises/tense-sequence/concordance-conditional.html"]
+                "exercise": [
+                    "exercises/tense-sequence/concordance-conditional.html"
+                ]
             }
         },
         "La concordance des temps de l'indicatif": {
@@ -272,7 +280,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/concordance-simultaneity-posteriority-anteriority.pdf",
-                "exercise": ["exercises/tense-sequence/concordance-simultaneity-posteriority-anteriority.html"]
+                "exercise": [
+                    "exercises/tense-sequence/concordance-simultaneity-posteriority-anteriority.html"
+                ]
             }
         },
         "Le temps en grammaire": {
@@ -282,13 +292,12 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/time-prepositions.pdf",
-                "exercise": ["exercises/prepositions/time-prepositions.html"]
+                "exercise": [
+                    "exercises/prepositions/time-prepositions.html"
+                ]
             }
-        },
+        }
     },
-
-
-
     "Les participes passés": {
         "Les semi-auxiliaires": {
             "original": {
@@ -297,7 +306,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/devoir-pouvoir-falloir-vouloir.pdf",
-                "exercise": ["exercises/conjugations/extra/devoir-pouvoir-falloir-vouloir.html"]
+                "exercise": [
+                    "exercises/conjugations/extra/devoir-pouvoir-falloir-vouloir.html"
+                ]
             }
         },
         "L'auxiliaire Avoir ou Être ?": {
@@ -307,7 +318,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/avoir-etre.pdf",
-                "exercise": ["exercises/conjugations/extra/avoir-etre.html"]
+                "exercise": [
+                    "exercises/conjugations/extra/avoir-etre.html"
+                ]
             }
         },
         "L'accord des participes passés. Le passé composé": {
@@ -330,10 +343,8 @@ export default {
                 "exercise": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F866936252_Les_participes_pass_s_inter_avanc__exerc._et_corrig_.pdf"
             },
             "implementation": {}
-        },
+        }
     },
-
-
     "La négation": {
         "La négation et les articles. Niveau débutant": {
             "original": {
@@ -361,11 +372,8 @@ export default {
                     "exercises/others/negation-2.html"
                 ]
             }
-        },
+        }
     },
-
-
-
     "L'interrogation": {
         "L'interrogation": {
             "original": {
@@ -374,7 +382,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/quand-comment-combien.pdf",
-                "exercise": ["exercises/others/quand-comment-combien.html"]
+                "exercise": [
+                    "exercises/others/quand-comment-combien.html"
+                ]
             }
         },
         "L'interrogation avec inversion": {
@@ -396,11 +406,8 @@ export default {
                 "exercise": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F407851770_l_interrogation_et_la_n_gation_au_pass__exercices_et_corrig_.pdf"
             },
             "implementation": {}
-        },
+        }
     },
-
-
-
     "Les déterminants": {
         "Les articles partitifs": {
             "original": {
@@ -409,7 +416,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/de-du-des.pdf",
-                "exercise": ["exercises/others/de-du-des.html"]
+                "exercise": [
+                    "exercises/others/de-du-des.html"
+                ]
             }
         },
         "Les démonstratifs": {
@@ -437,11 +446,8 @@ export default {
                     "exercises/others/mien-sien.html"
                 ]
             }
-        },
+        }
     },
-
-
-
     "Les accords": {
         "Le genre et le nombre des noms": {
             "original": {
@@ -463,7 +469,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/masculine-feminine.pdf",
-                "exercise": ["exercises/vocabulary/masculine-feminine.html"]
+                "exercise": [
+                    "exercises/vocabulary/masculine-feminine.html"
+                ]
             }
         },
         "L'accord des adjectifs": {
@@ -486,7 +494,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/adjective-position.pdf",
-                "exercise": ["exercises/vocabulary/adjective-position.html"]
+                "exercise": [
+                    "exercises/vocabulary/adjective-position.html"
+                ]
             }
         },
         "Les adjectifs de couleurs": {
@@ -503,7 +513,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/tout.pdf",
-                "exercise": ["exercises/vocabulary/tout.html"]
+                "exercise": [
+                    "exercises/vocabulary/tout.html"
+                ]
             }
         },
         "Le passé composé": {
@@ -532,11 +544,8 @@ export default {
                 "exercise": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F866936252_Les_participes_pass_s_inter_avanc__exerc._et_corrig_.pdf"
             },
             "implementation": {}
-        },
+        }
     },
-
-
-
     "Les pronoms": {
         "Les pronoms directs et indirects": {
             "original": {
@@ -545,7 +554,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/lui-leur.pdf",
-                "exercise": ["exercises/others/lui-leur.html"]
+                "exercise": [
+                    "exercises/others/lui-leur.html"
+                ]
             }
         },
         "Les pronoms EN et Y": {
@@ -555,7 +566,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/y-en.pdf",
-                "exercise": ["exercises/others/y-en.html"]
+                "exercise": [
+                    "exercises/others/y-en.html"
+                ]
             }
         },
         "Qui ou Que?": {
@@ -565,7 +578,9 @@ export default {
             },
             "implementation": {
                 "info": "",
-                "exercise": ["exercises/others/qui-que.html"]
+                "exercise": [
+                    "exercises/others/qui-que.html"
+                ]
             }
         },
         "Que ou Dont?": {
@@ -575,7 +590,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/que-dont.pdf",
-                "exercise": ["exercises/others/que-dont.html"]
+                "exercise": [
+                    "exercises/others/que-dont.html"
+                ]
             }
         },
         "Qui, Que, Dont, Où?": {
@@ -585,7 +602,9 @@ export default {
             },
             "implementation": {
                 "info": "",
-                "exercise": ["exercises/others/qui-que-dont-ou.html"]
+                "exercise": [
+                    "exercises/others/qui-que-dont-ou.html"
+                ]
             }
         },
         "Dont ou Duquel?": {
@@ -595,7 +614,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/dont-duquel.pdf",
-                "exercise": ["exercises/others/dont-duquel.html"]
+                "exercise": [
+                    "exercises/others/dont-duquel.html"
+                ]
             }
         },
         "Lequel, Auquel, Duquel?": {
@@ -605,7 +626,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/lequel-duquel-auquel.pdf",
-                "exercise": ["exercises/others/lequel-duquel-auquel.html"]
+                "exercise": [
+                    "exercises/others/lequel-duquel-auquel.html"
+                ]
             }
         },
         "Ce qui, Ce que, Ce dont ou Ce à quoi?": {
@@ -615,7 +638,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/ce-qui-ce-que.pdf",
-                "exercise": ["exercises/others/ce-qui-ce-que.html"]
+                "exercise": [
+                    "exercises/others/ce-qui-ce-que.html"
+                ]
             }
         },
         "Les démonstratifs": {
@@ -646,11 +671,8 @@ export default {
                     "exercises/others/mien-sien.html"
                 ]
             }
-        },
+        }
     },
-
-
-
     "Les expressions": {
         "Les expressions idiomatiques en 4 langues": {
             "original": {
@@ -693,11 +715,8 @@ export default {
                 "exercise": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/O0000005273_Les_expressions_et_les_couleurs_exercices_et_corrig_.pdf"
             },
             "implementation": {}
-        },
+        }
     },
-
-
-
     "Le vocabulaire - Niveau débutant": {
         "Les verbes en 4 langues": {
             "original": {
@@ -727,7 +746,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/noun-gender-number.pdf",
-                "exercise": ["exercises/vocabulary/noun-gender.html"]
+                "exercise": [
+                    "exercises/vocabulary/noun-gender.html"
+                ]
             }
         },
         "(Se) Présenter / C'est ou Il est?": {
@@ -751,7 +772,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/noun-gender-number.pdf",
-                "exercise": ["exercises/vocabulary/noun-gender.html"]
+                "exercise": [
+                    "exercises/vocabulary/noun-gender.html"
+                ]
             }
         },
         "Le repas": {
@@ -761,7 +784,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/kitchen.pdf",
-                "exercise": ["exercises/vocabulary/kitchen.html"]
+                "exercise": [
+                    "exercises/vocabulary/kitchen.html"
+                ]
             }
         },
         "Faire sa toilette": {
@@ -792,7 +817,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/meteo.pdf",
-                "exercise": ["exercises/vocabulary/meteo.html"]
+                "exercise": [
+                    "exercises/vocabulary/meteo.html"
+                ]
             }
         },
         "Le temps qui passe": {
@@ -802,7 +829,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/calendar.pdf",
-                "exercise": ["exercises/vocabulary/calendar.html"]
+                "exercise": [
+                    "exercises/vocabulary/calendar.html"
+                ]
             }
         },
         "Les légumes": {
@@ -812,7 +841,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/vegetables.pdf",
-                "exercise": ["exercises/vocabulary/vegetables.html"]
+                "exercise": [
+                    "exercises/vocabulary/vegetables.html"
+                ]
             }
         },
         "Les fruits": {
@@ -822,7 +853,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/fruits.pdf",
-                "exercise": ["exercises/vocabulary/fruits.html"]
+                "exercise": [
+                    "exercises/vocabulary/fruits.html"
+                ]
             }
         },
         "Les produits laitiers": {
@@ -832,7 +865,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/pastries-dairies.pdf",
-                "exercise": ["exercises/vocabulary/pastries-dairies.html"]
+                "exercise": [
+                    "exercises/vocabulary/pastries-dairies.html"
+                ]
             }
         },
         "Les produits de base et les condiments": {
@@ -849,7 +884,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/meat-seafood.pdf",
-                "exercise": ["exercises/vocabulary/meat-seafood.html"]
+                "exercise": [
+                    "exercises/vocabulary/meat-seafood.html"
+                ]
             }
         },
         "Le pain, les pâtisseries et les sucreries": {
@@ -859,7 +896,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/pastries-dairies.pdf",
-                "exercise": ["exercises/vocabulary/pastries-dairies.html"]
+                "exercise": [
+                    "exercises/vocabulary/pastries-dairies.html"
+                ]
             }
         },
         "Les magasins": {
@@ -876,13 +915,12 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/h-muet.doc.html",
-                "exercise": ["exercises/vocabulary/h-muet.html"]
+                "exercise": [
+                    "exercises/vocabulary/h-muet.html"
+                ]
             }
-        },
+        }
     },
-
-
-
     "Le vocabulaire - Niveaux intermédiaire et avancé": {
         "L'argent - La banque": {
             "original": {
@@ -954,7 +992,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/amener-emmener.pdf",
-                "exercise": ["exercises/vocabulary/amener-emmener.html"]
+                "exercise": [
+                    "exercises/vocabulary/amener-emmener.html"
+                ]
             }
         },
         "Savoir ou Connaitre?": {
@@ -964,7 +1004,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/savoir-connaitre.pdf",
-                "exercise": ["exercises/vocabulary/savoir-connaitre.html"]
+                "exercise": [
+                    "exercises/vocabulary/savoir-connaitre.html"
+                ]
             }
         },
         "Il est ou C'est?": {
@@ -974,7 +1016,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/il-est.pdf",
-                "exercise": ["exercises/vocabulary/il-est.html"]
+                "exercise": [
+                    "exercises/vocabulary/il-est.html"
+                ]
             }
         },
         "Le H muet et aspiré": {
@@ -984,7 +1028,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/h-muet.doc.html",
-                "exercise": ["exercises/vocabulary/h-muet.html"]
+                "exercise": [
+                    "exercises/vocabulary/h-muet.html"
+                ]
             }
         },
         "Féminin ou masculin?": {
@@ -994,7 +1040,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/masculine-feminine.pdf",
-                "exercise": ["exercises/vocabulary/masculine-feminine.html"]
+                "exercise": [
+                    "exercises/vocabulary/masculine-feminine.html"
+                ]
             }
         },
         "L'accord de l'adjectif": {
@@ -1004,7 +1052,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/adjective-gender-number.pdf",
-                "exercise": ["exercises/vocabulary/adjective-gender.html"]
+                "exercise": [
+                    "exercises/vocabulary/adjective-gender.html"
+                ]
             }
         },
         "La place de l'adjectif": {
@@ -1014,7 +1064,9 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/adjective-position.pdf",
-                "exercise": ["exercises/vocabulary/adjective-position.html"]
+                "exercise": [
+                    "exercises/vocabulary/adjective-position.html"
+                ]
             }
         },
         "Les adjectifs de couleurs": {
@@ -1031,13 +1083,12 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/tout.pdf",
-                "exercise": ["exercises/vocabulary/tout.html"]
+                "exercise": [
+                    "exercises/vocabulary/tout.html"
+                ]
             }
-        },
+        }
     },
-
-
-
     "Le vocabulaire - Niveau perfectionnement": {
         "Le verbe Être et ses synonymes, exercices et corrigé": {
             "original": {
@@ -1081,8 +1132,10 @@ export default {
             },
             "implementation": {
                 "info": "../pdf/h-muet.doc.html",
-                "exercise": ["exercises/vocabulary/h-muet.html"]
+                "exercise": [
+                    "exercises/vocabulary/h-muet.html"
+                ]
             }
-        },
-    },
+        }
+    }
 }
