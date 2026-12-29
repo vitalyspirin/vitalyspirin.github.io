@@ -17,14 +17,14 @@
 
     <script type="module">
         "use strict";
-        import wordList, { imageFileFolder, audioFileFolder } from '../../../js/vocabulary/kitchen.mjs';
+        import kitchenData from '../../../data/vocabulary/kitchen.json' with { type: "json" };
         import PageBuilderForWordListWithImages from '../../../js/PageBuilderForWordListWithImages.mjs';
 
         PageBuilderForWordListWithImages.build(
-            wordList,
+            kitchenData["data"],
             'kitchen',
-            imageFileFolder,
-            audioFileFolder
+            kitchenData["imageFileFolder"],
+            kitchenData["audioFileFolder"]
         );
 
         import Exercise from '../../../js/Exercise.mjs';

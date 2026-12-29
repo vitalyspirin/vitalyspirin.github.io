@@ -1,0 +1,12 @@
+{
+    "comments": "word list is taken from https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F98678736_Le_repas_Exercices_et_corrig_.pdf",
+    "imageFileFolder": "kitchen",
+    "audioFileFolder": "vocabulary/kitchen",
+    "data": {
+        "pot": {
+            "article": "un",
+            "category": "kitchen",
+            "scale": 0.6
+        }
+    }
+}
