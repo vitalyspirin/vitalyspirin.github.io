@@ -3,13 +3,23 @@
     "imageFileFolder": "kitchen",
     "audioFileFolder": "vocabulary/kitchen",
     "data": {
-        "pot": {
+        "bocal": {
             "article": "un",
             "category": "kitchen",
             "scale": 0.6
         },
         "gourde": {
             "article": "une",
+            "category": "kitchen",
+            "scale": 0.8
+        },
+        "jarre": {
+            "article": "une",
+            "category": "kitchen",
+            "scale": 0.8
+        },
+        "pot de fleurs": {
+            "article": "un",
             "category": "kitchen",
             "scale": 0.8
         }

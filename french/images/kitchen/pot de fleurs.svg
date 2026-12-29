@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" xmlns:c2pa="http://c2pa.org/manifest">
+  <rect width="512" height="512" fill="#fff"/>
+  <g fill="none" stroke="#000" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <!-- rebord et pot -->
+    <rect x="112" y="280" width="288" height="60" rx="14"/>
+    <path d="M136 340 L170 456 Q174 472 192 472 H320 Q338 472 342 456 L376 340"/>
+    <!-- tige et feuilles -->
+    <path d="M256 280 V150"/>
+    <path d="M256 240 C200 244 160 214 152 172 C206 166 248 194 256 240 Z"/>
+    <path d="M256 220 C312 224 352 194 360 152 C306 146 264 174 256 220 Z"/>
+    <!-- fleur -->
+    <circle cx="256" cy="96" r="54"/>
+    <circle cx="256" cy="96" r="14"/>
+  </g>
+</svg>
