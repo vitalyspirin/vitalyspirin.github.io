@@ -7,6 +7,11 @@
             "article": "un",
             "category": "kitchen",
             "scale": 0.6
+        },
+        "gourde": {
+            "article": "une",
+            "category": "kitchen",
+            "scale": 0.8
         }
     }
 }
