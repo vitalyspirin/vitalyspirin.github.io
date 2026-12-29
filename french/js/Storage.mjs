@@ -3,7 +3,7 @@
 "use strict";
 
 import BaseObject from "./BaseObject.mjs";
-import StatsPageBuilder from "./StatsPageBuilder.mjs";
+import PageBuilderForStats from "./page-builders/PageBuilderForStats.mjs";
 
 
 export default class Storage extends BaseObject {
@@ -18,7 +18,7 @@ export default class Storage extends BaseObject {
         this.isEventListenersEnabled = true;
 
         window.addEventListener("storage", () => {
-            StatsPageBuilder.buildPage(); // inside it will call showWebPageIsBusy()
+            PageBuilderForStats.buildPage(); // inside it will call showWebPageIsBusy()
         });
     }
 

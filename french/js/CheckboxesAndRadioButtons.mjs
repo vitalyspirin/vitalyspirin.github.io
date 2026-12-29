@@ -4,7 +4,7 @@
 "use strict";
 
 import BaseObject from './BaseObject.mjs';
-import StatsPageBuilder from './StatsPageBuilder.mjs';
+import PageBuilderForStats from './page-builders/PageBuilderForStats.mjs';
 import Storage from './Storage.mjs';
 
 export class CheckboxesAndRadioButtons extends BaseObject {
@@ -42,7 +42,7 @@ export class CheckboxesAndRadioButtons extends BaseObject {
         numberOfDaysElement.onchange = () => {
             Storage.saveConfigForKey(page, numberOfDaysElement.name, numberOfDaysElement.value);
 
-            StatsPageBuilder.buildPage();
+            PageBuilderForStats.buildPage();
         }
     }
 

@@ -13,14 +13,14 @@
     <script type="module">
         "use strict";
 
-        import StatsPageBuilder from '../js/StatsPageBuilder.mjs';
+        import PageBuilderForStats from '../js/page-builders/PageBuilderForStats.mjs';
         import { CheckboxesAndRadioButtons } from '../js/CheckboxesAndRadioButtons.mjs';
 
         initialize();
 
         function initialize(self = this) {
             CheckboxesAndRadioButtons.setValuesBasedOnConfig();
-            StatsPageBuilder.buildPage();
+            PageBuilderForStats.buildPage();
         }
 
     </script>
