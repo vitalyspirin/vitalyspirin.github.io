@@ -620,32 +620,32 @@ textarea#stats {
 }
 
 #cefr-test .A1 {
-    background-color: #edf7f0;
+    background-color: var(--cefr-a1-bg);
     /* very light green */
 }
 
 #cefr-test .A2 {
-    background-color: #daf1df;
+    background-color: var(--cefr-a2-bg);
     /* light green */
 }
 
 #cefr-test .B1 {
-    background-color: #fff3cd;
+    background-color: var(--cefr-b1-bg);
     /* light amber */
 }
 
 #cefr-test .B2 {
-    background-color: #ffe4cc;
+    background-color: var(--cefr-b2-bg);
     /* light orange */
 }
 
 #cefr-test .C1 {
-    background-color: #e7edff;
+    background-color: var(--cefr-c1-bg);
     /* light blue */
 }
 
 #cefr-test .C2 {
-    background-color: #eee7ff;
+    background-color: var(--cefr-c2-bg);
     /* light purple */
 }
 

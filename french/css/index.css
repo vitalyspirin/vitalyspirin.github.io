@@ -1,3 +1,4 @@
+@import url("common.css");
 @import url("buttons.css");
 
 body#index {
@@ -8,23 +9,16 @@ body#index {
     --b1-color: #33b632;
     --b2-color: #e14d4d;
     --c1-color: #1f76df;
-*/
+
 
     --a1-color: #CF81FF;
     --a2-color: #1BAFF6;
     --b1-color: #56CD01;
     --b2-color: #FF4B4B;
     --c1-color: #FF9602;
-
+*/
 }
 
-body {
-    font-family: sans-serif;
-    /* color of regular text in GMail (that variable is also used for testing) */
-    --text-color: #222;
-    color: var(--text-color);
-    --section-header-color: #2a5f6e;
-}
 
 body#index section {
     color: #007f00;
@@ -85,7 +79,8 @@ a.settings-icon {
 }
 
 .card.A1 header {
-    background-color: var(--a1-color);
+    background-color: var(--cefr-a1-bg);
+    color: var(--cefr-a1-color);
 }
 
 .card.A1 header:after {
@@ -93,7 +88,8 @@ a.settings-icon {
 }
 
 .card.A2 header {
-    background-color: #e1b70d;
+    background-color: var(--cefr-a2-bg);
+    color: var(--cefr-a2-color);
 }
 
 .card.A2 header:after {
@@ -101,7 +97,8 @@ a.settings-icon {
 }
 
 .card.B1 header {
-    background-color: #33b632;
+    background-color: var(--cefr-b1-bg);
+    color: var(--cefr-b1-color);
 }
 
 .card.B1 header:after {
@@ -109,7 +106,8 @@ a.settings-icon {
 }
 
 .card.B2 header {
-    background-color: #e14d4d;
+    background-color: var(--cefr-b2-bg);
+    color: var(--cefr-b2-color);
 }
 
 .card.B2 header:after {
@@ -117,7 +115,8 @@ a.settings-icon {
 }
 
 .card.C1 header {
-    background-color: #1f76df;
+    background-color: var(--cefr-c1-bg);
+    color: var(--cefr-c1-color);
 }
 
 .card.C1 header:after {

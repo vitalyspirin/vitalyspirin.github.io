@@ -4,6 +4,30 @@ body {
     --text-color: #222;
     color: var(--text-color);
     --section-header-color: #2a5f6e;
+
+    /* very light green */
+    --cefr-a1-bg: #edf7f0;
+    --cefr-a1-color: #196b3a;
+
+    /* light green */
+    --cefr-a2-bg: #daf1df;
+    --cefr-a2-color: #17633a;
+
+    /* light amber */
+    --cefr-b1-bg: #fff3cd;
+    --cefr-b1-color: #7a5200;
+
+    /* light orange */
+    --cefr-b2-bg: #ffe4cc;
+    --cefr-b2-color: #944d00;
+
+    /* light blue */
+    --cefr-c1-bg: #e7edff;
+    --cefr-c1-color: #2948a8;
+
+    /* light purple */
+    --cefr-c2-bg: #eee7ff;
+    --cefr-c2-color: #5532a1;
 }
 
 body main {
@@ -59,6 +83,8 @@ a.info-icon {
     color: #007f00;
     text-align: center;
 }
+
+
 
 #xhtml-validator {
     display: block;
