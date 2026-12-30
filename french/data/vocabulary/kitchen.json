@@ -43,6 +43,11 @@
             "category": "kitchen",
             "scale": 0.6
         },
+        "paille": {
+            "article": "une",
+            "category": "kitchen",
+            "scale": 0.8
+        },
         "couvercle": {
             "article": "un",
             "category": "kitchen",
