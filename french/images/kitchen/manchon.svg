@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    
+    <linearGradient id="cupBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d8dadf" />
+      <stop offset="14%" stop-color="#f2f3f5" />
+      <stop offset="42%" stop-color="#fbfcfd" />
+      <stop offset="68%" stop-color="#f4f5f7" />
+      <stop offset="88%" stop-color="#dfe1e6" />
+      <stop offset="100%" stop-color="#c6c9cf" />
+    </linearGradient>
+
+    
+    <linearGradient id="cupRimVertical" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8f9fa" />
+      <stop offset="35%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#e5e7eb" />
+      <stop offset="100%" stop-color="#cfd3d9" />
+    </linearGradient>
+
+    
+    <linearGradient id="cupRimHoriz" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d5d8de" stop-opacity="0.5" />
+      <stop offset="20%" stop-color="#ffffff" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="80%" stop-color="#ffffff" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#c9cdd4" stop-opacity="0.55" />
+    </linearGradient>
+
+    
+    <linearGradient id="cupInside" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9cdd4" />
+      <stop offset="18%" stop-color="#e2e4e8" />
+      <stop offset="45%" stop-color="#f3f4f6" />
+      <stop offset="78%" stop-color="#eceef1" />
+      <stop offset="100%" stop-color="#d1d5db" />
+    </linearGradient>
+
+    
+    <linearGradient id="sleeveOnCup" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e7a58" />
+      <stop offset="18%" stop-color="#b6916d" />
+      <stop offset="42%" stop-color="#c39f7b" />
+      <stop offset="68%" stop-color="#a88360" />
+      <stop offset="88%" stop-color="#8c694a" />
+      <stop offset="100%" stop-color="#76573b" />
+    </linearGradient>
+
+    
+    <linearGradient id="sleeveRightOuter" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9b7857" />
+      <stop offset="18%" stop-color="#b48f6c" />
+      <stop offset="48%" stop-color="#c19d79" />
+      <stop offset="76%" stop-color="#a98461" />
+      <stop offset="92%" stop-color="#8f6c4d" />
+      <stop offset="100%" stop-color="#7a5b3f" />
+    </linearGradient>
+
+    
+    <linearGradient id="sleeveRightInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8a6a4d" />
+      <stop offset="100%" stop-color="#a98565" />
+    </linearGradient>
+
+    
+    <pattern id="corrugatedPattern" width="12" height="20" patternUnits="userSpaceOnUse">
+      <rect width="12" height="20" fill="none" />
+      <rect x="0" y="0" width="4.5" height="20" fill="#4f3723" fill-opacity="0.16" />
+      <rect x="5.5" y="0" width="3" height="20" fill="#fff0dc" fill-opacity="0.16" />
+    </pattern>
+
+    
+    <pattern id="innerRibs" width="10" height="20" patternUnits="userSpaceOnUse">
+      <line x1="2" y1="0" x2="2" y2="20" stroke="#523823" stroke-width="2.4" stroke-opacity="0.5" />
+      <line x1="6" y1="0" x2="6" y2="20" stroke="#dfc1a0" stroke-width="1.2" stroke-opacity="0.35" />
+    </pattern>
+
+    
+    <linearGradient id="rimShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8d9199" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#8d9199" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="sleeveShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6b5c4e" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6b5c4e" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  
+  <g id="coffee-cup">
+    
+    <path d="M 67,252
+             L 132,796
+             C 134,828 214,846 311,846
+             C 408,846 488,828 490,796
+             L 555,252 Z" fill="url(#cupBody)" stroke="#c5c8cf" stroke-width="1.5" />
+
+    
+    <path d="M 110,683
+             C 162,723 460,723 512,683
+             L 510,700
+             C 458,740 164,740 112,700 Z" fill="url(#sleeveShadow)" />
+
+    
+    <path d="M 69,248
+             C 135,282 487,282 553,248
+             L 551,268
+             C 485,302 137,302 71,268 Z" fill="url(#rimShadow)" />
+
+    
+    <path d="M 67,348
+             C 132,402 490,402 555,348
+             L 518,668
+             C 460,718 162,718 104,668 Z" fill="url(#sleeveOnCup)" stroke="#705237" stroke-width="1.2" />
+
+    
+    <path d="M 67,348
+             C 132,402 490,402 555,348
+             L 518,668
+             C 460,718 162,718 104,668 Z" fill="url(#corrugatedPattern)" opacity="0.85" />
+
+    
+    <path d="M 67,348 C 132,402 490,402 555,348" fill="none" stroke="#d5b391" stroke-width="2.5" stroke-opacity="0.75" />
+
+    
+    <path d="M 104,668 C 162,718 460,718 518,668" fill="none" stroke="#5c422c" stroke-width="2" stroke-opacity="0.65" />
+
+    
+    
+    <ellipse cx="311" cy="222" rx="260" ry="30" fill="#e5e7eb" stroke="#d0d4db" stroke-width="1.5" />
+
+    
+    <ellipse cx="311" cy="224" rx="244" ry="23" fill="url(#cupInside)" />
+
+    
+    <path d="M 74,226 C 145,250 477,250 548,226" fill="none" stroke="#cfd3d9" stroke-width="2" />
+
+    
+    <path d="M 51,222
+             C 51,258 167,274 311,274
+             C 455,274 571,258 571,222
+             L 569,240
+             C 565,272 453,286 311,286
+             C 169,286 57,272 53,240 Z" fill="url(#cupRimVertical)" stroke="#cfd3d9" stroke-width="1.2" />
+
+    
+    <path d="M 51,222
+             C 51,258 167,274 311,274
+             C 455,274 571,258 571,222
+             L 569,240
+             C 565,272 453,286 311,286
+             C 169,286 57,272 53,240 Z" fill="url(#cupRimHoriz)" />
+
+    
+    <path d="M 60,228 C 130,262 492,262 562,228" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-opacity="0.85" stroke-linecap="round" />
+  </g>
+
+  
+  <g id="separate-sleeve">
+    
+    <ellipse cx="754" cy="517" rx="194" ry="12" fill="url(#sleeveRightInner)" />
+    <ellipse cx="754" cy="517" rx="192" ry="10" fill="url(#innerRibs)" />
+
+    
+    <line x1="726" y1="508" x2="776" y2="527" stroke="#61452d" stroke-width="2.5" stroke-opacity="0.65" />
+
+    
+    <path d="M 559,517
+             C 628,530 880,530 949,517
+             L 914,768
+             C 864,804 644,804 594,768 Z" fill="url(#sleeveRightOuter)" stroke="#7b5c41" stroke-width="1.5" />
+
+    
+    <path d="M 559,517
+             C 628,530 880,530 949,517
+             L 914,768
+             C 864,804 644,804 594,768 Z" fill="url(#corrugatedPattern)" opacity="0.8" />
+
+    
+    <path d="M 559,517 C 628,530 880,530 949,517" fill="none" stroke="#d9b997" stroke-width="2.5" stroke-opacity="0.8" />
+
+    
+    <path d="M 594,768 C 644,804 864,804 914,768" fill="none" stroke="#61452d" stroke-width="2" stroke-opacity="0.7" />
+  </g>
+</svg>

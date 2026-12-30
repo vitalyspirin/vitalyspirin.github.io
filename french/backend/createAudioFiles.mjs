@@ -71,7 +71,7 @@ saveAudioFilesForWordList(wordListMeatSeafood, audioFileFolderMeatSeafood);
 saveAudioFilesForWordList(wordListPastries, audioFileFolderPastries);
 saveAudioFilesForWordList(kitchenData["data"], kitchenData["audioFileFolder"]);
 
-saveAudioFileForOneWord('novembre', 'novembre', 'vocabulary/calendar', true)
+// saveAudioFileForOneWord('un manchons', 'manchon', 'vocabulary/kitchen', false);
 
 /**
  * @param {Record<string, {article: string, level?:string, category?: string, scale?: number}>} wordList
