@@ -38,6 +38,11 @@
             "category": "kitchen",
             "scale": 0.6
         },
+        "couvercle": {
+            "article": "un",
+            "category": "kitchen",
+            "scale": 0.8
+        },
         "manchon": {
             "article": "un",
             "category": "kitchen",
