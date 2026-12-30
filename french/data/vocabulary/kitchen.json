@@ -33,6 +33,11 @@
             "category": "kitchen",
             "scale": 0.7
         },
+        "anse": {
+            "article": "une",
+            "category": "kitchen",
+            "scale": 0.4
+        },
         "gobelet": {
             "article": "un",
             "category": "kitchen",
