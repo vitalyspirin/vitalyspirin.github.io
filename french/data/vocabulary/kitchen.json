@@ -103,6 +103,11 @@
             "category": "cooking",
             "scale": 1
         },
+        "bouilloire": {
+            "article": "une",
+            "category": "cooking",
+            "scale": 0.8
+        },
         "passoire": {
             "article": "une",
             "category": "cooking",
