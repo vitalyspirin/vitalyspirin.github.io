@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <g fill="none" stroke="#262b2f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+
+    
+    <path d="M 326,174
+             C 362,118 408,74 456,38
+             C 472,26 492,46 476,64
+             C 432,102 396,148 368,204" />
+
+    
+    <path d="M 450,62 L 460,54" stroke-width="9" stroke-linecap="round" />
+
+    
+    <path d="M 304,212
+             L 326,174
+             Q 346,182 368,204
+             L 356,232" />
+
+    
+    <path d="M 318,186
+             Q 340,192 361,216" stroke-width="9" />
+
+    
+    <path d="M 28,362
+             C 36,442 128,482 232,470
+             C 328,458 400,398 396,312" />
+
+    
+    <path d="M 78,412
+             C 88,334 156,288 238,284
+             C 306,280 358,312 374,360" />
+
+    
+    <ellipse cx="212" cy="326" rx="188" ry="112" transform="rotate(-11 212 326)" />
+
+  </g>
+</svg>

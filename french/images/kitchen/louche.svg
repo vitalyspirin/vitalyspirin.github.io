@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <g fill="none" stroke="#1a1a1a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+
+    
+    <path d="M 207,406
+             L 312,56
+             C 324,14 366,2 384,26
+             C 394,40 390,68 382,92
+             C 378,104 362,102 364,90
+             C 370,66 372,46 364,38
+             C 354,28 336,36 328,62
+             L 234,424" fill="#ffffff" />
+
+    
+    <path d="M 14,436
+             C 14,504 62,550 124,550
+             C 186,550 234,504 234,436" fill="#ffffff" />
+
+    
+    <ellipse cx="124" cy="436" rx="110" ry="34" fill="#ffffff" />
+
+  </g>
+</svg>

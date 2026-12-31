@@ -33,26 +33,6 @@
             "category": "eating",
             "scale": 1
         },
-        "bocal": {
-            "article": "un",
-            "category": "container",
-            "scale": 0.6
-        },
-        "gourde": {
-            "article": "une",
-            "category": "container",
-            "scale": 0.8
-        },
-        "jarre": {
-            "article": "une",
-            "category": "container",
-            "scale": 0.8
-        },
-        "pot de fleurs": {
-            "article": "un",
-            "category": "container",
-            "scale": 0.8
-        },
         "verre": {
             "article": "un",
             "category": "container",
@@ -87,6 +67,71 @@
             "article": "un",
             "category": "container",
             "scale": 1.1
+        },
+        "bocal": {
+            "article": "un",
+            "category": "container",
+            "scale": 0.6
+        },
+        "gourde": {
+            "article": "une",
+            "category": "container",
+            "scale": 0.8
+        },
+        "jarre": {
+            "article": "une",
+            "category": "container",
+            "scale": 0.8
+        },
+        "pot de fleurs": {
+            "article": "un",
+            "category": "container",
+            "scale": 0.8
+        },
+        "poêle": {
+            "article": "une",
+            "category": "cooking",
+            "scale": 1
+        },
+        "manche": {
+            "article": "un",
+            "category": "cooking",
+            "scale": 1
+        },
+        "casserole": {
+            "article": "une",
+            "category": "cooking",
+            "scale": 1
+        },
+        "passoire": {
+            "article": "une",
+            "category": "cooking",
+            "scale": 1
+        },
+        "spatule": {
+            "article": "une",
+            "category": "cooking",
+            "scale": 0.9
+        },
+        "planche à découper": {
+            "article": "une",
+            "category": "cooking",
+            "scale": 0.9
+        },
+        "ouvre-boîte": {
+            "article": "un",
+            "category": "cooking",
+            "scale": 0.8
+        },
+        "louche": {
+            "article": "une",
+            "category": "cooking",
+            "scale": 0.8
+        },
+        "râpe": {
+            "article": "une",
+            "category": "cooking",
+            "scale": 0.7
         }
     }
 }

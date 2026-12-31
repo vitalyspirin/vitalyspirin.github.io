@@ -34,6 +34,13 @@
             kitchenData["audioFileFolder"]
         );
 
+        PageBuilderForWordListWithImages.build(
+            kitchenData["data"],
+            'cooking',
+            kitchenData["imageFileFolder"],
+            kitchenData["audioFileFolder"]
+        );
+
         import Exercise from '../../../js/Exercise.mjs';
         Exercise.init();
     </script>
@@ -59,6 +66,14 @@
                         <h3>Identifiez ces objets.</h3>
 
                         <ol class="container"></ol>
+                    </section>
+                </li>
+
+                <li>
+                    <section>
+                        <h3>Identifiez ces objets.</h3>
+
+                        <ol class="cooking"></ol>
                     </section>
                 </li>
             </ol>
