@@ -22,7 +22,14 @@
 
         PageBuilderForWordListWithImages.build(
             kitchenData["data"],
-            'kitchen',
+            'eating',
+            kitchenData["imageFileFolder"],
+            kitchenData["audioFileFolder"]
+        );
+
+        PageBuilderForWordListWithImages.build(
+            kitchenData["data"],
+            'container',
             kitchenData["imageFileFolder"],
             kitchenData["audioFileFolder"]
         );
@@ -43,7 +50,15 @@
                     <section>
                         <h3>Identifiez ces objets.</h3>
 
-                        <ol class="kitchen"></ol>
+                        <ol class="eating"></ol>
+                    </section>
+                </li>
+
+                <li>
+                    <section>
+                        <h3>Identifiez ces objets.</h3>
+
+                        <ol class="container"></ol>
                     </section>
                 </li>
             </ol>

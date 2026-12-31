@@ -3,59 +3,89 @@
     "imageFileFolder": "kitchen",
     "audioFileFolder": "vocabulary/kitchen",
     "data": {
+        "fourchette": {
+            "article": "une",
+            "category": "eating",
+            "scale": 0.8
+        },
+        "cuillère": {
+            "article": "une",
+            "category": "eating",
+            "scale": 0.8
+        },
+        "couteau": {
+            "article": "un",
+            "category": "eating",
+            "scale": 0.7
+        },
+        "assiette": {
+            "article": "une",
+            "category": "eating",
+            "scale": 0.7
+        },
+        "bol": {
+            "article": "un",
+            "category": "eating",
+            "scale": 0.7
+        },
+        "plateau": {
+            "article": "un",
+            "category": "eating",
+            "scale": 1
+        },
         "bocal": {
             "article": "un",
-            "category": "kitchen",
+            "category": "container",
             "scale": 0.6
         },
         "gourde": {
             "article": "une",
-            "category": "kitchen",
+            "category": "container",
             "scale": 0.8
         },
         "jarre": {
             "article": "une",
-            "category": "kitchen",
+            "category": "container",
             "scale": 0.8
         },
         "pot de fleurs": {
             "article": "un",
-            "category": "kitchen",
+            "category": "container",
             "scale": 0.8
         },
         "verre": {
             "article": "un",
-            "category": "kitchen",
+            "category": "container",
             "scale": 0.7
         },
         "tasse": {
             "article": "une",
-            "category": "kitchen",
+            "category": "container",
             "scale": 0.7
         },
         "anse": {
             "article": "une",
-            "category": "kitchen",
+            "category": "container",
             "scale": 0.4
         },
         "gobelet": {
             "article": "un",
-            "category": "kitchen",
+            "category": "container",
             "scale": 0.6
         },
         "paille": {
             "article": "une",
-            "category": "kitchen",
+            "category": "container",
             "scale": 0.8
         },
         "couvercle": {
             "article": "un",
-            "category": "kitchen",
+            "category": "container",
             "scale": 0.8
         },
         "manchon": {
             "article": "un",
-            "category": "kitchen",
+            "category": "container",
             "scale": 1.1
         }
     }

@@ -12,6 +12,7 @@ Words to add:
 - rencontrer
 - ajouter
 - disparaître
+- écouter
 
 Words to have in all tenses:
 - apprendre

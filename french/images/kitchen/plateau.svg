@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <g fill="none" stroke="#000000" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    
+    
+    <path d="M 110,32
+             L 490,32
+             Q 548,32 548,90
+             L 548,116
+             C 590,148 590,272 548,304
+             L 548,330
+             Q 548,388 490,388
+             L 110,388
+             Q 52,388 52,330
+             L 52,304
+             C 10,272 10,148 52,116
+             L 52,90
+             Q 52,32 110,32 Z" />
+
+    
+    <rect x="78" y="56" width="444" height="308" rx="44" ry="44" />
+
+    
+    <line x1="54" y1="146" x2="54" y2="274" />
+
+    
+    <line x1="546" y1="146" x2="546" y2="274" />
+
+    
+    <line x1="150" y1="204" x2="232" y2="122" />
+    <line x1="204" y1="210" x2="248" y2="166" />
+
+  </g>
+</svg>
