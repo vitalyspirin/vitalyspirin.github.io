@@ -357,7 +357,7 @@
             "Lequel",
             "Duquel"
         ],
-        "level": "B1",
+        "level": "B2",
         "exercises": [
             "exercises/others/lequel-duquel-auquel.html"
         ]
@@ -365,9 +365,9 @@
     {
         "question": "Il faut que tu _______ à l’aéroport.",
         "answers": [
+            "Ailles",
             "Vas",
             "Aller",
-            "Ailles",
             "Iras"
         ],
         "level": "B1",
@@ -383,7 +383,7 @@
             "Voudrais",
             "Voudras"
         ],
-        "level": "B1",
+        "level": "B2",
         "exercises": [
             "exercises/conjugations/conjugations.html?Le%20plus-que-parfait",
             "exercises/conjugations/conjugations.html?Le%20conditionnel%20passé",
@@ -411,7 +411,7 @@
             "Il s’est interrogé",
             "Il était interrogé"
         ],
-        "level": "B1",
+        "level": "B2",
         "exercises": [
             "exercises/conjugations/conjugations.html?Le%20passé%20composé",
             "exercises/conjugations/extra/passive.html"
@@ -425,7 +425,7 @@
             "Avez fini",
             "Auriez fini"
         ],
-        "level": "B1",
+        "level": "B2",
         "exercises": [
             "exercises/conjugations/conjugations.html?Le%20futur%20antérieur",
             "exercises/tense-sequence/concordance-future.html"
@@ -465,7 +465,9 @@
             "Pour objectif"
         ],
         "level": "B1",
-        "exercises": []
+        "exercises": [
+            "exercises/conjugations/present-subjunctive.html"
+        ]
     },
     {
         "question": "Je n’ai jamais vu un ______ désordre!",
@@ -500,7 +502,9 @@
             "A cause"
         ],
         "level": "B1",
-        "exercises": []
+        "exercises": [
+            "exercises/conjugations/present-subjunctive.html"
+        ]
     },
     {
         "question": "J'admets mes fautes _______ le mensonge.",
@@ -532,7 +536,7 @@
             "Fuit",
             "Eut"
         ],
-        "level": "B2",
+        "level": "C1",
         "exercises": [
             "exercises/conjugations/conjugations.html?Le%20passé%20simple"
         ]

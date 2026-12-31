@@ -41,10 +41,17 @@
             'test-question-template',
             cefrTestData
         );
+        PageBuilderForCefrTest.build(
+            document.getElementById('question-list-C1'),
+            'C1',
+            'test-question-template',
+            cefrTestData
+        );
 
         document.getElementById('toggle-checkbox').onclick = () => {
             document.getElementsByTagName('article')[0].classList.toggle('show-hints');
         }
+
         import Exercise from '../js/Exercise.mjs';
         Exercise.init();
     </script>
@@ -94,6 +101,15 @@
                         <h4>Les questions de niveau <i>B2</i>.</h4>
 
                         <ol id="question-list-B2">
+                        </ol>
+                    </section>
+                </li>
+
+                <li>
+                    <section>
+                        <h4>Les questions de niveau <i>C1</i>.</h4>
+
+                        <ol id="question-list-C1">
                         </ol>
                     </section>
                 </li>
