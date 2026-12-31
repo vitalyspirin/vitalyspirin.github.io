@@ -84,8 +84,6 @@ export default class InputValidation {
             element.removeEventListener('click', InputValidation.onClickEventHandler);
         });
 
-        Timer.setDuration(self.verbTense);
-
         self.#finalize();
     }
 
@@ -123,6 +121,12 @@ export default class InputValidation {
             document.getElementsByName(target.name).forEach((element) => {
                 element.removeEventListener('focusout', InputValidation.focusOutEventHandler);
             });
+
+            // without this check when focus goes out of last radio button group
+            // the timer will be updated
+            if (!HtmlHelper.isLastInputElement(self.inputElement)) {
+                Timer.setDuration(self.verbTense);
+            }
         }
 
         self.#finalize();
