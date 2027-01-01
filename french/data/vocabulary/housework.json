@@ -58,6 +58,11 @@
             "category": "housework",
             "scale": 0.8
         },
+        "lessive": {
+            "article": "de la",
+            "category": "housework",
+            "scale": 0.6
+        },
         "fer à repasser": {
             "article": "un",
             "category": "housework",
