@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 600" width="420" height="600">
+  
+  <path d="
+    M 14 558
+    C 14 522, 54 512, 108 514
+    C 162 516, 224 518, 272 522
+    C 312 526, 342 518, 372 518
+    C 402 518, 416 528, 412 542
+    C 408 556, 376 564, 336 564
+    C 304 564, 286 560, 284 566
+    C 282 572, 314 578, 304 586
+    C 294 594, 238 596, 178 594
+    C 118 592, 52 594, 28 586
+    C 14 580, 14 570, 14 558 Z
+  " fill="#52c4df" stroke="#36a3bd" stroke-width="3" />
+
+  
+  <g fill="#3a8a9e">
+    <ellipse cx="95" cy="548" rx="55" ry="9" />
+    <ellipse cx="152" cy="574" rx="72" ry="9" />
+    <ellipse cx="232" cy="570" rx="42" ry="8" />
+    <ellipse cx="282" cy="548" rx="28" ry="6" />
+  </g>
+
+  
+  <g id="handle">
+    
+    <polygon points="292,68 328,72 294,448 252,444" fill="#174999" stroke="#0e2f66" stroke-width="4.5" stroke-linejoin="round" />
+    
+    <polygon points="252,444 268,446 294,448 292,68 312,70 278,446" fill="#103675" />
+
+    
+    <g transform="rotate(6.5 310 48)">
+      
+      <path d="M 296 34 L 296 16 C 296 4, 326 4, 326 16 L 326 34" fill="none" stroke="#f0b618" stroke-width="11" stroke-linecap="round" />
+      <path d="M 296 34 L 296 16 C 296 4, 326 4, 326 16 L 326 34" fill="none" stroke="#d49c0c" stroke-width="3" stroke-linecap="round" />
+      
+      <path d="M 285 38 C 285 30, 335 30, 335 38 L 338 72 L 282 72 Z" fill="#f0b618" stroke="#d49c0c" stroke-width="4" stroke-linejoin="round" />
+    </g>
+  </g>
+
+  
+  <g id="mop-collar">
+    
+    <path d="M 252,416 C 252,398, 298,398, 298,416 L 304,438 L 246,438 Z" fill="#174999" stroke="#0e2f66" stroke-width="4" stroke-linejoin="round" />
+    
+    <path d="
+      M 222 458
+      C 222 426, 318 418, 324 450
+      C 328 466, 302 474, 276 474
+      C 244 474, 222 468, 222 458 Z
+    " fill="#174999" stroke="#0e2f66" stroke-width="4.5" stroke-linejoin="round" />
+    
+    <path d="M 234 450 C 242 434, 268 430, 286 432" fill="none" stroke="#4a8cf0" stroke-width="5" stroke-linecap="round" />
+  </g>
+
+  
+  <g id="mop-head">
+    
+    <path d="
+      M 226 454
+      C 182 444, 134 466, 114 504
+      C 106 512, 98 514, 88 510
+      C 60 502, 32 506, 18 534
+      L 10 546
+      C 38 558, 86 564, 132 558
+      L 94 570
+      C 118 584, 142 588, 166 582
+      L 156 592
+      C 182 598, 214 594, 238 582
+      L 230 592
+      C 264 582, 298 558, 328 534
+      C 362 506, 376 478, 368 454
+      C 362 432, 334 424, 304 432
+      C 282 444, 252 448, 226 454 Z
+    " fill="#c2c4c6" stroke="#8d9296" stroke-width="5" stroke-linejoin="round" />
+
+    
+    <path d="
+      M 112 506
+      C 76 508, 48 522, 24 544
+      C 54 554, 102 554, 138 546
+      C 152 532, 184 522, 224 516
+      C 264 510, 308 506, 336 486
+      C 348 474, 354 458, 348 448
+      C 334 436, 306 438, 284 446
+      C 246 456, 176 462, 134 492 Z" fill="#cfd2d4" />
+
+    
+    <g fill="none" stroke="#72767a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      
+      <path d="M 64 534 C 76 524, 94 522, 114 522" />
+      <path d="M 42 546 C 58 538, 74 538, 92 540" />
+      
+      <path d="M 166 484 C 182 470, 208 464, 234 462" />
+      <path d="M 148 498 C 172 486, 204 480, 230 478" />
+      
+      <path d="M 114 556 C 144 528, 212 516, 254 468" />
+      <path d="M 152 562 C 182 534, 234 522, 272 472" />
+      
+      <path d="M 194 568 C 224 534, 276 512, 304 466" />
+      <path d="M 234 562 C 258 534, 298 514, 322 476" />
+      
+      <path d="M 264 554 C 282 538, 312 522, 334 510" />
+      
+      <path d="M 324 472 C 338 484, 342 498, 332 512" />
+    </g>
+  </g>
+</svg>

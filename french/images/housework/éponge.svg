@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  
+  <polygon points="20,228 540,393 540,508 20,343" fill="#f5d23d" />
+  
+  <polygon points="540,393 775,203 775,318 540,508" fill="#fcda47" />
+
+  
+  <polygon points="20,200 540,365 540,393 20,228" fill="#2e612c" />
+  
+  <polygon points="540,365 775,175 775,203 540,393" fill="#3a7536" />
+  
+  <polygon points="255,10 775,175 540,365 20,200" fill="#346c31" />
+
+  
+  <g fill="#234b21">
+    <ellipse cx="280" cy="65" rx="6" ry="3.5" />
+    <ellipse cx="340" cy="82" rx="4.5" ry="2.5" />
+    <ellipse cx="235" cy="95" rx="5" ry="3" />
+    <ellipse cx="410" cy="95" rx="5.5" ry="3.2" />
+    <ellipse cx="305" cy="115" rx="4" ry="2.4" />
+    <ellipse cx="475" cy="118" rx="6" ry="3.5" />
+    <ellipse cx="185" cy="135" rx="5" ry="3" />
+    <ellipse cx="265" cy="148" rx="4.5" ry="2.6" />
+    <ellipse cx="360" cy="138" rx="6" ry="3.4" />
+    <ellipse cx="440" cy="152" rx="4.5" ry="2.5" />
+    <ellipse cx="535" cy="142" rx="5" ry="3" />
+    <ellipse cx="605" cy="162" rx="6" ry="3.5" />
+    <ellipse cx="135" cy="175" rx="5.5" ry="3.2" />
+    <ellipse cx="215" cy="182" rx="4" ry="2.4" />
+    <ellipse cx="315" cy="180" rx="5" ry="2.9" />
+    <ellipse cx="400" cy="192" rx="6" ry="3.4" />
+    <ellipse cx="495" cy="186" rx="4.5" ry="2.5" />
+    <ellipse cx="580" cy="198" rx="5.5" ry="3.2" />
+    <ellipse cx="670" cy="192" rx="5" ry="2.9" />
+    <ellipse cx="190" cy="212" rx="5" ry="3" />
+    <ellipse cx="275" cy="222" rx="6" ry="3.4" />
+    <ellipse cx="355" cy="230" rx="4.5" ry="2.5" />
+    <ellipse cx="450" cy="232" rx="5.5" ry="3.2" />
+    <ellipse cx="530" cy="238" rx="4.5" ry="2.6" />
+    <ellipse cx="620" cy="232" rx="5.5" ry="3.1" />
+    <ellipse cx="295" cy="255" rx="5" ry="2.9" />
+    <ellipse cx="385" cy="268" rx="6" ry="3.5" />
+    <ellipse cx="485" cy="272" rx="4.5" ry="2.6" />
+    <ellipse cx="565" cy="272" rx="5.5" ry="3.2" />
+    <ellipse cx="425" cy="302" rx="5" ry="3" />
+    <ellipse cx="515" cy="312" rx="6" ry="3.5" />
+    <ellipse cx="480" cy="332" rx="4.5" ry="2.6" />
+    <ellipse cx="555" cy="322" rx="4" ry="2.3" />
+  </g>
+
+  
+  <g fill="#224a20">
+    <ellipse cx="85" cy="232" rx="3.5" ry="5" />
+    <ellipse cx="195" cy="268" rx="3" ry="4.5" />
+    <ellipse cx="330" cy="310" rx="3.5" ry="5" />
+    <ellipse cx="460" cy="352" rx="3" ry="4.5" />
+    <ellipse cx="615" cy="320" rx="3" ry="4.5" />
+    <ellipse cx="725" cy="232" rx="3.5" ry="5" />
+  </g>
+
+  
+  <g fill="#d8b228">
+    <ellipse cx="55" cy="272" rx="4.5" ry="6.5" />
+    <ellipse cx="88" cy="315" rx="3.5" ry="5.5" />
+    <ellipse cx="122" cy="290" rx="4" ry="6" />
+    <ellipse cx="148" cy="340" rx="5" ry="7" />
+    <ellipse cx="182" cy="312" rx="3.5" ry="5" />
+    <ellipse cx="215" cy="352" rx="4.5" ry="6.5" />
+    <ellipse cx="242" cy="328" rx="3.5" ry="5" />
+    <ellipse cx="275" cy="378" rx="5" ry="7" />
+    <ellipse cx="312" cy="355" rx="4" ry="6" />
+    <ellipse cx="342" cy="402" rx="4.5" ry="6.5" />
+    <ellipse cx="378" cy="382" rx="3.5" ry="5" />
+    <ellipse cx="408" cy="428" rx="5" ry="7" />
+    <ellipse cx="445" cy="408" rx="4" ry="6" />
+    <ellipse cx="472" cy="452" rx="4.5" ry="6.5" />
+    <ellipse cx="505" cy="432" rx="3.5" ry="5" />
+    <ellipse cx="520" cy="472" rx="4" ry="6" />
+    <ellipse cx="165" cy="298" rx="3" ry="4.5" />
+    <ellipse cx="290" cy="342" rx="3" ry="4.5" />
+    <ellipse cx="425" cy="390" rx="3" ry="4.5" />
+    <ellipse cx="248" cy="385" rx="3.5" ry="5" />
+    <ellipse cx="365" cy="428" rx="3.5" ry="5" />
+    <ellipse cx="465" cy="470" rx="3.5" ry="5" />
+  </g>
+
+  
+  <g fill="#dfb82c">
+    <ellipse cx="578" cy="415" rx="4" ry="6" />
+    <ellipse cx="605" cy="368" rx="3.5" ry="5" />
+    <ellipse cx="628" cy="405" rx="4.5" ry="6.5" />
+    <ellipse cx="655" cy="348" rx="4" ry="6" />
+    <ellipse cx="678" cy="378" rx="3.5" ry="5" />
+    <ellipse cx="705" cy="322" rx="4.5" ry="6.5" />
+    <ellipse cx="728" cy="285" rx="3.5" ry="5" />
+    <ellipse cx="748" cy="308" rx="4" ry="6" />
+    <ellipse cx="645" cy="318" rx="3" ry="4.5" />
+    <ellipse cx="595" cy="450" rx="3.5" ry="5" />
+    <ellipse cx="688" cy="345" rx="3" ry="4.5" />
+  </g>
+
+  
+  <g fill="#ffffff">
+    <circle cx="155" cy="92" r="4.5" />
+    <circle cx="675" cy="143" r="4.5" />
+    <circle cx="95" cy="367" r="4.5" />
+    <circle cx="430" cy="473" r="4.5" />
+  </g>
+</svg>

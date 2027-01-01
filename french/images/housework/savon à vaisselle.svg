@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 620" width="320" height="620">
+  <defs>
+    
+    <linearGradient id="bottleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b6b26" />
+      <stop offset="22%" stop-color="#1ca644" />
+      <stop offset="50%" stop-color="#0f8c34" />
+      <stop offset="78%" stop-color="#1bb046" />
+      <stop offset="100%" stop-color="#0a5e21" />
+    </linearGradient>
+
+    
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b81d18" />
+      <stop offset="35%" stop-color="#e8322c" />
+      <stop offset="70%" stop-color="#d6241f" />
+      <stop offset="100%" stop-color="#9e1410" />
+    </linearGradient>
+
+    
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d9d9d9" />
+      <stop offset="30%" stop-color="#f7f7f7" />
+      <stop offset="65%" stop-color="#efefef" />
+      <stop offset="100%" stop-color="#c9c9c9" />
+    </linearGradient>
+
+    
+    <linearGradient id="labelGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2e2e2" />
+      <stop offset="20%" stop-color="#f7f7f7" />
+      <stop offset="55%" stop-color="#efefef" />
+      <stop offset="100%" stop-color="#dcdcdc" />
+    </linearGradient>
+
+    
+    <linearGradient id="embossGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2ac752" />
+      <stop offset="55%" stop-color="#179c3b" />
+      <stop offset="100%" stop-color="#0f7329" />
+    </linearGradient>
+  </defs>
+
+  
+  <g id="nozzle">
+    
+    <rect x="135" y="42" width="50" height="36" fill="url(#redGrad)" />
+    
+    <path d="M 118 44 Q 116 40 121 36 L 142 12 Q 146 8 152 8 L 168 8 Q 174 8 178 12 L 199 36 Q 204 40 202 44 Z" fill="url(#redGrad)" />
+    
+    <path d="M 145 14 L 130 35 L 138 35 L 151 14 Z" fill="#ff6e69" opacity="0.55" />
+    
+    <ellipse cx="160" cy="44" rx="25" ry="3.5" fill="#7d0e0b" opacity="0.6" />
+  </g>
+
+  
+  <g id="cap">
+    <rect x="105" y="76" width="110" height="62" rx="10" ry="10" fill="url(#capGrad)" stroke="#c2c2c2" stroke-width="1" />
+    
+    <rect x="112" y="75" width="96" height="8" rx="4" ry="4" fill="#fafafa" />
+    
+    <g stroke="#b8b8b8" stroke-width="2" opacity="0.7">
+      <line x1="114" y1="86" x2="114" y2="132" />
+      <line x1="122" y1="86" x2="122" y2="132" />
+      <line x1="130" y1="86" x2="130" y2="132" />
+      <line x1="138" y1="86" x2="138" y2="132" />
+      <line x1="146" y1="86" x2="146" y2="132" />
+      <line x1="154" y1="86" x2="154" y2="132" />
+      <line x1="162" y1="86" x2="162" y2="132" />
+      <line x1="170" y1="86" x2="170" y2="132" />
+      <line x1="178" y1="86" x2="178" y2="132" />
+      <line x1="186" y1="86" x2="186" y2="132" />
+      <line x1="194" y1="86" x2="194" y2="132" />
+      <line x1="202" y1="86" x2="202" y2="132" />
+      <line x1="208" y1="86" x2="208" y2="132" />
+    </g>
+    
+    <path d="M 106 132 Q 160 140 214 132" fill="none" stroke="#8a8a8a" stroke-width="2" opacity="0.6" />
+  </g>
+
+  
+  <path d="
+    M 108 138
+    L 212 138
+    C 245 162, 290 202, 290 228
+    C 290 245, 262 258, 260 282
+    C 258 310, 305 425, 305 515
+    C 305 572, 275 604, 215 606
+    L 105 606
+    C 45 604, 15 572, 15 515
+    C 15 425, 62 310, 60 282
+    C 58 258, 30 245, 30 228
+    C 30 202, 75 162, 108 138 Z
+  " fill="url(#bottleGrad)" stroke="#094f1c" stroke-width="1.5" />
+
+  
+  <path d="M 118 148 C 85 170, 50 205, 50 222 C 85 210, 235 210, 270 222 C 270 205, 235 170, 202 148 Z" fill="#46e06b" opacity="0.25" />
+  <path d="M 38 225 C 50 242, 270 242, 282 225 C 275 232, 45 232, 38 225 Z" fill="#063d15" opacity="0.45" />
+  
+  <path d="M 35 510 C 35 435, 68 335, 74 295 C 78 335, 50 435, 50 510 C 50 552, 68 575, 85 585 C 55 575, 35 552, 35 510 Z" fill="#5af07e" opacity="0.22" />
+  <path d="M 285 510 C 285 435, 252 335, 246 295 C 242 335, 270 435, 270 510 C 270 552, 252 575, 235 585 C 265 575, 285 552, 285 510 Z" fill="#5af07e" opacity="0.22" />
+
+  
+  <path d="
+    M 112 312
+    L 208 312
+    C 232 312, 242 332, 248 375
+    L 262 490
+    C 266 530, 248 552, 212 552
+    L 108 552
+    C 72 552, 54 530, 58 490
+    L 72 375
+    C 78 332, 88 312, 112 312 Z
+  " fill="url(#labelGrad)" stroke="#c8c8c8" stroke-width="1.5" />
+
+  
+  <path d="
+    M 160 342
+    C 160 342, 184 382, 184 396
+    C 184 410, 173 418, 160 418
+    C 147 418, 136 410, 136 396
+    C 136 382, 160 342, 160 342 Z
+  " fill="url(#embossGreen)" />
+  
+  <path d="M 157 355 C 150 372, 144 386, 145 397" fill="none" stroke="#6ef28c" stroke-width="3" stroke-linecap="round" opacity="0.65" />
+
+  
+  <rect x="86" y="438" width="148" height="22" rx="11" ry="11" fill="url(#embossGreen)" />
+  <rect x="116" y="476" width="88" height="20" rx="10" ry="10" fill="url(#embossGreen)" />
+  <rect x="86" y="510" width="148" height="22" rx="11" ry="11" fill="url(#embossGreen)" />
+
+  
+  <path d="M 45 588 Q 160 605 275 588 Q 255 602 160 602 Q 65 602 45 588 Z" fill="#052e10" opacity="0.55" />
+</svg>

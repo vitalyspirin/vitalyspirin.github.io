@@ -42,6 +42,7 @@ import wordListFruitsVegetables, { audioFileFolder as audioFileFolderFruitsVeget
 import wordListMeatSeafood, { audioFileFolder as audioFileFolderMeatSeafood } from '../js/vocabulary/meatSeafood.mjs';
 import wordListPastries, { audioFileFolder as audioFileFolderPastries } from '../js/vocabulary/pastriesDairies.mjs';
 import kitchenData from '../data/vocabulary/kitchen.json' with { type: "json" };
+import HouseworkData from '../data/vocabulary/housework.json' with { type: "json" };
 
 //saveAudioFilesForVerbList(verbsInPresentTense, audioFileFolderForPresentTense);
 //saveAudioFilesForVerbList(verbsInFuturTense, audioFileFolderForFutureTense);
@@ -70,6 +71,7 @@ saveAudioFilesForWordList(wordListFruitsVegetables, audioFileFolderFruitsVegetab
 saveAudioFilesForWordList(wordListMeatSeafood, audioFileFolderMeatSeafood);
 saveAudioFilesForWordList(wordListPastries, audioFileFolderPastries);
 saveAudioFilesForWordList(kitchenData["data"], kitchenData["audioFileFolder"]);
+saveAudioFilesForWordList(HouseworkData["data"], HouseworkData["audioFileFolder"]);
 
 // saveAudioFileForOneWord('un manchons', 'manchon', 'vocabulary/kitchen', false);
 

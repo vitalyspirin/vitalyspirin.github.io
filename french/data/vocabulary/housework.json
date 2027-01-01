@@ -1,0 +1,42 @@
+{
+    "comments": "word list is taken from https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F363225157_Le_m_nage_et_le_linge_Exercices_et_corrig_.pdf",
+    "imageFileFolder": "housework",
+    "audioFileFolder": "vocabulary/housework",
+    "data": {
+        "éponge": {
+            "article": "une",
+            "category": "housework",
+            "scale": 1
+        },
+        "savon à vaisselle": {
+            "article": "un",
+            "category": "housework",
+            "scale": 1
+        },
+        "aspirateur": {
+            "article": "un",
+            "category": "housework",
+            "scale": 1
+        },
+        "balai": {
+            "article": "un",
+            "category": "housework",
+            "scale": 1
+        },
+        "pelle": {
+            "article": "une",
+            "category": "housework",
+            "scale": 0.7
+        },
+        "serpillière": {
+            "article": "une",
+            "category": "housework",
+            "scale": 1
+        },
+        "fer à repasser": {
+            "article": "un",
+            "category": "housework",
+            "scale": 0.7
+        }
+    }
+}
