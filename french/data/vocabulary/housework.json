@@ -26,12 +26,37 @@
         "pelle": {
             "article": "une",
             "category": "housework",
+            "scale": 0.9
+        },
+        "pelle à poussière": {
+            "article": "une",
+            "category": "housework",
             "scale": 0.7
         },
         "serpillière": {
             "article": "une",
             "category": "housework",
             "scale": 1
+        },
+        "poubelle": {
+            "article": "une",
+            "category": "housework",
+            "scale": 0.8
+        },
+        "seau": {
+            "article": "un",
+            "category": "housework",
+            "scale": 0.6
+        },
+        "laveuse": {
+            "article": "une",
+            "category": "housework",
+            "scale": 0.9
+        },
+        "sécheuse": {
+            "article": "une",
+            "category": "housework",
+            "scale": 0.8
         },
         "fer à repasser": {
             "article": "un",

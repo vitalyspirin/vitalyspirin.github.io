@@ -801,7 +801,12 @@
                 "info": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F331905380_Le_m_nage_et_le_linge.pdf",
                 "exercise": "https://oraprdnt.uqtr.uquebec.ca/portail/docs/GSC2213/F363225157_Le_m_nage_et_le_linge_Exercices_et_corrig_.pdf"
             },
-            "implementation": {}
+            "implementation": {
+                "info": "../pdf/housework.pdf",
+                "exercise": [
+                    "exercises/vocabulary/housework.html"
+                ]
+            }
         },
         "Les vêtements et les accessoires": {
             "original": {
