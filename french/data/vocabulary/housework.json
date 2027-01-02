@@ -13,10 +13,20 @@
             "category": "housework",
             "scale": 1
         },
+        "lave-vaisselle": {
+            "article": "un",
+            "category": "housework",
+            "scale": 0.8
+        },
         "aspirateur": {
             "article": "un",
             "category": "housework",
             "scale": 1
+        },
+        "chiffon": {
+            "article": "un",
+            "category": "housework",
+            "scale": 0.7
         },
         "balai": {
             "article": "un",
