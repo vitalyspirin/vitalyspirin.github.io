@@ -67,6 +67,11 @@
             "article": "un",
             "category": "housework",
             "scale": 0.7
+        },
+        "planche à repasser": {
+            "article": "une",
+            "category": "housework",
+            "scale": 1
         }
     }
 }
