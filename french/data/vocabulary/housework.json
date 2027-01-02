@@ -33,6 +33,11 @@
             "category": "housework",
             "scale": 1
         },
+        "cire": {
+            "article": "une",
+            "category": "housework",
+            "scale": 1.2
+        },
         "pelle": {
             "article": "une",
             "category": "housework",
